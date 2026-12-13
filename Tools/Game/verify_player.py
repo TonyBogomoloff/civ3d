@@ -35,13 +35,15 @@ def runtime_digest(player):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--player", type=Path, required=True)
-    parser.add_argument("--phase", choices=["smoke", "probe", "campaign"], default="campaign")
+    parser.add_argument("--phase", choices=["smoke", "probe", "campaign", "reload", "growth"], default="campaign")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     player = args.player.resolve(strict=True)
     fingerprint = runtime_digest(player)
     output = (args.output or ROOT / "Builds/Verification" / datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")).resolve()
     output.mkdir(parents=True, exist_ok=True)
+    if args.phase in ("reload", "growth") and not (output / "expected-saved-state.json").exists():
+        parser.error("Reload/growth require --output pointing to a completed campaign's verification directory")
     saves = output / "saves"
     if not os.environ.get("DISPLAY") and not os.environ.get("WAYLAND_DISPLAY"):
         sys.exit("A graphics session is required: verification captures actual rendered Player frames.")

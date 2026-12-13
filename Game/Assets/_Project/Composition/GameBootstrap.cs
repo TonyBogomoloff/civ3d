@@ -35,7 +35,7 @@ namespace Civ3D
             World=new GameObject("Island world").AddComponent<WorldBuilder>();World.transform.SetParent(transform,false);World.Build(Session.State);displayed=Session.State;
             var cameraObject=new GameObject("Main Camera");cameraObject.tag="MainCamera";cameraObject.transform.SetParent(transform,false);
             var camera=cameraObject.AddComponent<Camera>();camera.clearFlags=CameraClearFlags.Skybox;camera.backgroundColor=Palette.Sky;
-            camera.allowHDR=true;cameraObject.AddComponent<AudioListener>();cameraObject.AddComponent<UniversalAdditionalCameraData>().renderPostProcessing=true;
+            camera.allowHDR=false;cameraObject.AddComponent<AudioListener>();cameraObject.AddComponent<UniversalAdditionalCameraData>().renderPostProcessing=false;
             Views=gameObject.AddComponent<ViewModeController>();Views.Initialize(camera,World,Session);
             var audio=gameObject.AddComponent<GameAudio>();
             Hud=new GameObject("Game UI").AddComponent<GameHud>();Hud.transform.SetParent(transform,false);

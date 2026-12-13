@@ -19,7 +19,7 @@ namespace Civ3D
     public sealed class PlayerAcceptance:MonoBehaviour
     {
         [Serializable] public sealed class Performance
-        {public string view;public int frames;public float meanMs,p95Ms,fps;}
+        {public string view;public int frames,timingSamples;public float meanMs,p95Ms,fps;public double meanCpuMs,meanGpuMs;}
         [Serializable] public sealed class Receipt
         {
             public string phase,build,utc,cpu,gpu,resolution,error;
@@ -33,6 +33,12 @@ namespace Civ3D
         {
             boot=GetComponent<GameBootstrap>();output=GameBootstrap.Argument("--verification-output");
             if(string.IsNullOrEmpty(output))throw new ArgumentException("--verification-output is required for verification.");
+            // Dedicated devices keep the acceptance run independent of input in other desktop apps.
+            // Ordinary launches do not instantiate this component or change input settings.
+            InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;
+            if(Keyboard.current!=null)InputSystem.DisableDevice(Keyboard.current);
+            if(Mouse.current!=null)InputSystem.DisableDevice(Mouse.current);
+            InputSystem.AddDevice<Keyboard>("AcceptanceKeyboard");InputSystem.AddDevice<Mouse>("AcceptanceMouse");
             Directory.CreateDirectory(output);
             receipt=new Receipt{phase=GameBootstrap.Argument("--verify-poc"),build=boot.BuildVersion,utc=DateTime.UtcNow.ToString("o"),
                 cpu=SystemInfo.processorType,gpu=SystemInfo.graphicsDeviceName,resolution=Screen.width+"×"+Screen.height};
@@ -61,6 +67,11 @@ namespace Civ3D
             Application.Quit(receipt.passed?0:1);
         }
         void Check(bool value,string label){if(!value)throw new InvalidOperationException(label);receipt.checks.Add(label);}
+        Bounds BoundsOf(GameObject model)
+        {
+            var renderers=model.GetComponentsInChildren<Renderer>();var bounds=renderers[0].bounds;
+            foreach(var renderer in renderers)bounds.Encapsulate(renderer.bounds);return bounds;
+        }
         CommandResult Command(CommandKind kind,int id=0,int x=0,int y=0,ProductionKind production=ProductionKind.None)
         {
             var watch=Stopwatch.StartNew();var result=boot.Session.Dispatch(new Command(kind,id,x,y,production,boot.Session.State.turn));watch.Stop();
@@ -76,20 +87,28 @@ namespace Civ3D
         IEnumerator Frames(int count){for(int i=0;i<count;i++)yield return null;}
         IEnumerator Press(Key key,int frames=1)
         {
+            if(!Application.isFocused)boot.Views.SendMessage("OnApplicationFocus",true);
             InputSystem.QueueStateEvent(Keyboard.current,new KeyboardState(key));yield return Frames(frames);
             InputSystem.QueueStateEvent(Keyboard.current,new KeyboardState());yield return Frames(2);
         }
         IEnumerator Measure(string view)
         {
             Application.targetFrameRate=-1;yield return Frames(90);var values=new List<float>();
-            for(int i=0;i<240;i++){yield return null;values.Add(Time.unscaledDeltaTime*1000);}
-            values.Sort();receipt.performance.Add(new Performance{view=view,frames=values.Count,meanMs=values.Average(),p95Ms=values[(int)(values.Count*.95f)],fps=1000/values.Average()});
+            var timing=new FrameTiming[1];double cpu=0,gpu=0;int samples=0;
+            for(int i=0;i<240;i++)
+            {
+                FrameTimingManager.CaptureFrameTimings();yield return null;values.Add(Time.unscaledDeltaTime*1000);
+                if(FrameTimingManager.GetLatestTimings(1,timing)>0){cpu+=timing[0].cpuFrameTime;gpu+=timing[0].gpuFrameTime;samples++;}
+            }
+            values.Sort();receipt.performance.Add(new Performance{view=view,frames=values.Count,meanMs=values.Average(),p95Ms=values[(int)(values.Count*.95f)],fps=1000/values.Average(),
+                timingSamples=samples,meanCpuMs=samples>0?cpu/samples:0,meanGpuMs=samples>0?gpu/samples:0});
             Application.targetFrameRate=60;
         }
         IEnumerator Walk(string name,int frames=80)
         {
             string before=JsonUtility.ToJson(boot.Session.State),camera=JsonUtility.ToJson(boot.Views.Snapshot());
             yield return Press(Key.F);Check(boot.Session.Walking,"Safe walk entry: "+name);
+            Check(Mathf.Abs(boot.Views.View.transform.position.y-boot.Views.ObserverPosition.y-1.7f)<.01f,"Observer eye height is 1.7 metres: "+name);
             var position=boot.Views.ObserverPosition;yield return Press(Key.D,frames);
             Check(Vector3.Distance(position,boot.Views.ObserverPosition)>.4f,"CharacterController moves through the rendered world: "+name);
             Check(boot.World.IsWalkable(boot.Views.ObserverPosition),"Observer remains on explored dry land: "+name);
@@ -97,6 +116,16 @@ namespace Civ3D
             Check(JsonUtility.ToJson(boot.Session.State)==before,"Walk and strategy keys preserve all logical state: "+name);
             yield return Capture(name+"-walk");
             if(name=="M6-city")yield return Measure("walk");
+            if(name=="M6-grown-settlement")
+            {
+                Screen.SetResolution(1280,720,FullScreenMode.Windowed);yield return Frames(20);
+                Check(Screen.width==1280&&Screen.height==720,"Player window resizes during walk");
+                boot.Views.SendMessage("OnApplicationFocus",false);yield return Frames(2);
+                Check(!boot.Views.MouseCaptured,"Focus-loss callback releases the cursor");
+                boot.Views.SendMessage("OnApplicationFocus",true);boot.Views.CaptureMouse();
+                Screen.SetResolution(1920,1080,FullScreenMode.Windowed);yield return Frames(20);
+                Check(Screen.width==1920&&Screen.height==1080,"Player returns to 1080p after resize");
+            }
             yield return Press(Key.Escape);Check(boot.Session.MenuOpen&&!boot.Views.MouseCaptured,"Pause releases cursor: "+name);
             boot.Hud.ShowMenu(false);yield return Press(Key.F);
             Check(!boot.Session.Walking&&!boot.Views.MouseCaptured,"Return releases cursor: "+name);
@@ -109,6 +138,12 @@ namespace Civ3D
             if(receipt.phase=="probe")
             {
                 Check(boot.visualProbe&&boot.Session.State.width==6,"M1 6×6 probe scene");
+                var oak=boot.World.GetComponentsInChildren<Transform>().First(t=>t.name=="tree_oak");
+                var house=boot.World.GetComponentsInChildren<Transform>().First(t=>t.name=="house_a");
+                float oakHeight=BoundsOf(oak.gameObject).size.y,houseHeight=BoundsOf(house.gameObject).size.y;
+                float humanHeight=BoundsOf(boot.World.Units.Values.First().gameObject).size.y;
+                Check(oakHeight>5&&oakHeight<8&&houseHeight>3.5f&&houseHeight<4.2f&&humanHeight>1.7f&&humanHeight<2.3f,
+                    "FBX axes preserve upright 6.4 m oak, 3.9 m house and 2.04 m militia");
                 yield return Capture("M1-strategy");yield return Walk("M1-house");
                 foreach(var tile in new[]{new[]{3,1},new[]{4,1},new[]{4,3}})
                 {boot.Session.Select(tile[0],tile[1]);yield return Walk("M1-tile-"+tile[0]+"-"+tile[1],40);}
@@ -133,7 +168,13 @@ namespace Civ3D
                 var growing=boot.Session.State.cities[0];int limit=boot.Session.State.turn+100;
                 while(growing.size<4&&boot.Session.State.turn<limit){Command(CommandKind.EndTurn);yield return null;}
                 Check(growing.size>=4,"Third settlement stage reached by ordinary turns without resource grants");
-                boot.Session.Select(growing.x,growing.y,explicitCity:growing.id);boot.Views.FocusSelection();yield return Frames(40);
+                boot.Session.Select(growing.x,growing.y,explicitCity:growing.id);boot.Views.Strategy.distance=100;boot.Views.FocusSelection();yield return Frames(40);
+                var buildings=boot.World.Cities[growing.id].Cast<Transform>().Select(t=>BoundsOf(t.gameObject)).ToArray();
+                bool separate=true;
+                for(int i=0;i<buildings.Length;i++)for(int j=i+1;j<buildings.Length;j++)
+                    if(buildings[i].min.x<buildings[j].max.x&&buildings[i].max.x>buildings[j].min.x
+                        &&buildings[i].min.z<buildings[j].max.z&&buildings[i].max.z>buildings[j].min.z)separate=false;
+                Check(buildings.Length==9&&separate,"Third-stage buildings have separate ground footprints");
                 yield return Capture("M6-grown-settlement");yield return Walk("M6-grown-settlement");
                 Check(Simulation.Validate(boot.Session.State)==null,"Workers remain unique after both cities grow");yield break;
             }
@@ -167,7 +208,9 @@ namespace Civ3D
             Command(CommandKind.EndTurn);Command(CommandKind.FoundCity,settler.id);yield return Frames(40);
             Check(boot.Session.State.cities.Count==2&&boot.Session.State.turn==27,"M5 second city on turn twenty-seven without resource grants");
             Check(Simulation.Validate(boot.Session.State)==null,"Both cities have valid unique workers");
-            boot.Views.FocusSelection();yield return Capture("M5-two-cities");
+            var overview=boot.Views.Snapshot();overview.targetX=boot.Session.State.cities.Average(c=>(c.x+.5f)*24);
+            overview.targetZ=boot.Session.State.cities.Average(c=>(c.y+.5f)*24);overview.distance=220;boot.Views.Restore(overview);
+            yield return Frames(20);yield return Capture("M5-two-cities");
             var state=boot.Session.State;string exact=JsonUtility.ToJson(state);string cameraState=JsonUtility.ToJson(boot.Views.Snapshot());
             yield return Press(Key.F);Check(boot.Session.Walking,"Save from first person");yield return Press(Key.F5);
             Check(boot.Saves.Exists,"F5 writes the save from first person");var loaded=boot.Saves.Load(out _);

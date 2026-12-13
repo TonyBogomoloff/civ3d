@@ -39,9 +39,16 @@ def main():
         shutil.copy2(ROOT / "docs/linux-player-readme.txt", destination / "README.txt")
         shutil.copytree(ROOT / "Game/Assets/ThirdParty/Licenses", destination / "Licenses",
                         ignore=shutil.ignore_patterns("*.meta"))
-        (destination / "VERSION.json").write_text(json.dumps({"version":"0.1.0","commit":commit,"editor":"6000.6.0f1"}, indent=2)+"\n")
+        (destination / "VERSION.json").write_text(json.dumps({"version":"0.1.0","commit":commit,"editor":"6000.6.0f1",
+                                                             "runtimeSha256":fingerprint}, indent=2)+"\n")
+        screenshots = destination / "Screenshots"
+        screenshots.mkdir()
         for phase in ("campaign", "reload", "growth"):
-            shutil.copy2(args.receipts / (phase + "-receipt.json"), destination / (phase + "-receipt.json"))
+            receipt = json.loads((args.receipts / (phase + "-receipt.json")).read_text())
+            for source in receipt["screenshots"]:
+                shutil.copy2(source, screenshots / Path(source).name)
+            receipt["screenshots"] = ["Screenshots/" + Path(source).name for source in receipt["screenshots"]]
+            (destination / (phase + "-receipt.json")).write_text(json.dumps(receipt, ensure_ascii=False, indent=2)+"\n")
         with tarfile.open(archive, "w:gz") as output:
             output.add(destination, arcname=name)
     digest = hashlib.sha256(archive.read_bytes()).hexdigest()

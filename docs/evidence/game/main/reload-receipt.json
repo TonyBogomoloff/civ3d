@@ -1,0 +1,58 @@
+{
+  "phase": "reload",
+  "build": "0.1.0",
+  "utc": "2026-12-13T23:04:54.6435720Z",
+  "cpu": "Intel(R) Xeon(R) W-10855M CPU @ 2.80GHz",
+  "gpu": "Mesa Intel(R) UHD Graphics P630 (CML GT2)",
+  "resolution": "1920×1080",
+  "error": "",
+  "passed": true,
+  "turn": 28,
+  "cities": 2,
+  "units": 1,
+  "maxCommandMs": 39.9756,
+  "turnFixtureMs": 0.0,
+  "checks": [
+    "Separate process starts at main menu",
+    "M7 loaded both cities in strategy after process restart",
+    "Reload exactly equals saved logical state",
+    "Reload restores camera and selection",
+    "Next command after restart is deterministic",
+    "Safe walk entry: M6-city",
+    "Observer eye height is 1.7 metres: M6-city",
+    "CharacterController moves through the rendered world: M6-city",
+    "Observer remains on explored dry land: M6-city",
+    "Walk and strategy keys preserve all logical state: M6-city",
+    "Pause releases cursor: M6-city",
+    "Return releases cursor: M6-city",
+    "Camera and selection restored: M6-city",
+    "State unchanged after round trip: M6-city"
+  ],
+  "screenshots": [
+    "M7-reloaded-next-turn.png",
+    "M6-city-walk.png"
+  ],
+  "performance": [
+    {
+      "view": "strategy",
+      "frames": 240,
+      "timingSamples": 240,
+      "meanMs": 11.424524307250977,
+      "p95Ms": 16.0710391998291,
+      "fps": 87.53099822998047,
+      "meanCpuMs": 11.419399766666666,
+      "meanGpuMs": 0.0
+    },
+    {
+      "view": "walk",
+      "frames": 240,
+      "timingSamples": 240,
+      "meanMs": 9.769640922546387,
+      "p95Ms": 14.808942794799805,
+      "fps": 102.35791015625,
+      "meanCpuMs": 9.78934585416666,
+      "meanGpuMs": 0.0
+    }
+  ],
+  "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9"
+}

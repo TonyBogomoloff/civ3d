@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-13T22:31:19.024244+00:00",
-  "status": "linux_player_acceptance_in_progress",
+  "checkedAt": "2026-12-13T23:06:39.052737+00:00",
+  "status": "player_verified_release_delivery_pending",
   "editor": "6000.6.0f1",
   "cli": "1.3.0",
   "blender": "4.5.9 LTS",
@@ -35,7 +35,7 @@
       "militia.fbx": "639f7a7860ce7999931941084cc4d95b28a1f4e96782fae354930a9ba7fc3c5c",
       "Textures/Civ1UnitPalette.png": "9df159ffb105eddee01cfdb608ae7d0e168ec3417de69991ca54cefc60da1014"
     },
-    "runtimeFingerprint": "Actual M0 Linux Player hashed and launched; final gameplay Player still pending",
+    "runtimeFingerprint": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9",
     "templatePackageVersions": {
       "com.unity.render-pipelines.universal": "17.6.0",
       "com.unity.inputsystem": "1.19.0",
@@ -60,14 +60,105 @@
       "resolution": "1920×1080",
       "runtimeSha256": "dabc94a30e31f164c30323fdf5e93ab3bb53a3fb2e75358a724e48a05db24d9e",
       "report": "m0/smoke-receipt.json"
-    }
+    },
+    "M1Probe": {
+      "passed": true,
+      "checks": 38,
+      "report": "m1/probe-receipt.json"
+    },
+    "unityBuild": "PASS: standalone Linux x86_64 Player, 105082241 bytes reported by BuildPipeline",
+    "playerAcceptance": {
+      "campaign": {
+        "passed": true,
+        "checks": 48,
+        "turn": 27,
+        "cities": 2,
+        "report": "main/campaign-receipt.json"
+      },
+      "reload": {
+        "passed": true,
+        "checks": 14,
+        "turn": 28,
+        "cities": 2,
+        "report": "main/reload-receipt.json"
+      },
+      "growth": {
+        "passed": true,
+        "checks": 16,
+        "turn": 60,
+        "cities": 2,
+        "report": "main/growth-receipt.json"
+      }
+    },
+    "performance": {
+      "resolution": "1920×1080",
+      "renderScale": 1,
+      "cpu": "Intel(R) Xeon(R) W-10855M CPU @ 2.80GHz",
+      "gpu": "Mesa Intel(R) UHD Graphics P630 (CML GT2)",
+      "settings": {
+        "renderer": "Forward",
+        "msaa": 2,
+        "hdr": false,
+        "postProcessing": false,
+        "ssao": false,
+        "shadowResolution": 1024,
+        "shadowDistanceMetres": 110
+      },
+      "measurements": [
+        {
+          "phase": "campaign",
+          "view": "walk",
+          "frames": 240,
+          "timingSamples": 240,
+          "meanMs": 9.512414932250977,
+          "p95Ms": 14.441829681396484,
+          "fps": 105.12577819824219,
+          "meanCpuMs": 9.512528766666664,
+          "meanGpuMs": 0.0
+        },
+        {
+          "phase": "reload",
+          "view": "strategy",
+          "frames": 240,
+          "timingSamples": 240,
+          "meanMs": 11.424524307250977,
+          "p95Ms": 16.0710391998291,
+          "fps": 87.53099822998047,
+          "meanCpuMs": 11.419399766666666,
+          "meanGpuMs": 0.0
+        },
+        {
+          "phase": "reload",
+          "view": "walk",
+          "frames": 240,
+          "timingSamples": 240,
+          "meanMs": 9.769640922546387,
+          "p95Ms": 14.808942794799805,
+          "fps": 102.35791015625,
+          "meanCpuMs": 9.78934585416666,
+          "meanGpuMs": 0.0
+        }
+      ],
+      "sampling": "90 warm-up frames then 240 frames with the 60 FPS gameplay cap temporarily disabled. GPU timestamps unavailable on this OpenGL driver (0 in raw receipts).",
+      "target60FpsAndP95Under20Ms": true,
+      "twoCityTenUnitTurnMs": 0.3406
+    },
+    "inputVerification": "Scripted keyboard/mouse devices drive the real controller. Resize is an actual Player window resize. Focus-loss callback is injected; no claim of manual OS focus testing.",
+    "visualReview": "Actual Player screenshots reviewed for FBX orientation, ground scale, chunk seams, fog, city footprints and readable Cyrillic. Original DOS media excluded from Game."
   },
   "pending": [
-    "6x6 probe Linux Player",
-    "24x24 campaign and restart in Linux Player",
-    "Actual game screenshots",
-    "1080p frame-time measurements",
-    "Release archive extraction and launch",
-    "Public GitHub Release"
-  ]
+    "Fresh release archive extraction and launch",
+    "Public GitHub Release authentication, upload and delivered-artifact launch"
+  ],
+  "milestones": {
+    "M0": "PASS: pinned tools, licensed Editor import, rules/scenario, empty Linux launch",
+    "M1": "PASS: 6x6 scale and walk probe, 38 checks, actual screenshots",
+    "M2": "PASS: independent deterministic rules and command validation, targeted EditMode tests",
+    "M3": "PASS: 24x24 island, exploration, known-only paths, safe walk and unchanged state",
+    "M4": "PASS: founding, income, growth, starvation/ownership tests and three settlement stages",
+    "M5": "PASS: militia turn 7, settler turn 22, second city turn 27 without grants",
+    "M6": "PASS: own/CC0 assets, corrected import axes, static batching, visual review",
+    "M7": "PASS: atomic save/backup, separate-process reload, identical next command and camera",
+    "M8": "Player/tests/performance PASS; archive extraction and public Release delivery pending"
+  }
 }

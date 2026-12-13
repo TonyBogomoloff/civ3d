@@ -19,3 +19,5 @@ __pycache__/
 *.save.json
 /Game/MemoryCaptures/
 /Game/Recordings/
+/Game/Assets/Resources/PerformanceTestRunInfo.json*
+/Game/Assets/Resources/PerformanceTestRunSettings.json*

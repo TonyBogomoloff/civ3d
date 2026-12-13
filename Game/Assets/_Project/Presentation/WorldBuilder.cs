@@ -75,11 +75,15 @@ namespace Civ3D.Presentation
             var gridMat=Material("Universal Render Pipeline/Unlit",Color.Lerp(Palette.Grass,Palette.Shadow,.55f));
             gridObject=MakeMeshObject("Grid",gridMesh,gridMat,terrainRoot,false);
             wallMesh=new Mesh{name="Opaque unknown boundary"};owned.Add(wallMesh);
-            MakeMeshObject("Boundary",wallMesh,fogMaterial,walkWalls,false);
+            MakeMeshObject("Boundary",wallMesh,Material("Universal Render Pipeline/Unlit",Palette.Sky),walkWalls,false);
             selection=Line("Selected tile",.22f);selection.loop=true;
             pathLine=Line("Route preview",.32f);pathLine.startColor=pathLine.endColor=Palette.Accent;
             decorations=new GameObject[state.tiles.Length];
             for(int i=0;i<state.tiles.Length;i++)BuildDecor(i);
+            var importedMeshes=new HashSet<Mesh>(decorRoot.GetComponentsInChildren<MeshFilter>().Select(f=>f.sharedMesh));
+            StaticBatchingUtility.Combine(decorRoot.gameObject);
+            foreach(var mesh in decorRoot.GetComponentsInChildren<MeshFilter>().Select(f=>f.sharedMesh).Distinct())
+                if(mesh!=null&&!importedMeshes.Contains(mesh))owned.Add(mesh);
             Refresh();
         }
         void Clear()
@@ -104,7 +108,7 @@ namespace Civ3D.Presentation
                 float wx=tx*TileSize+x*6,wz=ty*TileSize+y*6;
                 Vector3 a=new Vector3(wx,Height(wx,wz),wz),b=new Vector3(wx,Height(wx,wz+6),wz+6),
                     c=new Vector3(wx+6,Height(wx+6,wz+6),wz+6),d=new Vector3(wx+6,Height(wx+6,wz),wz);
-                foreach(var p in new[]{a,b,c,a,c,d}){tris.Add(verts.Count);verts.Add(p);colors.Add(GroundColor(p.x,p.z));}
+                foreach(var p in new[]{a,b,c,a,c,d}){tris.Add(verts.Count);verts.Add(p);colors.Add(GroundColor(p.x,p.z).linear);}
             }
             var m=new Mesh{name="Terrain "+tx+","+ty};m.SetVertices(verts);m.SetColors(colors);m.SetTriangles(tris,0);m.RecalculateNormals();m.RecalculateBounds();owned.Add(m);
             MakeMeshObject(m.name,m,groundMaterial,terrainRoot,true);
@@ -118,16 +122,16 @@ namespace Civ3D.Presentation
         public GameObject Model(string key,Transform parent,Vector3 position,Quaternion rotation,float scale=1)
         {
             if(!models.TryGetValue(key,out var prefab)){prefab=Resources.Load<GameObject>("Art/"+key);models[key]=prefab;}
-            GameObject o;
-            if(prefab!=null)o=Instantiate(prefab,parent);
+            var o=new GameObject(key.Substring(key.LastIndexOf('/')+1));o.transform.SetParent(parent,false);
+            if(prefab!=null)Instantiate(prefab,o.transform,false);
             else
             {
-                o=GameObject.CreatePrimitive(key.Contains("tree")?PrimitiveType.Capsule:PrimitiveType.Cube);o.transform.SetParent(parent,false);
-                o.transform.localScale=key.Contains("tree")?new Vector3(3,5,3):new Vector3(3,2,3);
-                o.GetComponent<Renderer>().sharedMaterial=groundMaterial;Destroy(o.GetComponent<Collider>());
+                var fallback=GameObject.CreatePrimitive(key.Contains("tree")?PrimitiveType.Capsule:PrimitiveType.Cube);fallback.transform.SetParent(o.transform,false);
+                fallback.transform.localScale=key.Contains("tree")?new Vector3(3,5,3):new Vector3(3,2,3);
+                fallback.GetComponent<Renderer>().sharedMaterial=groundMaterial;Destroy(fallback.GetComponent<Collider>());
             }
-            o.name=key.Substring(key.LastIndexOf('/')+1);o.transform.position=position;o.transform.rotation=rotation;
-            if(prefab!=null)o.transform.localScale=Vector3.one*scale;
+            // Placement and colliders use Unity's upright axes; the FBX child retains its import correction.
+            o.transform.position=position;o.transform.rotation=rotation;o.transform.localScale=Vector3.one*scale;
             return o;
         }
         void BuildDecor(int i)
@@ -136,10 +140,12 @@ namespace Civ3D.Presentation
             int x=i%State.width,y=i/State.width;
             var root=Root("Cell "+x+","+y,decorRoot);decorations[i]=root.gameObject;
             var random=new System.Random(State.visualSeed+i*7919);
-            int count=tile.terrain==TerrainKind.Forest?5:tile.terrain==TerrainKind.Mountains?2:tile.terrain==TerrainKind.Hills?2:((i*7)%11==0?1:0);
+            int count=tile.terrain==TerrainKind.Forest?16:tile.terrain==TerrainKind.Mountains?2:tile.terrain==TerrainKind.Hills?2:((i*7)%11==0?1:0);
             for(int k=0;k<count;k++)
             {
                 float px=(x+.16f+(float)random.NextDouble()*.68f)*TileSize,pz=(y+.16f+(float)random.NextDouble()*.68f)*TileSize;
+                if(tile.terrain==TerrainKind.Forest)
+                {px=(x+.12f+(k%4+(float)random.NextDouble()*.45f)*.22f)*TileSize;pz=(y+.12f+(k/4+(float)random.NextDouble()*.45f)*.22f)*TileSize;}
                 string key=tile.terrain==TerrainKind.Forest?new[]{"tree_oak","tree_pine","tree_birch"}[k%3]:tile.terrain==TerrainKind.Mountains?"rock_large":tile.terrain==TerrainKind.Hills?"rock_small":"bush";
                 var o=Model("Environment/"+key,root,new Vector3(px,Height(px,pz),pz),Quaternion.Euler(0,random.Next(360),0),.85f+(float)random.NextDouble()*.3f);
                 if(tile.terrain==TerrainKind.Forest)Obstacle(o, new Vector3(.65f,3.8f,.65f),new Vector3(0,1.9f,0));
@@ -179,7 +185,7 @@ namespace Civ3D.Presentation
             if(Cities.TryGetValue(c.id,out var old))Destroy(old.gameObject);
             var root=Root(c.name,objectRoot);Cities[c.id]=root;cityStages[c.id]=stage;
             Vector3 center=Center(c.x,c.y);root.position=center;
-            Vector2[] positions={new Vector2(-6,4),new Vector2(6,4),new Vector2(-6,-5),new Vector2(6,-5),new Vector2(0,8),new Vector2(-9,0),new Vector2(9,0)};
+            Vector2[] positions={new Vector2(-7,6),new Vector2(7,6),new Vector2(-7,-6),new Vector2(7,-6),new Vector2(0,9),new Vector2(-9,0),new Vector2(9,0)};
             int houses=stage==1?3:stage==2?5:7;
             for(int i=0;i<houses;i++)
             {
@@ -216,6 +222,14 @@ namespace Civ3D.Presentation
                     for(int k=0;k<4;k++){var p=Vector3.Lerp(a,b,k/4f);var q=Vector3.Lerp(a,b,(k+1)/4f);p.y=Height(p.x,p.z)+.09f;q.y=Height(q.x,q.z)+.09f;grid.Add(p);grid.Add(q);}
                     if(!State.Contains(nx,ny)||!State.Tile(nx,ny).explored)
                     {
+                        for(int k=0;k<4;k++)
+                        {
+                            var p=Vector3.Lerp(a,b,k/4f);var q=Vector3.Lerp(a,b,(k+1)/4f);
+                            var lowP=p;var lowQ=q;lowP.y=lowQ.y=-5;
+                            p.y=Mathf.Max(1,Height(p.x,p.z));q.y=Mathf.Max(1,Height(q.x,q.z));
+                            int edge=vertices.Count;vertices.AddRange(new[]{lowP,lowQ,q,p});
+                            triangles.AddRange(new[]{edge,edge+1,edge+2,edge,edge+2,edge+3,edge+2,edge+1,edge,edge+3,edge+2,edge});
+                        }
                         int w=walls.Count;a.y=-5;b.y=-5;walls.AddRange(new[]{a,b,b+Vector3.up*125,a+Vector3.up*125});
                         wallTris.AddRange(new[]{w,w+1,w+2,w,w+2,w+3,w+2,w+1,w,w+3,w+2,w});
                     }

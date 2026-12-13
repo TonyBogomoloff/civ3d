@@ -1,0 +1,39 @@
+{
+  "phase": "growth",
+  "build": "0.1.0",
+  "utc": "2026-12-13T23:05:18.1939490Z",
+  "cpu": "Intel(R) Xeon(R) W-10855M CPU @ 2.80GHz",
+  "gpu": "Mesa Intel(R) UHD Graphics P630 (CML GT2)",
+  "resolution": "1920×1080",
+  "error": "",
+  "passed": true,
+  "turn": 60,
+  "cities": 2,
+  "units": 2,
+  "maxCommandMs": 51.0733,
+  "turnFixtureMs": 0.0,
+  "checks": [
+    "Continue the saved two-city campaign",
+    "Third settlement stage reached by ordinary turns without resource grants",
+    "Third-stage buildings have separate ground footprints",
+    "Safe walk entry: M6-grown-settlement",
+    "Observer eye height is 1.7 metres: M6-grown-settlement",
+    "CharacterController moves through the rendered world: M6-grown-settlement",
+    "Observer remains on explored dry land: M6-grown-settlement",
+    "Walk and strategy keys preserve all logical state: M6-grown-settlement",
+    "Player window resizes during walk",
+    "Focus-loss callback releases the cursor",
+    "Player returns to 1080p after resize",
+    "Pause releases cursor: M6-grown-settlement",
+    "Return releases cursor: M6-grown-settlement",
+    "Camera and selection restored: M6-grown-settlement",
+    "State unchanged after round trip: M6-grown-settlement",
+    "Workers remain unique after both cities grow"
+  ],
+  "screenshots": [
+    "M6-grown-settlement.png",
+    "M6-grown-settlement-walk.png"
+  ],
+  "performance": [],
+  "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9"
+}

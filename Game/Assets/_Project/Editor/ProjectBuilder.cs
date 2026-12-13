@@ -24,6 +24,7 @@ namespace Civ3D.Editor
             PlayerSettings.companyName="Civ3D";PlayerSettings.productName="Первые берега";PlayerSettings.bundleVersion="0.1.0";
             PlayerSettings.defaultScreenWidth=1920;PlayerSettings.defaultScreenHeight=1080;PlayerSettings.fullScreenMode=FullScreenMode.Windowed;
             PlayerSettings.resizableWindow=true;PlayerSettings.runInBackground=true;PlayerSettings.colorSpace=ColorSpace.Linear;
+            PlayerSettings.enableFrameTimingStats=true;
             PlayerSettings.SetScriptingBackend(UnityEditor.Build.NamedBuildTarget.Standalone,ScriptingImplementation.Mono2x);
             PlayerSettings.SetApiCompatibilityLevel(UnityEditor.Build.NamedBuildTarget.Standalone,ApiCompatibilityLevel.NET_Standard);
             PlayerSettings.SetGraphicsAPIs(BuildTarget.StandaloneLinux64,new[]{GraphicsDeviceType.OpenGLCore});
@@ -31,21 +32,35 @@ namespace Civ3D.Editor
             var input=player.FindProperty("activeInputHandler");if(input!=null)input.intValue=1;player.ApplyModifiedPropertiesWithoutUndo();
             var tagSettings=new SerializedObject(AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/TagManager.asset")[0]);
             var layers=tagSettings.FindProperty("layers");layers.GetArrayElementAtIndex(8).stringValue="Ground";layers.GetArrayElementAtIndex(9).stringValue="Obstacles";tagSettings.ApplyModifiedPropertiesWithoutUndo();
-            foreach(string guid in AssetDatabase.FindAssets("t:UniversalRenderPipelineAsset"))
+            foreach(string guid in AssetDatabase.FindAssets("t:UniversalRenderPipelineAsset",new[]{"Assets"}))
             {
                 var urp=AssetDatabase.LoadAssetAtPath<UniversalRenderPipelineAsset>(AssetDatabase.GUIDToAssetPath(guid));
-                urp.supportsHDR=true;urp.msaaSampleCount=2;urp.renderScale=1;urp.shadowDistance=220;urp.mainLightShadowmapResolution=2048;
+                urp.supportsHDR=false;urp.msaaSampleCount=2;urp.renderScale=1;urp.shadowDistance=110;urp.mainLightShadowmapResolution=1024;
+                urp.supportsCameraDepthTexture=false;urp.supportsCameraOpaqueTexture=false;
                 var settings=new SerializedObject(urp);
                 settings.FindProperty("m_MainLightShadowsSupported").boolValue=true;
                 settings.FindProperty("m_SoftShadowsSupported").boolValue=true;
                 settings.ApplyModifiedPropertiesWithoutUndo();EditorUtility.SetDirty(urp);
             }
+            ConfigureRenderers();
             MakeUi();MakeAtmosphere();ImportArt();
             Directory.CreateDirectory(Root+"Scenes");
             MakeScene("Bootstrap",false,false);MakeScene("Island",false,true);MakeScene("VisualProbe",true,true);
             EditorBuildSettings.scenes=new[]{new EditorBuildSettingsScene(Root+"Scenes/Bootstrap.unity",true),new EditorBuildSettingsScene(Root+"Scenes/Island.unity",true)};
             AssetDatabase.SaveAssets();EditorSceneManager.OpenScene(Root+"Scenes/Bootstrap.unity");
             Debug.Log("Civ3D project configured: URP, input, 3 scenes, catalog, Linux.");
+        }
+        static void ConfigureRenderers()
+        {
+            foreach(string guid in AssetDatabase.FindAssets("t:UniversalRendererData",new[]{"Assets"}))
+            {
+                var renderer=AssetDatabase.LoadAssetAtPath<UniversalRendererData>(AssetDatabase.GUIDToAssetPath(guid));
+                renderer.renderingMode=RenderingMode.Forward;renderer.depthPrimingMode=DepthPrimingMode.Disabled;
+                // URP still calls Create on disabled features, whose resources may have been stripped.
+                foreach(var feature in renderer.rendererFeatures.Where(f=>f!=null&&f.GetType().Name=="ScreenSpaceAmbientOcclusion").ToArray())
+                {renderer.rendererFeatures.Remove(feature);UnityEngine.Object.DestroyImmediate(feature,true);}
+                EditorUtility.SetDirty(renderer);
+            }
         }
         static void MakeScene(string name,bool probe,bool start)
         {
@@ -74,7 +89,7 @@ namespace Civ3D.Editor
             if(profile==null){profile=ScriptableObject.CreateInstance<VolumeProfile>();AssetDatabase.CreateAsset(profile,path);}
             Add<Tonemapping>(profile).mode.Override(TonemappingMode.Neutral);
             var color=Add<ColorAdjustments>(profile);color.contrast.Override(6);color.saturation.Override(2);
-            Add<Vignette>(profile).intensity.Override(.13f);var bloom=Add<Bloom>(profile);bloom.intensity.Override(.12f);bloom.threshold.Override(1.2f);
+            Add<Vignette>(profile).intensity.Override(.13f);var bloom=Add<Bloom>(profile);bloom.intensity.Override(0);
             EditorUtility.SetDirty(profile);
             var sky=CreateMaterial("IslandSky","Skybox/Procedural",Presentation.Palette.Sky,Root+"Resources/Rendering/");
             sky.SetColor("_SkyTint",Presentation.Palette.Sky);sky.SetColor("_GroundColor",Presentation.Palette.Shadow);sky.SetFloat("_AtmosphereThickness",.7f);sky.SetFloat("_Exposure",1.1f);EditorUtility.SetDirty(sky);
@@ -104,7 +119,7 @@ namespace Civ3D.Editor
             foreach(string path in Directory.GetFiles(Root+"Resources/Art","*.fbx",SearchOption.AllDirectories))
             {
                 var importer=(ModelImporter)AssetImporter.GetAtPath(path);importer.globalScale=1;importer.useFileScale=true;
-                importer.bakeAxisConversion=true;importer.importAnimation=false;importer.isReadable=false;
+                importer.bakeAxisConversion=true;importer.importAnimation=false;importer.isReadable=path.Contains("/Environment/");
                 importer.materialImportMode=ModelImporterMaterialImportMode.ImportStandard;
                 importer.SaveAndReimport();
                 var materials=AssetDatabase.LoadAllAssetsAtPath(path).OfType<Material>().ToArray();
@@ -138,6 +153,19 @@ namespace Civ3D.Editor
             var error=Simulation.Validate(scenario.Create());if(error!=null)throw new Exception(error);
             Debug.Log("Catalog validation passed.");
         }
+        public static void AuditCatalog()
+        {
+            foreach(string name in new[]{"Environment/tree_oak","Environment/house_a","Units/militia","Units/settlers"})
+            {
+                var prefab=Resources.Load<GameObject>("Art/"+name);var instance=UnityEngine.Object.Instantiate(prefab);
+                var renderers=instance.GetComponentsInChildren<Renderer>();var bounds=renderers[0].bounds;
+                foreach(var renderer in renderers)bounds.Encapsulate(renderer.bounds);
+                Debug.Log("ASSET_AUDIT "+name+" rootEuler="+prefab.transform.localEulerAngles+" rootScale="+prefab.transform.localScale+" importedBounds="+bounds.size);
+                instance.transform.rotation=Quaternion.identity;bounds=renderers[0].bounds;
+                foreach(var renderer in renderers)bounds.Encapsulate(renderer.bounds);
+                Debug.Log("ASSET_AUDIT "+name+" forcedIdentityBounds="+bounds.size);UnityEngine.Object.DestroyImmediate(instance);
+            }
+        }
         public static void BuildLinux(){Build(false);}
         public static void BuildProbe(){Build(true);}
         public static void BuildEmpty()
@@ -153,7 +181,7 @@ namespace Civ3D.Editor
         }
         static void Build(bool probe)
         {
-            ValidateCatalog();AssetDatabase.SaveAssets();
+            ConfigureRenderers();ValidateCatalog();AssetDatabase.SaveAssets();
             string repository=Path.GetFullPath(Path.Combine(Application.dataPath,"../.."));
             string directory=Path.Combine(repository,"Builds",probe?"Linux-m1":"Linux");Directory.CreateDirectory(directory);
             var options=new BuildPlayerOptions{scenes=probe?new[]{Root+"Scenes/VisualProbe.unity"}:new[]{Root+"Scenes/Bootstrap.unity",Root+"Scenes/Island.unity"},

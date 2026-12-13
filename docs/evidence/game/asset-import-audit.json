@@ -1,0 +1,14 @@
+{
+  "editor": "6000.6.0f1",
+  "finding": "Preserve the FBX root axis correction below an upright placement wrapper.",
+  "measurements": [
+    "ASSET_AUDIT Environment/tree_oak rootEuler=(89.98, 0.00, 0.00) rootScale=(1.00, 1.00, 1.00) importedBounds=(3.34, 6.40, 3.86)",
+    "ASSET_AUDIT Environment/tree_oak forcedIdentityBounds=(3.34, 3.86, 6.40)",
+    "ASSET_AUDIT Environment/house_a rootEuler=(89.98, 0.00, 0.00) rootScale=(1.00, 1.00, 1.00) importedBounds=(5.28, 3.90, 4.71)",
+    "ASSET_AUDIT Environment/house_a forcedIdentityBounds=(5.28, 4.71, 3.90)",
+    "ASSET_AUDIT Units/militia rootEuler=(89.98, 0.00, 0.00) rootScale=(1.00, 1.00, 1.00) importedBounds=(1.07, 2.04, 0.35)",
+    "ASSET_AUDIT Units/militia forcedIdentityBounds=(1.07, 0.35, 2.04)",
+    "ASSET_AUDIT Units/settlers rootEuler=(89.98, 0.00, 0.00) rootScale=(1.00, 1.00, 1.00) importedBounds=(1.70, 1.65, 2.71)",
+    "ASSET_AUDIT Units/settlers forcedIdentityBounds=(1.70, 2.71, 1.65)"
+  ]
+}
