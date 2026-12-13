@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-13T20:11:35.159502+00:00",
-  "status": "blocked_on_unity_license",
+  "checkedAt": "2026-12-13T22:31:19.024244+00:00",
+  "status": "linux_player_acceptance_in_progress",
   "editor": "6000.6.0f1",
   "cli": "1.3.0",
   "blender": "4.5.9 LTS",
@@ -35,28 +35,39 @@
       "militia.fbx": "639f7a7860ce7999931941084cc4d95b28a1f4e96782fae354930a9ba7fc3c5c",
       "Textures/Civ1UnitPalette.png": "9df159ffb105eddee01cfdb608ae7d0e168ec3417de69991ca54cefc60da1014"
     },
-    "runtimeFingerprint": "Verified that changing a managed assembly changes the receipt fingerprint; no actual Player available yet",
+    "runtimeFingerprint": "Actual M0 Linux Player hashed and launched; final gameplay Player still pending",
     "templatePackageVersions": {
       "com.unity.render-pipelines.universal": "17.6.0",
       "com.unity.inputsystem": "1.19.0",
-      "com.unity.test-framework": "1.8.0"
+      "com.unity.test-framework": "1.8.0",
+      "com.unity.pipeline": "1.1.0"
+    },
+    "unityEditorImport": "PASS: real CLI-created project, .meta, three scenes and URP materials configured in licensed Editor",
+    "targetedEditMode": {
+      "initial": {
+        "passed": 5,
+        "failed": 1,
+        "report": "editmode.xml"
+      },
+      "fixedSaveBackupRegression": {
+        "passed": 1,
+        "failed": 0,
+        "report": "editmode.rerun.xml"
+      }
+    },
+    "M0LinuxPlayer": {
+      "passed": true,
+      "resolution": "1920×1080",
+      "runtimeSha256": "dabc94a30e31f164c30323fdf5e93ab3bb53a3fb2e75358a724e48a05db24d9e",
+      "report": "m0/smoke-receipt.json"
     }
   },
   "pending": [
-    "Unity project creation and package resolution",
-    "Unity asset import and .meta generation",
-    "EditMode test execution",
     "6x6 probe Linux Player",
     "24x24 campaign and restart in Linux Player",
     "Actual game screenshots",
     "1080p frame-time measurements",
     "Release archive extraction and launch",
     "Public GitHub Release"
-  ],
-  "blocker": {
-    "editorExit": 198,
-    "cliSignedIn": false,
-    "licenseActive": false,
-    "message": "Unity could not check its license; interactive CLI sign-in attempts expired without completion."
-  }
+  ]
 }

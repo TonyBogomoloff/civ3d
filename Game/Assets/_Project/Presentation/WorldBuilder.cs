@@ -52,7 +52,8 @@ namespace Civ3D.Presentation
         Material Material(string shader,Color color)
         {
             var s=Shader.Find(shader);if(s==null)throw new InvalidOperationException("Не найден shader "+shader);
-            var m=new Material(s){color=color};m.SetColor("_BaseColor",color);owned.Add(m);return m;
+            var m=new Material(s);if(m.HasProperty("_BaseColor"))m.SetColor("_BaseColor",color);
+            else if(m.HasProperty("_Color"))m.SetColor("_Color",color);owned.Add(m);return m;
         }
         public void Build(GameState state)
         {

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 22:19:21Z" end-time="2026-12-13 22:19:22Z" duration="0.3070282">
+  <test-suite type="TestSuite" id="1000" name="Первые берега" fullname="Первые берега" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-13 22:19:21Z" end-time="2026-12-13 22:19:22Z" duration="0.307028" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1008" name="Civ3D.Tests.dll" fullname="/home/tony/Documents/ChatGPT/civ 3d/Game/Library/ScriptAssemblies/Civ3D.Tests.dll" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-13 22:19:22Z" end-time="2026-12-13 22:19:22Z" duration="0.257687" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="3765082" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1009" name="Civ3D" fullname="Civ3D" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-13 22:19:22Z" end-time="2026-12-13 22:19:22Z" duration="0.254763" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1010" name="Tests" fullname="Civ3D.Tests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-13 22:19:22Z" end-time="2026-12-13 22:19:22Z" duration="0.253160" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="RulesAndSaveTests" fullname="Civ3D.Tests.RulesAndSaveTests" classname="Civ3D.Tests.RulesAndSaveTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-13 22:19:22Z" end-time="2026-12-13 22:19:22Z" duration="0.246626" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1007" name="SaveRoundTripHasIdenticalContinuationAndCorruptionPreservesBackup" fullname="Civ3D.Tests.RulesAndSaveTests.SaveRoundTripHasIdenticalContinuationAndCorruptionPreservesBackup" methodname="SaveRoundTripHasIdenticalContinuationAndCorruptionPreservesBackup" classname="Civ3D.Tests.RulesAndSaveTests" runstate="Runnable" seed="364126908" result="Passed" start-time="2026-12-13 22:19:22Z" end-time="2026-12-13 22:19:22Z" duration="0.183201" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /home/tony/.config/unity3d/Civ3D/Первые берега/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -35,7 +35,7 @@ def runtime_digest(player):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--player", type=Path, required=True)
-    parser.add_argument("--phase", choices=["probe", "campaign"], default="campaign")
+    parser.add_argument("--phase", choices=["smoke", "probe", "campaign"], default="campaign")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     player = args.player.resolve(strict=True)
@@ -45,7 +45,7 @@ def main():
     saves = output / "saves"
     if not os.environ.get("DISPLAY") and not os.environ.get("WAYLAND_DISPLAY"):
         sys.exit("A graphics session is required: verification captures actual rendered Player frames.")
-    for phase in (["probe"] if args.phase == "probe" else ["campaign", "reload"]):
+    for phase in ([args.phase] if args.phase != "campaign" else ["campaign", "reload", "growth"]):
         command = [str(player), "-force-glcore", "-screen-fullscreen", "0", "-screen-width", "1920", "-screen-height", "1080",
                    "-logFile", str(output / f"{phase}-player.log"), "--save-directory", str(saves),
                    "--verify-poc", phase, "--verification-output", str(output)]

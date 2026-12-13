@@ -72,7 +72,7 @@ namespace Civ3D.Game
         {
             warning=null;
             try{return Read(Path);}
-            catch(Exception first)when(first is IOException||first is ArgumentException||first is UnauthorizedAccessException)
+            catch(Exception first)when(first is InvalidDataException||first is IOException||first is ArgumentException||first is UnauthorizedAccessException)
             {
                 if(!File.Exists(BackupPath))throw new InvalidDataException("Не удалось загрузить: "+first.Message,first);
                 try{var doc=Read(BackupPath);warning="Основной файл повреждён. Загружена резервная копия; исходные файлы сохранены.";return doc;}

@@ -15,7 +15,9 @@ EDITOR = "6000.6.0f1"
 
 
 def run(*arguments):
-    subprocess.run([UNITY, *map(str, arguments)], cwd=ROOT, check=True)
+    environment = dict(os.environ)
+    environment["TMPDIR"] = environment.get("TMPDIR", "/tmp").rstrip("/") + "/"
+    subprocess.run([UNITY, *map(str, arguments)], cwd=ROOT, env=environment, check=True)
 
 
 def main():
@@ -47,7 +49,7 @@ def main():
     if actual != EDITOR:
         sys.exit(f"Expected Unity {EDITOR}, found {actual}; refusing an implicit project upgrade.")
     run("pipeline", "install", "--project-path", PROJECT)
-    run("run", PROJECT, "--timeout", "600", "--log-file", ROOT / "Builds/configure.log",
+    run("run", PROJECT, "--timeout", "600", "--log-file", ROOT / "Builds/configure.log", "--no-tail",
         "--", "-executeMethod", "Civ3D.Editor.ProjectBuilder.Configure")
 
 

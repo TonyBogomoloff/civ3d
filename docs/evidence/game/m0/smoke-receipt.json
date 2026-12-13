@@ -1,0 +1,23 @@
+{
+  "phase": "smoke",
+  "build": "0.1.0",
+  "utc": "2026-12-13T22:30:38.6889280Z",
+  "cpu": "Intel(R) Xeon(R) W-10855M CPU @ 2.80GHz",
+  "gpu": "Mesa Intel(R) UHD Graphics P630 (CML GT2)",
+  "resolution": "1920×1080",
+  "error": "",
+  "passed": true,
+  "turn": 0,
+  "cities": 0,
+  "units": 0,
+  "maxCommandMs": 0.0,
+  "turnFixtureMs": 0.0,
+  "checks": [
+    "Empty Linux Player starts and renders at 1920×1080"
+  ],
+  "screenshots": [
+    "M0-empty-player.png"
+  ],
+  "performance": [],
+  "runtimeSha256": "dabc94a30e31f164c30323fdf5e93ab3bb53a3fb2e75358a724e48a05db24d9e"
+}

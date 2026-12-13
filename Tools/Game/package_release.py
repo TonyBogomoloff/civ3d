@@ -21,7 +21,7 @@ def main():
     if not (build / "Civ3D.x86_64").exists():
         parser.error("Linux Player is missing")
     fingerprint = runtime_digest(build / "Civ3D.x86_64")
-    for phase in ("campaign", "reload"):
+    for phase in ("campaign", "reload", "growth"):
         receipt = json.loads((args.receipts / (phase + "-receipt.json")).read_text())
         if not receipt.get("passed"):
             parser.error(f"{phase} is not verified")
@@ -40,7 +40,7 @@ def main():
         shutil.copytree(ROOT / "Game/Assets/ThirdParty/Licenses", destination / "Licenses",
                         ignore=shutil.ignore_patterns("*.meta"))
         (destination / "VERSION.json").write_text(json.dumps({"version":"0.1.0","commit":commit,"editor":"6000.6.0f1"}, indent=2)+"\n")
-        for phase in ("campaign", "reload"):
+        for phase in ("campaign", "reload", "growth"):
             shutil.copy2(args.receipts / (phase + "-receipt.json"), destination / (phase + "-receipt.json"))
         with tarfile.open(archive, "w:gz") as output:
             output.add(destination, arcname=name)

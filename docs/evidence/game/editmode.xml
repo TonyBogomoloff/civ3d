@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="6" result="Failed(Child)" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.536768">
+  <test-suite type="TestSuite" id="1000" name="Первые берега" fullname="Первые берега" runstate="Runnable" testcasecount="6" result="Failed" site="Child" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.536768" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1008" name="Civ3D.Tests.dll" fullname="/home/tony/Documents/ChatGPT/civ 3d/Game/Library/ScriptAssemblies/Civ3D.Tests.dll" runstate="Runnable" testcasecount="6" result="Failed" site="Child" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.487288" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="3763102" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1009" name="Civ3D" fullname="Civ3D" runstate="Runnable" testcasecount="6" result="Failed" site="Child" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.484810" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1010" name="Tests" fullname="Civ3D.Tests" runstate="Runnable" testcasecount="6" result="Failed" site="Child" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.483149" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1001" name="RulesAndSaveTests" fullname="Civ3D.Tests.RulesAndSaveTests" classname="Civ3D.Tests.RulesAndSaveTests" runstate="Runnable" testcasecount="6" result="Failed" site="Child" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.476939" total="6" passed="5" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1005" name="DeficitsAndSharedWorkersRespectStableOwnership" fullname="Civ3D.Tests.RulesAndSaveTests.DeficitsAndSharedWorkersRespectStableOwnership" methodname="DeficitsAndSharedWorkersRespectStableOwnership" classname="Civ3D.Tests.RulesAndSaveTests" runstate="Runnable" seed="1674821610" result="Passed" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.197303" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="FrontierPreviewDoesNotReadHiddenTerrainOrRevealRejectedWater" fullname="Civ3D.Tests.RulesAndSaveTests.FrontierPreviewDoesNotReadHiddenTerrainOrRevealRejectedWater" methodname="FrontierPreviewDoesNotReadHiddenTerrainOrRevealRejectedWater" classname="Civ3D.Tests.RulesAndSaveTests" runstate="Runnable" seed="406454477" result="Passed" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.019324" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="GrowthPopulationGateAndProductionAreAppliedOnce" fullname="Civ3D.Tests.RulesAndSaveTests.GrowthPopulationGateAndProductionAreAppliedOnce" methodname="GrowthPopulationGateAndProductionAreAppliedOnce" classname="Civ3D.Tests.RulesAndSaveTests" runstate="Runnable" seed="2100039105" result="Passed" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.010075" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="InvalidMovementCannotChangeStateAndExpensiveTerrainUsesTheWholeTurn" fullname="Civ3D.Tests.RulesAndSaveTests.InvalidMovementCannotChangeStateAndExpensiveTerrainUsesTheWholeTurn" methodname="InvalidMovementCannotChangeStateAndExpensiveTerrainUsesTheWholeTurn" classname="Civ3D.Tests.RulesAndSaveTests" runstate="Runnable" seed="1895685250" result="Passed" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.009750" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="PreparedIslandReachesTwoCitiesWithinThirtyTurns" fullname="Civ3D.Tests.RulesAndSaveTests.PreparedIslandReachesTwoCitiesWithinThirtyTurns" methodname="PreparedIslandReachesTwoCitiesWithinThirtyTurns" classname="Civ3D.Tests.RulesAndSaveTests" runstate="Runnable" seed="1358461756" result="Passed" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.081757" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="SaveRoundTripHasIdenticalContinuationAndCorruptionPreservesBackup" fullname="Civ3D.Tests.RulesAndSaveTests.SaveRoundTripHasIdenticalContinuationAndCorruptionPreservesBackup" methodname="SaveRoundTripHasIdenticalContinuationAndCorruptionPreservesBackup" classname="Civ3D.Tests.RulesAndSaveTests" runstate="Runnable" seed="1837335396" result="Failed" label="Error" start-time="2026-12-13 22:17:23Z" end-time="2026-12-13 22:17:23Z" duration="0.073957" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <failure>
+                <message><![CDATA[System.IO.InvalidDataException : JSON сохранения повреждён.
+  ----> System.ArgumentException : JSON parse error: Invalid value.]]></message>
+                <stack-trace><![CDATA[  at Civ3D.Game.SaveService.Decode (System.String json) [0x0002b] in /home/tony/Documents/ChatGPT/civ 3d/Game/Assets/_Project/Game/SaveService.cs:36 
+  at Civ3D.Game.SaveService.Read (System.String path) [0x0001e] in /home/tony/Documents/ChatGPT/civ 3d/Game/Assets/_Project/Game/SaveService.cs:69 
+  at Civ3D.Game.SaveService.Load (System.String& warning) [0x00003] in /home/tony/Documents/ChatGPT/civ 3d/Game/Assets/_Project/Game/SaveService.cs:74 
+  at Civ3D.Tests.RulesAndSaveTests.SaveRoundTripHasIdenticalContinuationAndCorruptionPreservesBackup () [0x00128] in /home/tony/Documents/ChatGPT/civ 3d/Game/Assets/_Project/Tests/Editor/RulesAndSaveTests.cs:103 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <fe1d7a670f4f4d078f963f4439913bcb>:0 
+--ArgumentException
+  at (wrapper managed-to-native) UnityEngine.JsonUtility.FromJsonInternal_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,object,System.Type)
+  at UnityEngine.JsonUtility.FromJsonInternal (System.String json, System.Object objectToOverwrite, System.Type type) [0x0002a] in <bb3f7cf2980940298a39badf826c219b>:0 
+  at UnityEngine.JsonUtility.FromJson (System.String json, System.Type type) [0x00053] in /home/bokken/build/output/unity/unity/Modules/JSONSerialize/Public/JsonUtility.bindings.cs:40 
+  at UnityEngine.JsonUtility.FromJson[T] (System.String json) [0x00000] in /home/bokken/build/output/unity/unity/Modules/JSONSerialize/Public/JsonUtility.bindings.cs:28 
+  at Civ3D.Game.SaveService.Decode (System.String json) [0x00021] in /home/tony/Documents/ChatGPT/civ 3d/Game/Assets/_Project/Game/SaveService.cs:36 ]]></stack-trace>
+              </failure>
+              <output><![CDATA[Saving results to: /home/tony/.config/unity3d/Civ3D/Первые берега/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -53,6 +53,7 @@ namespace Civ3D
                 yield return step;
             }
             receipt.passed=failure==null&&!runtimeError;if(failure!=null)receipt.error=failure;
+            if(!receipt.passed)yield return Capture("FAIL-"+receipt.phase);
             receipt.turn=boot.Session.State.turn;receipt.cities=boot.Session.State.cities.Count;receipt.units=boot.Session.State.units.Count;
             File.WriteAllText(Path.Combine(output,receipt.phase+"-receipt.json"),JsonUtility.ToJson(receipt,true));
             boot.Views.ReleaseMouse();Application.logMessageReceived-=Log;
@@ -124,6 +125,17 @@ namespace Civ3D
                 Check(JsonUtility.ToJson(boot.Session.State)==File.ReadAllText(Path.Combine(output,"expected-next-state.json")),"Next command after restart is deterministic");
                 yield return Capture("M7-reloaded-next-turn");yield return Measure("strategy");
                 yield return Walk("M6-city");yield break;
+            }
+            if(receipt.phase=="growth")
+            {
+                boot.LoadGame();yield return Frames(30);
+                Check(boot.Session.Started&&boot.Session.State.cities.Count==2,"Continue the saved two-city campaign");
+                var growing=boot.Session.State.cities[0];int limit=boot.Session.State.turn+100;
+                while(growing.size<4&&boot.Session.State.turn<limit){Command(CommandKind.EndTurn);yield return null;}
+                Check(growing.size>=4,"Third settlement stage reached by ordinary turns without resource grants");
+                boot.Session.Select(growing.x,growing.y,explicitCity:growing.id);boot.Views.FocusSelection();yield return Frames(40);
+                yield return Capture("M6-grown-settlement");yield return Walk("M6-grown-settlement");
+                Check(Simulation.Validate(boot.Session.State)==null,"Workers remain unique after both cities grow");yield break;
             }
             Check(receipt.phase=="campaign","Known acceptance phase");
             yield return Capture("M7-main-menu");

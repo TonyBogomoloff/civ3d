@@ -90,7 +90,8 @@ namespace Civ3D.Editor
             string path=folder+name+".mat";var mat=AssetDatabase.LoadAssetAtPath<Material>(path);
             var s=Shader.Find(shader);if(s==null)throw new Exception("Missing shader: "+shader);
             if(mat==null){mat=new Material(s){name=name};AssetDatabase.CreateAsset(mat,path);}mat.shader=s;
-            if(mat.HasProperty("_BaseColor"))mat.SetColor("_BaseColor",color);mat.color=color;
+            if(mat.HasProperty("_BaseColor"))mat.SetColor("_BaseColor",color);
+            else if(mat.HasProperty("_Color"))mat.SetColor("_Color",color);
             if(mat.HasProperty("_Smoothness"))mat.SetFloat("_Smoothness",.08f);EditorUtility.SetDirty(mat);return mat;
         }
         public static void ImportArt()
@@ -139,6 +140,17 @@ namespace Civ3D.Editor
         }
         public static void BuildLinux(){Build(false);}
         public static void BuildProbe(){Build(true);}
+        public static void BuildEmpty()
+        {
+            var scene=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
+            var camera=new GameObject("M0 Camera").AddComponent<Camera>();camera.clearFlags=CameraClearFlags.SolidColor;
+            camera.backgroundColor=new Color(.025f,.04f,.065f);camera.gameObject.AddComponent<EmptyPlayerSmoke>();
+            string path=Root+"Scenes/EmptySmoke.unity";EditorSceneManager.SaveScene(scene,path);
+            string directory=Path.GetFullPath(Path.Combine(Application.dataPath,"../../Builds/Linux-m0"));Directory.CreateDirectory(directory);
+            var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{path},locationPathName=Path.Combine(directory,"Civ3D.x86_64"),
+                target=BuildTarget.StandaloneLinux64,options=BuildOptions.None});
+            if(report.summary.result!=BuildResult.Succeeded)throw new Exception("Empty Linux build failed: "+report.summary.result);
+        }
         static void Build(bool probe)
         {
             ValidateCatalog();AssetDatabase.SaveAssets();
