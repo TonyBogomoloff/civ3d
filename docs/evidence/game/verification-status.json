@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-13T20:11:35.159502+00:00",
+  "status": "blocked_on_unity_license",
+  "editor": "6000.6.0f1",
+  "cli": "1.3.0",
+  "blender": "4.5.9 LTS",
+  "verified": {
+    "coreScenario": {
+      "militiaTurn": 7,
+      "settlerTurn": 22,
+      "secondCityTurn": 27,
+      "resourceGrants": false,
+      "duplicateWorkers": false
+    },
+    "csharpApiCompilation": "PASS against installed 6000.6.0f1 engine and URP template assemblies; this is not Editor import",
+    "sourceFormats": "Python, Bash, JSON asmdef and UXML syntax checked",
+    "copiedEnvironmentFbx": [
+      "bush.fbx",
+      "fence.fbx",
+      "hill_cluster.fbx",
+      "house_a.fbx",
+      "house_b.fbx",
+      "house_c.fbx",
+      "mountain_ridge.fbx",
+      "rock_large.fbx",
+      "rock_small.fbx",
+      "settlement_center.fbx",
+      "tree_birch.fbx",
+      "tree_oak.fbx",
+      "tree_pine.fbx",
+      "warehouse.fbx"
+    ],
+    "unitHashes": {
+      "settlers.fbx": "66c1d5c856e9da33be5e4e26298965ae5a7104b2413f8821e54710f9ff502553",
+      "militia.fbx": "639f7a7860ce7999931941084cc4d95b28a1f4e96782fae354930a9ba7fc3c5c",
+      "Textures/Civ1UnitPalette.png": "9df159ffb105eddee01cfdb608ae7d0e168ec3417de69991ca54cefc60da1014"
+    }
+  },
+  "pending": [
+    "Unity project creation and package resolution",
+    "Unity asset import and .meta generation",
+    "EditMode test execution",
+    "6x6 probe Linux Player",
+    "24x24 campaign and restart in Linux Player",
+    "Actual game screenshots",
+    "1080p frame-time measurements",
+    "Release archive extraction and launch",
+    "Public GitHub Release"
+  ],
+  "blocker": {
+    "editorExit": 198,
+    "cliSignedIn": false,
+    "licenseActive": false,
+    "message": "Unity could not check its license; interactive CLI sign-in attempts expired without completion."
+  }
+}

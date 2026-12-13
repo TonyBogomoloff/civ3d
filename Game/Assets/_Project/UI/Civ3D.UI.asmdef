@@ -1,0 +1,1 @@
+{"name":"Civ3D.UI","rootNamespace":"Civ3D.UI","references":["Civ3D.Core","Civ3D.Game","Civ3D.Presentation","Unity.InputSystem"],"autoReferenced":true}

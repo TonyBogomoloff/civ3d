@@ -1,0 +1,1 @@
+{"name":"Civ3D.Presentation","rootNamespace":"Civ3D.Presentation","references":["Civ3D.Core","Civ3D.Game","Unity.InputSystem","Unity.RenderPipelines.Universal.Runtime","Unity.RenderPipelines.Core.Runtime"],"autoReferenced":true}

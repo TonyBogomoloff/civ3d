@@ -1,0 +1,1 @@
+{"name":"Civ3D.Tests","rootNamespace":"Civ3D.Tests","references":["Civ3D.Core","Civ3D.Game"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

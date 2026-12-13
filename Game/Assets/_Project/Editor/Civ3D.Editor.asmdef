@@ -1,0 +1,1 @@
+{"name":"Civ3D.Editor","rootNamespace":"Civ3D.Editor","references":["Civ3D.Core","Civ3D.Game","Civ3D.Presentation","Civ3D.Composition","Unity.RenderPipelines.Universal.Runtime","Unity.RenderPipelines.Core.Runtime"],"includePlatforms":["Editor"],"autoReferenced":true}

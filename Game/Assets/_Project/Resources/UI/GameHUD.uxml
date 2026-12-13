@@ -1,0 +1,35 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="GameHUD.uss" />
+  <ui:VisualElement name="surface" picking-mode="Ignore" class="surface">
+    <ui:VisualElement name="markers" picking-mode="Ignore" class="surface" />
+    <ui:VisualElement name="bar" class="bar panel">
+      <ui:Label text="ПЕРВЫЕ БЕРЕГА" class="brand" />
+      <ui:Label name="resources" class="resources" />
+      <ui:Label name="turn" class="turn" />
+      <ui:Button name="menu-button" text="МЕНЮ  Esc" class="quiet" />
+    </ui:VisualElement>
+    <ui:VisualElement name="goal" class="goal panel">
+      <ui:Label text="ИСТОРИЯ ОСТРОВА" class="eyebrow" />
+      <ui:Label name="objective" class="body" />
+    </ui:VisualElement>
+    <ui:VisualElement name="inspector" class="inspector panel" />
+    <ui:VisualElement name="map-panel" class="map-panel panel">
+      <ui:Label name="map-title" text="ОСТРОВ  /  24 × 24" class="eyebrow" />
+      <ui:Image name="minimap" class="minimap" />
+      <ui:Button name="descend" text="Спуститься   F" class="action" />
+      <ui:Button name="next-turn" text="Следующий ход   ↵" class="primary" />
+    </ui:VisualElement>
+    <ui:VisualElement name="footer" class="footer" picking-mode="Ignore">
+      <ui:Label text="WASD  камера     Колесо  масштаб     СКМ  поворот     ЛКМ  выбор     ПКМ  путь     Tab  юнит" class="small controls" />
+    </ui:VisualElement>
+    <ui:Label name="toast" class="toast" picking-mode="Ignore" />
+    <ui:VisualElement name="walk" class="walk panel">
+      <ui:Label text="НА ЗЕМЛЕ" class="eyebrow" />
+      <ui:Label name="walk-hint" class="body" />
+      <ui:Button name="return" text="Вернуться к карте   F" class="action" />
+    </ui:VisualElement>
+    <ui:VisualElement name="menu" class="menu panel">
+      <ui:VisualElement name="menu-card" class="menu-card" />
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>
