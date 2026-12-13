@@ -119,7 +119,7 @@ namespace Civ3D.Editor
                 importer.SaveAndReimport();
             }
             var atlas=(TextureImporter)AssetImporter.GetAtPath(Root+"Resources/Art/Units/Textures/Civ1UnitPalette.png");
-            if(atlas!=null){atlas.filterMode=FilterMode.Point;atlas.mipmapEnabled=true;atlas.sRGBTexture=true;atlas.textureCompression=TextureImporterCompression.Uncompressed;atlas.SaveAndReimport();}
+            if(atlas!=null){atlas.filterMode=FilterMode.Point;atlas.wrapMode=TextureWrapMode.Clamp;atlas.mipmapEnabled=false;atlas.sRGBTexture=true;atlas.textureCompression=TextureImporterCompression.Uncompressed;atlas.SaveAndReimport();}
             AssetDatabase.SaveAssets();
         }
         public static void ValidateCatalog()
