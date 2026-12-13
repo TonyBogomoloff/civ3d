@@ -1,0 +1,319 @@
+{
+  "schema": 1,
+  "units": "meters",
+  "source_up_axis": "Z",
+  "fbx_up_axis": "Y",
+  "fbx_forward_axis": "-Z",
+  "palette_srgb": {
+    "forest": "#248000",
+    "forest_light": "#189018",
+    "forest_dark": "#205800",
+    "land": "#709030",
+    "grass": "#6CA444",
+    "hill": "#587020",
+    "hill_light": "#84B854",
+    "rock": "#88888C",
+    "rock_dark": "#4C4C4C",
+    "rock_light": "#A4A4A4",
+    "crest": "#E8E8E8",
+    "bark": "#8C5828",
+    "wood": "#A87840",
+    "wall": "#D0C49C",
+    "wall_light": "#ECE8A8",
+    "roof": "#8C5828",
+    "roof_dark": "#704020",
+    "door": "#382C20",
+    "ocean": "#5448A0",
+    "water_light": "#5860C0",
+    "sand": "#D0D888"
+  },
+  "upstream": {
+    "name": "Kenney Nature Kit 2.1",
+    "license": "CC0-1.0",
+    "url": "https://kenney.nl/assets/nature-kit",
+    "download": "https://opengameart.org/sites/default/files/Nature%20Kit%20%282.1%29.zip",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d"
+  },
+  "assets": [
+    {
+      "name": "tree_oak",
+      "dimensions_blender_xyz_m": [
+        3.3432,
+        3.8604,
+        6.4
+      ],
+      "triangles": 196,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/tree_oak.fbx",
+      "blend": "ArtSource/Blender/Environment/tree_oak.blend",
+      "materials": [
+        "Env_bark",
+        "Env_forest",
+        "Env_forest_light"
+      ],
+      "origin": "Kenney Nature Kit 2.1; recolored and scaled",
+      "upstream_model": "tree_oak",
+      "fbx_sha256": "edb4002c9705d3dde1770dc86b8493fa91b39bff22b88434f9e9271722bb70e7"
+    },
+    {
+      "name": "tree_pine",
+      "dimensions_blender_xyz_m": [
+        1.9192,
+        1.9474,
+        7.6
+      ],
+      "triangles": 134,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/tree_pine.fbx",
+      "blend": "ArtSource/Blender/Environment/tree_pine.blend",
+      "materials": [
+        "Env_bark",
+        "Env_forest",
+        "Env_forest_light"
+      ],
+      "origin": "Kenney Nature Kit 2.1; recolored and scaled",
+      "upstream_model": "tree_pineTallA_detailed",
+      "fbx_sha256": "53ff6b4ee7ea7a55d2dfb78ec0206593805488b51c127b28dcf03135f62bc96b"
+    },
+    {
+      "name": "tree_birch",
+      "dimensions_blender_xyz_m": [
+        4.4504,
+        4.0012,
+        7.0
+      ],
+      "triangles": 402,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/tree_birch.fbx",
+      "blend": "ArtSource/Blender/Environment/tree_birch.blend",
+      "materials": [
+        "Env_crest",
+        "Env_forest",
+        "Env_forest_light"
+      ],
+      "origin": "Kenney Nature Kit 2.1; recolored and scaled",
+      "upstream_model": "tree_detailed",
+      "fbx_sha256": "6a4b879c5e9f9504d48d9d48d164f36afecf4c33a54c57f8a2700b519850c7cc"
+    },
+    {
+      "name": "rock_large",
+      "dimensions_blender_xyz_m": [
+        3.4,
+        3.2775,
+        1.8078
+      ],
+      "triangles": 80,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/rock_large.fbx",
+      "blend": "ArtSource/Blender/Environment/rock_large.blend",
+      "materials": [
+        "Env_rock",
+        "Env_rock_dark",
+        "Env_rock_light"
+      ],
+      "origin": "Kenney Nature Kit 2.1; recolored and scaled",
+      "upstream_model": "stone_largeD",
+      "fbx_sha256": "3b43932b48a7d229bb63824da995efd6420e1ed724d357252df23751b5287781"
+    },
+    {
+      "name": "rock_small",
+      "dimensions_blender_xyz_m": [
+        1.25,
+        1.25,
+        0.6625
+      ],
+      "triangles": 16,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/rock_small.fbx",
+      "blend": "ArtSource/Blender/Environment/rock_small.blend",
+      "materials": [
+        "Env_rock",
+        "Env_rock_dark",
+        "Env_rock_light"
+      ],
+      "origin": "Kenney Nature Kit 2.1; recolored and scaled",
+      "upstream_model": "stone_smallA",
+      "fbx_sha256": "f09bd1ca49fff6df34a483c4380315d740e54db4ce4b5e0b8e61d2e4d7eb087f"
+    },
+    {
+      "name": "bush",
+      "dimensions_blender_xyz_m": [
+        1.9,
+        1.9,
+        1.1728
+      ],
+      "triangles": 32,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/bush.fbx",
+      "blend": "ArtSource/Blender/Environment/bush.blend",
+      "materials": [
+        "Env_bark",
+        "Env_forest",
+        "Env_forest_light"
+      ],
+      "origin": "Kenney Nature Kit 2.1; recolored and scaled",
+      "upstream_model": "plant_bush",
+      "fbx_sha256": "48512a75f1b8ec5513fdb67ad4b5c62c6d5128aac0c7ba9b1c6b94cd4de25d7b"
+    },
+    {
+      "name": "house_a",
+      "dimensions_blender_xyz_m": [
+        5.28,
+        4.71,
+        3.9
+      ],
+      "triangles": 140,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/house_a.fbx",
+      "blend": "ArtSource/Blender/Environment/house_a.blend",
+      "materials": [
+        "Env_door",
+        "Env_roof",
+        "Env_wall"
+      ],
+      "origin": "Original procedural geometry",
+      "upstream_model": null,
+      "fbx_sha256": "6e23ba2ceda9e13447ab5054c595d2d27ca9c0db656fcf3b58009e84a5e0dcad"
+    },
+    {
+      "name": "house_b",
+      "dimensions_blender_xyz_m": [
+        4.88,
+        4.71,
+        4.595
+      ],
+      "triangles": 152,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/house_b.fbx",
+      "blend": "ArtSource/Blender/Environment/house_b.blend",
+      "materials": [
+        "Env_door",
+        "Env_roof",
+        "Env_wall"
+      ],
+      "origin": "Original procedural geometry",
+      "upstream_model": null,
+      "fbx_sha256": "62190df99e61d8552d3184efc38910cfb0c50052a73908d757e593ab7258c010"
+    },
+    {
+      "name": "house_c",
+      "dimensions_blender_xyz_m": [
+        5.48,
+        5.69,
+        3.8
+      ],
+      "triangles": 176,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/house_c.fbx",
+      "blend": "ArtSource/Blender/Environment/house_c.blend",
+      "materials": [
+        "Env_door",
+        "Env_roof",
+        "Env_wall"
+      ],
+      "origin": "Original procedural geometry",
+      "upstream_model": null,
+      "fbx_sha256": "f2e3b801fc313aae77ed0b6f3402baee701b7d51bb2fd7ad078b5a9239f38690"
+    },
+    {
+      "name": "settlement_center",
+      "dimensions_blender_xyz_m": [
+        6.08,
+        6.19,
+        4.895
+      ],
+      "triangles": 188,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/settlement_center.fbx",
+      "blend": "ArtSource/Blender/Environment/settlement_center.blend",
+      "materials": [
+        "Env_door",
+        "Env_roof",
+        "Env_wall"
+      ],
+      "origin": "Original procedural geometry",
+      "upstream_model": null,
+      "fbx_sha256": "63725d3615424c73e7b9450b73a4825fefe51179253d70f40d4138cdce082747"
+    },
+    {
+      "name": "warehouse",
+      "dimensions_blender_xyz_m": [
+        6.48,
+        5.41,
+        4.0
+      ],
+      "triangles": 140,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/warehouse.fbx",
+      "blend": "ArtSource/Blender/Environment/warehouse.blend",
+      "materials": [
+        "Env_door",
+        "Env_roof",
+        "Env_wall"
+      ],
+      "origin": "Original procedural geometry",
+      "upstream_model": null,
+      "fbx_sha256": "ace22646cacf5368bfbc56209d6fc68e0899626821ed79bfcf0b430da692c946"
+    },
+    {
+      "name": "fence",
+      "dimensions_blender_xyz_m": [
+        4.2,
+        0.2,
+        1.4
+      ],
+      "triangles": 60,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/fence.fbx",
+      "blend": "ArtSource/Blender/Environment/fence.blend",
+      "materials": [
+        "Env_bark",
+        "Env_wood"
+      ],
+      "origin": "Original procedural geometry",
+      "upstream_model": null,
+      "fbx_sha256": "04568e830fe264bcaad0bec1560e9b94243564768295a0f77c9bb9bf76f4a773"
+    },
+    {
+      "name": "mountain_ridge",
+      "dimensions_blender_xyz_m": [
+        21.0,
+        21.0,
+        7.4167
+      ],
+      "triangles": 516,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/mountain_ridge.fbx",
+      "blend": "ArtSource/Blender/Environment/mountain_ridge.blend",
+      "materials": [
+        "Env_crest",
+        "Env_hill",
+        "Env_rock",
+        "Env_rock_dark"
+      ],
+      "origin": "Original procedural geometry",
+      "upstream_model": null,
+      "fbx_sha256": "05ab4de1fa1f43617c17edfa753089e5dbcda29792b0eb4e26724acb942ccabd"
+    },
+    {
+      "name": "hill_cluster",
+      "dimensions_blender_xyz_m": [
+        21.0,
+        21.0,
+        3.7175
+      ],
+      "triangles": 508,
+      "parts": 1,
+      "fbx": "ArtSource/Exports/Environment/hill_cluster.fbx",
+      "blend": "ArtSource/Blender/Environment/hill_cluster.blend",
+      "materials": [
+        "Env_grass",
+        "Env_hill",
+        "Env_hill_light"
+      ],
+      "origin": "Original procedural geometry",
+      "upstream_model": null,
+      "fbx_sha256": "ec57c1c024e133f460834d490970ab12a2de49e9fcf2267b06e4b3bfff992d98"
+    }
+  ]
+}

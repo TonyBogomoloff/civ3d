@@ -1,0 +1,174 @@
+{
+  "blender": "4.5.9 LTS",
+  "checks": [
+    {
+      "name": "tree_oak",
+      "fbx_roundtrip_m": [
+        3.3432,
+        3.8604,
+        6.4
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "tree_pine",
+      "fbx_roundtrip_m": [
+        1.9192,
+        1.9474,
+        7.6
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "tree_birch",
+      "fbx_roundtrip_m": [
+        4.4504,
+        4.0012,
+        7.0
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "rock_large",
+      "fbx_roundtrip_m": [
+        3.4,
+        3.2775,
+        1.8078
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "rock_small",
+      "fbx_roundtrip_m": [
+        1.25,
+        1.25,
+        0.6625
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "bush",
+      "fbx_roundtrip_m": [
+        1.9,
+        1.9,
+        1.1728
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "house_a",
+      "fbx_roundtrip_m": [
+        5.28,
+        4.71,
+        3.9
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "house_b",
+      "fbx_roundtrip_m": [
+        4.88,
+        4.71,
+        4.595
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "house_c",
+      "fbx_roundtrip_m": [
+        5.48,
+        5.69,
+        3.8
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "settlement_center",
+      "fbx_roundtrip_m": [
+        6.08,
+        6.19,
+        4.895
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "warehouse",
+      "fbx_roundtrip_m": [
+        6.48,
+        5.41,
+        4.0
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    },
+    {
+      "name": "fence",
+      "fbx_roundtrip_m": [
+        4.2,
+        0.2,
+        1.4
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 2
+    },
+    {
+      "name": "mountain_ridge",
+      "fbx_roundtrip_m": [
+        21.0,
+        21.0,
+        7.4167
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 4
+    },
+    {
+      "name": "hill_cluster",
+      "fbx_roundtrip_m": [
+        21.0,
+        21.0,
+        3.7175
+      ],
+      "grounded": true,
+      "editable_source_scene": true,
+      "meshes": 1,
+      "materials": 3
+    }
+  ],
+  "result": "passed"
+}
