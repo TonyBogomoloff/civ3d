@@ -1,0 +1,301 @@
+{
+  "source": "Saved Civilization DOS 474.01 terrain sprites",
+  "rgb_samples": {
+    "land": {
+      "hex": "#709030",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/grassland.png",
+        "references/civ1-original/sprites/terrain/grassland_e.png"
+      ]
+    },
+    "land_mid": {
+      "hex": "#6C983C",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/hills.png",
+        "references/civ1-original/sprites/terrain/hills_e.png"
+      ]
+    },
+    "grass": {
+      "hex": "#6CA444",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/hills.png",
+        "references/civ1-original/sprites/terrain/hills_e.png"
+      ]
+    },
+    "grass_light": {
+      "hex": "#6CB054",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/desert.png",
+        "references/civ1-original/sprites/terrain/desert_e.png"
+      ]
+    },
+    "meadow": {
+      "hex": "#9CBC60",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/desert.png",
+        "references/civ1-original/sprites/terrain/desert_e.png"
+      ]
+    },
+    "shoot": {
+      "hex": "#A4F4A4",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/grassland.png",
+        "references/civ1-original/sprites/terrain/grassland_e.png",
+        "references/civ1-original/sprites/terrain/grassland_es.png"
+      ]
+    },
+    "forest": {
+      "hex": "#248000",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/forest.png",
+        "references/civ1-original/sprites/terrain/forest_e.png",
+        "references/civ1-original/sprites/terrain/forest_es.png"
+      ]
+    },
+    "forest_light": {
+      "hex": "#189018",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/forest.png",
+        "references/civ1-original/sprites/terrain/forest_e.png",
+        "references/civ1-original/sprites/terrain/forest_es.png"
+      ]
+    },
+    "forest_dark": {
+      "hex": "#205800",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/forest.png",
+        "references/civ1-original/sprites/terrain/forest_e.png",
+        "references/civ1-original/sprites/terrain/forest_es.png"
+      ]
+    },
+    "hill": {
+      "hex": "#587020",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/hills.png",
+        "references/civ1-original/sprites/terrain/hills_e.png"
+      ]
+    },
+    "hill_light": {
+      "hex": "#84B854",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/hills.png",
+        "references/civ1-original/sprites/terrain/hills_e.png",
+        "references/civ1-original/sprites/terrain/hills_es.png"
+      ]
+    },
+    "hill_mid": {
+      "hex": "#609830",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/hills.png",
+        "references/civ1-original/sprites/terrain/hills_e.png",
+        "references/civ1-original/sprites/terrain/hills_es.png"
+      ]
+    },
+    "bark": {
+      "hex": "#8C5828",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/game.png",
+        "references/civ1-original/sprites/terrain/gold.png",
+        "references/civ1-original/sprites/terrain/horse.png"
+      ]
+    },
+    "straw": {
+      "hex": "#BCB454",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/mountains.png",
+        "references/civ1-original/sprites/terrain/mountains_e.png",
+        "references/civ1-original/sprites/terrain/mountains_es.png"
+      ]
+    },
+    "sand": {
+      "hex": "#D0D888",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/desert.png",
+        "references/civ1-original/sprites/terrain/desert_e.png",
+        "references/civ1-original/sprites/terrain/desert_es.png"
+      ]
+    },
+    "sand_light": {
+      "hex": "#ECE8A8",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/desert.png",
+        "references/civ1-original/sprites/terrain/desert_e.png",
+        "references/civ1-original/sprites/terrain/desert_es.png"
+      ]
+    },
+    "sand_mid": {
+      "hex": "#E0E098",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/desert.png",
+        "references/civ1-original/sprites/terrain/desert_e.png",
+        "references/civ1-original/sprites/terrain/desert_es.png"
+      ]
+    },
+    "sand_low": {
+      "hex": "#C0CC78",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/desert.png",
+        "references/civ1-original/sprites/terrain/desert_e.png",
+        "references/civ1-original/sprites/terrain/desert_es.png"
+      ]
+    },
+    "sand_edge": {
+      "hex": "#ACC46C",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/desert.png",
+        "references/civ1-original/sprites/terrain/desert_e.png",
+        "references/civ1-original/sprites/terrain/desert_es.png"
+      ]
+    },
+    "rock": {
+      "hex": "#88888C",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/arctic.png",
+        "references/civ1-original/sprites/terrain/arctic_e.png",
+        "references/civ1-original/sprites/terrain/arctic_es.png"
+      ]
+    },
+    "rock_dark": {
+      "hex": "#4C4C4C",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/doe.png",
+        "references/civ1-original/sprites/terrain/fish.png",
+        "references/civ1-original/sprites/terrain/game.png"
+      ]
+    },
+    "rock_deep": {
+      "hex": "#202020",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/mountains.png",
+        "references/civ1-original/sprites/terrain/mountains_e.png",
+        "references/civ1-original/sprites/terrain/mountains_es.png"
+      ]
+    },
+    "rock_light": {
+      "hex": "#A4A4A4",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/mountains.png",
+        "references/civ1-original/sprites/terrain/mountains_e.png",
+        "references/civ1-original/sprites/terrain/mountains_es.png"
+      ]
+    },
+    "snow": {
+      "hex": "#E8E8E8",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/arctic.png",
+        "references/civ1-original/sprites/terrain/arctic_e.png",
+        "references/civ1-original/sprites/terrain/arctic_es.png"
+      ]
+    },
+    "tundra": {
+      "hex": "#A8A8A8",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/arctic.png",
+        "references/civ1-original/sprites/terrain/arctic_e.png",
+        "references/civ1-original/sprites/terrain/arctic_es.png"
+      ]
+    },
+    "tundra_light": {
+      "hex": "#B8B8B8",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/mountains.png",
+        "references/civ1-original/sprites/terrain/mountains_es.png",
+        "references/civ1-original/sprites/terrain/mountains_esw.png"
+      ]
+    },
+    "ice_dark": {
+      "hex": "#00A8A8",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/gems.png",
+        "references/civ1-original/sprites/terrain/river.png"
+      ]
+    },
+    "ice": {
+      "hex": "#88ECE8",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/arctic.png",
+        "references/civ1-original/sprites/terrain/arctic_e.png",
+        "references/civ1-original/sprites/terrain/arctic_es.png"
+      ]
+    },
+    "ice_bright": {
+      "hex": "#0CE0E8",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/arctic.png",
+        "references/civ1-original/sprites/terrain/arctic_e.png",
+        "references/civ1-original/sprites/terrain/arctic_es.png"
+      ]
+    },
+    "ocean": {
+      "hex": "#5448A0",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/ocean.png",
+        "references/civ1-original/sprites/terrain/river.png"
+      ]
+    },
+    "ocean_mid": {
+      "hex": "#544CA8",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/ocean.png",
+        "references/civ1-original/sprites/terrain/river.png"
+      ]
+    },
+    "ocean_light": {
+      "hex": "#5454B4",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/ocean.png",
+        "references/civ1-original/sprites/terrain/river.png"
+      ]
+    },
+    "water": {
+      "hex": "#5860C0",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/jungle.png",
+        "references/civ1-original/sprites/terrain/jungle_e.png"
+      ]
+    },
+    "water_mid": {
+      "hex": "#606CC8",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/mountains.png",
+        "references/civ1-original/sprites/terrain/mountains_ne.png"
+      ]
+    },
+    "water_light": {
+      "hex": "#647CD4",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/river.png",
+        "references/civ1-original/sprites/terrain/river_mouth_e.png"
+      ]
+    },
+    "shallows": {
+      "hex": "#6C8CE0",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/river_mouth_e.png",
+        "references/civ1-original/sprites/terrain/river_mouth_n.png"
+      ]
+    },
+    "pool_light": {
+      "hex": "#749CEC",
+      "found_in": [
+        "references/civ1-original/sprites/terrain/coast_sprite.png",
+        "references/civ1-original/sprites/terrain/swamp.png",
+        "references/civ1-original/sprites/terrain/swamp_e.png"
+      ]
+    }
+  }
+}

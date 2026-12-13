@@ -1,0 +1,1265 @@
+{
+  "schema": 1,
+  "units": "meters",
+  "tile_size_m": 24.0,
+  "grid_resolution": 33,
+  "grid_step_m": 0.75,
+  "local_land_height_m": 0,
+  "local_water_height_m": -2.65,
+  "local_bed_height_m": -6.1,
+  "unity_placement_base_y_m": 3.1,
+  "source_axes": "X east, -Y north, Z up",
+  "fbx_axes": "X east, Y up, Z north",
+  "river_bits": {
+    "N": 1,
+    "E": 2,
+    "S": 4,
+    "W": 8
+  },
+  "coast_water_corner_bits": {
+    "NW": 1,
+    "NE": 2,
+    "SE": 4,
+    "SW": 8
+  },
+  "palette_srgb": {
+    "land": "#709030",
+    "land_mid": "#6C983C",
+    "grass": "#6CA444",
+    "grass_light": "#6CB054",
+    "meadow": "#9CBC60",
+    "shoot": "#A4F4A4",
+    "forest": "#248000",
+    "forest_light": "#189018",
+    "forest_dark": "#205800",
+    "hill": "#587020",
+    "hill_light": "#84B854",
+    "hill_mid": "#609830",
+    "bark": "#8C5828",
+    "straw": "#BCB454",
+    "sand": "#D0D888",
+    "sand_light": "#ECE8A8",
+    "sand_mid": "#E0E098",
+    "sand_low": "#C0CC78",
+    "sand_edge": "#ACC46C",
+    "rock": "#88888C",
+    "rock_dark": "#4C4C4C",
+    "rock_deep": "#202020",
+    "rock_light": "#A4A4A4",
+    "snow": "#E8E8E8",
+    "tundra": "#A8A8A8",
+    "tundra_light": "#B8B8B8",
+    "ice_dark": "#00A8A8",
+    "ice": "#88ECE8",
+    "ice_bright": "#0CE0E8",
+    "ocean": "#5448A0",
+    "ocean_mid": "#544CA8",
+    "ocean_light": "#5454B4",
+    "water": "#5860C0",
+    "water_mid": "#606CC8",
+    "water_light": "#647CD4",
+    "shallows": "#6C8CE0",
+    "pool_light": "#749CEC"
+  },
+  "base_terrain_ids": {
+    "desert": 0,
+    "plains": 1,
+    "grassland": 2,
+    "forest": 3,
+    "hills": 4,
+    "mountains": 5,
+    "tundra": 6,
+    "arctic": 7,
+    "swamp": 8,
+    "jungle": 9,
+    "ocean": 10,
+    "river": 11
+  },
+  "source_edition": "Civilization DOS 474.01 / saved original sprites",
+  "vegetation_source": "Kenney Nature Kit 2.1 / CC0; previously adapted Environment models",
+  "vegetation_license": "ArtSource/Blender/Environment/Source/Kenney/License.txt",
+  "assets": [
+    {
+      "name": "terrain_desert",
+      "kind": "desert",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_desert.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_desert.blend",
+      "fbx_sha256": "574218566e8c9c759933ae66e06d870607e65b3d7f768b0b9c1dc31c94e032fb",
+      "triangles": 2048,
+      "parts": {
+        "ground": "terrain_desert_ground"
+      },
+      "materials": [
+        "Terrain_land",
+        "Terrain_sand",
+        "Terrain_sand_edge",
+        "Terrain_sand_light",
+        "Terrain_sand_low",
+        "Terrain_sand_mid"
+      ]
+    },
+    {
+      "name": "terrain_plains",
+      "kind": "plains",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_plains.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_plains.blend",
+      "fbx_sha256": "1eb4f88017caf088acab578a5aa8f898d1bab87a413085f4bce7300dcd7411d7",
+      "triangles": 2558,
+      "parts": {
+        "ground": "terrain_plains_ground",
+        "details": "terrain_plains_details"
+      },
+      "materials": [
+        "Terrain_land",
+        "Terrain_land_mid",
+        "Terrain_sand_light",
+        "Terrain_straw"
+      ]
+    },
+    {
+      "name": "terrain_grassland",
+      "kind": "grassland",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_grassland.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_grassland.blend",
+      "fbx_sha256": "2c7307549892ac159eeb11834d7b8c185421766e82f571da17b8a656ffe79bf1",
+      "triangles": 2288,
+      "parts": {
+        "ground": "terrain_grassland_ground",
+        "details": "terrain_grassland_details"
+      },
+      "materials": [
+        "Terrain_grass",
+        "Terrain_grass_light",
+        "Terrain_land"
+      ]
+    },
+    {
+      "name": "terrain_forest",
+      "kind": "forest",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_forest.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_forest.blend",
+      "fbx_sha256": "67f5993fbb603e9591135dc8a9b917249816b4f979659584c6ffe75d496aa890",
+      "triangles": 6430,
+      "parts": {
+        "ground": "terrain_forest_ground",
+        "details": "terrain_forest_details"
+      },
+      "materials": [
+        "Terrain_bark",
+        "Terrain_forest",
+        "Terrain_forest_light",
+        "Terrain_grass",
+        "Terrain_grass_light",
+        "Terrain_land"
+      ]
+    },
+    {
+      "name": "terrain_hills",
+      "kind": "hills",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_hills.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_hills.blend",
+      "fbx_sha256": "9783e305398b65dca6fd886cebbc5c2fcaf3f3e94e63c3f6359f5e95d6edbfe1",
+      "triangles": 2048,
+      "parts": {
+        "ground": "terrain_hills_ground"
+      },
+      "materials": [
+        "Terrain_hill",
+        "Terrain_hill_light",
+        "Terrain_hill_mid"
+      ]
+    },
+    {
+      "name": "terrain_mountains",
+      "kind": "mountains",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_mountains.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_mountains.blend",
+      "fbx_sha256": "e8d36c7246aba0c77a2ae3c8322d7ee21ef824da8ab99fae60a7225704e1ecf6",
+      "triangles": 2048,
+      "parts": {
+        "ground": "terrain_mountains_ground"
+      },
+      "materials": [
+        "Terrain_hill",
+        "Terrain_rock",
+        "Terrain_rock_dark",
+        "Terrain_rock_light",
+        "Terrain_snow"
+      ]
+    },
+    {
+      "name": "terrain_tundra",
+      "kind": "tundra",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_tundra.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_tundra.blend",
+      "fbx_sha256": "0a8add0f1812a23e410997c5cae507328ba70fc4520b2c57e1a5d6142613c2e5",
+      "triangles": 2276,
+      "parts": {
+        "ground": "terrain_tundra_ground",
+        "details": "terrain_tundra_details"
+      },
+      "materials": [
+        "Terrain_forest_dark",
+        "Terrain_ice",
+        "Terrain_ice_dark",
+        "Terrain_land",
+        "Terrain_land_mid",
+        "Terrain_tundra",
+        "Terrain_tundra_light"
+      ]
+    },
+    {
+      "name": "terrain_arctic",
+      "kind": "arctic",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_arctic.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_arctic.blend",
+      "fbx_sha256": "25a83c00ea0bf1c3ec0148feb1d17fd3f3ba6ef00f5df9851dcf3a319db7fafd",
+      "triangles": 2118,
+      "parts": {
+        "ground": "terrain_arctic_ground",
+        "details": "terrain_arctic_details"
+      },
+      "materials": [
+        "Terrain_ice",
+        "Terrain_ice_bright",
+        "Terrain_land",
+        "Terrain_land_mid",
+        "Terrain_snow",
+        "Terrain_tundra"
+      ]
+    },
+    {
+      "name": "terrain_swamp",
+      "kind": "swamp",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_swamp.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_swamp.blend",
+      "fbx_sha256": "146298c5f7a0b8315e7b98c0f6ad29427337c7d1dc069aab0be2951fe57687e2",
+      "triangles": 3154,
+      "parts": {
+        "ground": "terrain_swamp_ground",
+        "water": "terrain_swamp_water",
+        "details": "terrain_swamp_details"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "terrain_jungle",
+      "kind": "jungle",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_jungle.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_jungle.blend",
+      "fbx_sha256": "7b6d26988b0000f513dc424f42c2db200e33f4c644f607e12fbb71bbe0584cbd",
+      "triangles": 6670,
+      "parts": {
+        "ground": "terrain_jungle_ground",
+        "water": "terrain_jungle_water",
+        "details": "terrain_jungle_details"
+      },
+      "materials": [
+        "Terrain_bark",
+        "Terrain_forest",
+        "Terrain_forest_light",
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "terrain_ocean",
+      "kind": "ocean",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/terrain_ocean.fbx",
+      "blend": "ArtSource/Blender/Terrain/terrain_ocean.blend",
+      "fbx_sha256": "0382b34afcc2e442d88c78a61497cf8d2170900a6ee45536899c78dc140a9e9f",
+      "triangles": 4096,
+      "parts": {
+        "ground": "terrain_ocean_ground",
+        "water": "terrain_ocean_water"
+      },
+      "materials": [
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid"
+      ]
+    },
+    {
+      "name": "river_isolated",
+      "kind": "river",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_isolated.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_isolated.blend",
+      "fbx_sha256": "328b47f308d765cb8503a0def1ada7ed5eef2a5c8750870f15ee900a47d7f169",
+      "triangles": 2246,
+      "parts": {
+        "ground": "river_isolated_ground",
+        "water": "river_isolated_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_n",
+      "kind": "river",
+      "mask": 1,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_n.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_n.blend",
+      "fbx_sha256": "3f6a9f96fc061f1062b0626e7117a01e32c95914662138024b29c06791c12d4d",
+      "triangles": 2515,
+      "parts": {
+        "ground": "river_n_ground",
+        "water": "river_n_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_e",
+      "kind": "river",
+      "mask": 2,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_e.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_e.blend",
+      "fbx_sha256": "c1fb8c9d9d98bfe692eb056062ed7cfea89922ca5acbb40f4d3f822b54abc6e0",
+      "triangles": 2515,
+      "parts": {
+        "ground": "river_e_ground",
+        "water": "river_e_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_ne",
+      "kind": "river",
+      "mask": 3,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_ne.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_ne.blend",
+      "fbx_sha256": "03c4ce2dd58906aa03e3bd23ed59510e32d07e4e20ed6a89cbe6926c7a8579b0",
+      "triangles": 2774,
+      "parts": {
+        "ground": "river_ne_ground",
+        "water": "river_ne_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_s",
+      "kind": "river",
+      "mask": 4,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_s.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_s.blend",
+      "fbx_sha256": "271abb8957a9dd5c6b00775dfa98cd0743a6291d9c4b15fdac1223b71b4319d2",
+      "triangles": 2515,
+      "parts": {
+        "ground": "river_s_ground",
+        "water": "river_s_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_ns",
+      "kind": "river",
+      "mask": 5,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_ns.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_ns.blend",
+      "fbx_sha256": "69ef3665e0788efa5643f15bdb6f908cfb2396d2b05d3eba942e7c009232a2d1",
+      "triangles": 2784,
+      "parts": {
+        "ground": "river_ns_ground",
+        "water": "river_ns_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_es",
+      "kind": "river",
+      "mask": 6,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_es.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_es.blend",
+      "fbx_sha256": "808cad7e2abb79e59d7267247889389b3346545e59d83d80509817d0aac63991",
+      "triangles": 2760,
+      "parts": {
+        "ground": "river_es_ground",
+        "water": "river_es_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_nes",
+      "kind": "river",
+      "mask": 7,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_nes.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_nes.blend",
+      "fbx_sha256": "3a0d527298efa660714188aee111b13b51096bd60f754a5c4f116618079c1f72",
+      "triangles": 3019,
+      "parts": {
+        "ground": "river_nes_ground",
+        "water": "river_nes_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_w",
+      "kind": "river",
+      "mask": 8,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_w.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_w.blend",
+      "fbx_sha256": "e96b5de77b65a82c0987ab16191078159901fc9f84b90d91320b171abdb698c7",
+      "triangles": 2515,
+      "parts": {
+        "ground": "river_w_ground",
+        "water": "river_w_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_nw",
+      "kind": "river",
+      "mask": 9,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_nw.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_nw.blend",
+      "fbx_sha256": "310e1bc8c46b7a8d7e6009ca158ffef98d083434e0de78aafcd7c68f9fbc3c75",
+      "triangles": 2760,
+      "parts": {
+        "ground": "river_nw_ground",
+        "water": "river_nw_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_ew",
+      "kind": "river",
+      "mask": 10,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_ew.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_ew.blend",
+      "fbx_sha256": "9c438f5af33c1f2ae3ff3dba524851751f5a903ce4ae4f6d7d4af3f494144d95",
+      "triangles": 2784,
+      "parts": {
+        "ground": "river_ew_ground",
+        "water": "river_ew_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_new",
+      "kind": "river",
+      "mask": 11,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_new.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_new.blend",
+      "fbx_sha256": "11469047195ff60d454449b46b7c78dd4c5f5da34f7af82233157d0e5f3ddb2c",
+      "triangles": 3019,
+      "parts": {
+        "ground": "river_new_ground",
+        "water": "river_new_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_sw",
+      "kind": "river",
+      "mask": 12,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_sw.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_sw.blend",
+      "fbx_sha256": "80e933a2da628bc8834439c96a5dc9a083d3b80fcfbd0c7f599137b33ea53abc",
+      "triangles": 2774,
+      "parts": {
+        "ground": "river_sw_ground",
+        "water": "river_sw_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_nsw",
+      "kind": "river",
+      "mask": 13,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_nsw.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_nsw.blend",
+      "fbx_sha256": "1171585ef88fb0785d365dae6b455cc8831e80958c09c02f0b71c9a56d91e344",
+      "triangles": 3019,
+      "parts": {
+        "ground": "river_nsw_ground",
+        "water": "river_nsw_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_esw",
+      "kind": "river",
+      "mask": 14,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_esw.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_esw.blend",
+      "fbx_sha256": "7f6060d938bd42ba4e77dd4bec4431c16089ac7d4ec3789686bcc2eec74df239",
+      "triangles": 3019,
+      "parts": {
+        "ground": "river_esw_ground",
+        "water": "river_esw_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_nesw",
+      "kind": "river",
+      "mask": 15,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_nesw.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_nesw.blend",
+      "fbx_sha256": "7b7219f5d87c4e6d85c9cd14b016613cbe8f7eefa0e13cbf10cee8ffef2b720e",
+      "triangles": 3254,
+      "parts": {
+        "ground": "river_nesw_ground",
+        "water": "river_nesw_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_00",
+      "kind": "coast",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_00.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_00.blend",
+      "fbx_sha256": "4062c81ba1b9f8d3874c9bb0fab55020a4c2b843292c932b973956ab98cd27cb",
+      "triangles": 2048,
+      "parts": {
+        "ground": "coast_00_ground"
+      },
+      "materials": [
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow"
+      ]
+    },
+    {
+      "name": "coast_01",
+      "kind": "coast",
+      "mask": 1,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_01.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_01.blend",
+      "fbx_sha256": "0f15f76da6b70c844378e45ad52ec7bcfdda859eeda014d186b04f64f3bd09ef",
+      "triangles": 2460,
+      "parts": {
+        "ground": "coast_01_ground",
+        "water": "coast_01_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_02",
+      "kind": "coast",
+      "mask": 2,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_02.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_02.blend",
+      "fbx_sha256": "808f70902e183d425964e5f0cc067f04d0b984b23b58f918530952151dacd9c8",
+      "triangles": 2433,
+      "parts": {
+        "ground": "coast_02_ground",
+        "water": "coast_02_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_03",
+      "kind": "coast",
+      "mask": 3,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_03.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_03.blend",
+      "fbx_sha256": "73056dc2bcd0481186b38a0439795f9e87554e37995e9c130dbe46b3af51b805",
+      "triangles": 3168,
+      "parts": {
+        "ground": "coast_03_ground",
+        "water": "coast_03_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_04",
+      "kind": "coast",
+      "mask": 4,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_04.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_04.blend",
+      "fbx_sha256": "63e189ffdbb4763de34c546aa990a0f7a39bcd67494ee850f38d0b06b195476c",
+      "triangles": 2460,
+      "parts": {
+        "ground": "coast_04_ground",
+        "water": "coast_04_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_05",
+      "kind": "coast",
+      "mask": 5,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_05.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_05.blend",
+      "fbx_sha256": "5f713ad99fa5c3f29889d438e7e27580b891d3ef3080dbaae7e40062a85b199c",
+      "triangles": 2904,
+      "parts": {
+        "ground": "coast_05_ground",
+        "water": "coast_05_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_06",
+      "kind": "coast",
+      "mask": 6,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_06.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_06.blend",
+      "fbx_sha256": "71d1958381b0340030b9899b2b0dcbf469d7b6bd993324a1be394a62cc05568d",
+      "triangles": 3168,
+      "parts": {
+        "ground": "coast_06_ground",
+        "water": "coast_06_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_07",
+      "kind": "coast",
+      "mask": 7,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_07.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_07.blend",
+      "fbx_sha256": "d8fe97a9d14dcb0553d7780bda6b38d22dfc0084eea357ab073db261094e4217",
+      "triangles": 3845,
+      "parts": {
+        "ground": "coast_07_ground",
+        "water": "coast_07_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_08",
+      "kind": "coast",
+      "mask": 8,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_08.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_08.blend",
+      "fbx_sha256": "570999db9c86fd7a340e38cfa14185272c1d394828b4cb7d42dacc2d305a7f42",
+      "triangles": 2433,
+      "parts": {
+        "ground": "coast_08_ground",
+        "water": "coast_08_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_09",
+      "kind": "coast",
+      "mask": 9,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_09.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_09.blend",
+      "fbx_sha256": "6d75453227c341bd104f9f12c925ebe8267e674fe296ee255ab6e6b58c5d987c",
+      "triangles": 3168,
+      "parts": {
+        "ground": "coast_09_ground",
+        "water": "coast_09_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_10",
+      "kind": "coast",
+      "mask": 10,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_10.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_10.blend",
+      "fbx_sha256": "062cd82a3182c89cbee04b3d96b6b1e41620ad100fb50a265bd9b43173679c51",
+      "triangles": 2850,
+      "parts": {
+        "ground": "coast_10_ground",
+        "water": "coast_10_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_11",
+      "kind": "coast",
+      "mask": 11,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_11.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_11.blend",
+      "fbx_sha256": "11d7cbbb4f0a9e3e74a3495f8aa55dd1f1564d09471b693174354a5763cdec3f",
+      "triangles": 3872,
+      "parts": {
+        "ground": "coast_11_ground",
+        "water": "coast_11_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_12",
+      "kind": "coast",
+      "mask": 12,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_12.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_12.blend",
+      "fbx_sha256": "a6b07b6b2bd88320e18959a3cd5a1a89f6294a3d979cc5479f35238d384dfdb3",
+      "triangles": 3168,
+      "parts": {
+        "ground": "coast_12_ground",
+        "water": "coast_12_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_13",
+      "kind": "coast",
+      "mask": 13,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_13.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_13.blend",
+      "fbx_sha256": "1d5e47245097704ff45e8321e649815da47fb0319a10c501529e0557338556c5",
+      "triangles": 3845,
+      "parts": {
+        "ground": "coast_13_ground",
+        "water": "coast_13_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_14",
+      "kind": "coast",
+      "mask": 14,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_14.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_14.blend",
+      "fbx_sha256": "e7dfd09d310175da930d04eb7d6b00cb84ca9c0644314a971242731a4cd0bc3a",
+      "triangles": 3872,
+      "parts": {
+        "ground": "coast_14_ground",
+        "water": "coast_14_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_15",
+      "kind": "coast",
+      "mask": 15,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/coast_15.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_15.blend",
+      "fbx_sha256": "95ee5fa76bd2040004ebe2195934a61a23cfb58c59a9375de2b1201853245010",
+      "triangles": 4096,
+      "parts": {
+        "ground": "coast_15_ground",
+        "water": "coast_15_water"
+      },
+      "materials": [
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid"
+      ]
+    },
+    {
+      "name": "coast_05_water",
+      "kind": "coast",
+      "mask": 5,
+      "connected_water": true,
+      "fbx": "ArtSource/Exports/Terrain/coast_05_water.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_05_water.blend",
+      "fbx_sha256": "1763786f9b909acd6f4cad61c79599093236536af08d7c021f0de2d18e380575",
+      "triangles": 3538,
+      "parts": {
+        "ground": "coast_05_water_ground",
+        "water": "coast_05_water_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "coast_10_water",
+      "kind": "coast",
+      "mask": 10,
+      "connected_water": true,
+      "fbx": "ArtSource/Exports/Terrain/coast_10_water.fbx",
+      "blend": "ArtSource/Blender/Terrain/coast_10_water.blend",
+      "fbx_sha256": "799328f5cee835dbabb25c26bf203ae91002ca86d0b68fc60a9e1d364f3b3401",
+      "triangles": 3588,
+      "parts": {
+        "ground": "coast_10_water_ground",
+        "water": "coast_10_water_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_mouth_n",
+      "kind": "mouth",
+      "mask": 0,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_mouth_n.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_mouth_n.blend",
+      "fbx_sha256": "c4e894522530ee89de34f0799ef031050ba5a34105250e2be04bf46b22eb76bb",
+      "triangles": 3507,
+      "parts": {
+        "ground": "river_mouth_n_ground",
+        "water": "river_mouth_n_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_mouth_e",
+      "kind": "mouth",
+      "mask": 1,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_mouth_e.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_mouth_e.blend",
+      "fbx_sha256": "cc0e96f9a6c4777ec1a8685d5bf6f8550e6f230c26450c431f17e1276168e6ca",
+      "triangles": 3507,
+      "parts": {
+        "ground": "river_mouth_e_ground",
+        "water": "river_mouth_e_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_mouth_s",
+      "kind": "mouth",
+      "mask": 2,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_mouth_s.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_mouth_s.blend",
+      "fbx_sha256": "86e213b28455938359c842fe1098b69787de9633834b786bdcc6115197f39606",
+      "triangles": 3507,
+      "parts": {
+        "ground": "river_mouth_s_ground",
+        "water": "river_mouth_s_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    },
+    {
+      "name": "river_mouth_w",
+      "kind": "mouth",
+      "mask": 3,
+      "connected_water": false,
+      "fbx": "ArtSource/Exports/Terrain/river_mouth_w.fbx",
+      "blend": "ArtSource/Blender/Terrain/river_mouth_w.blend",
+      "fbx_sha256": "07ee598ee24581d6071a276b27bafd4b89e5565d18fa9e8885d5eda5318930f2",
+      "triangles": 3507,
+      "parts": {
+        "ground": "river_mouth_w_ground",
+        "water": "river_mouth_w_water"
+      },
+      "materials": [
+        "Terrain_grass_light",
+        "Terrain_hill",
+        "Terrain_land",
+        "Terrain_meadow",
+        "Terrain_ocean",
+        "Terrain_ocean_light",
+        "Terrain_ocean_mid",
+        "Terrain_shallows",
+        "Terrain_water",
+        "Terrain_water_light",
+        "Terrain_water_mid"
+      ]
+    }
+  ]
+}

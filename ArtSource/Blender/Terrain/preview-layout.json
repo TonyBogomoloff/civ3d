@@ -1,0 +1,45 @@
+{
+  "tile_size_m": 24.0,
+  "rows_north_to_south": [
+    [
+      "terrain_arctic",
+      "terrain_tundra",
+      "river_ns",
+      "terrain_hills",
+      "terrain_mountains",
+      "terrain_mountains"
+    ],
+    [
+      "terrain_tundra",
+      "terrain_forest",
+      "river_nes",
+      "river_w",
+      "terrain_grassland",
+      "terrain_hills"
+    ],
+    [
+      "terrain_plains",
+      "terrain_forest",
+      "river_ns",
+      "terrain_swamp",
+      "terrain_jungle",
+      "terrain_desert"
+    ],
+    [
+      "coast_12",
+      "coast_12",
+      "river_mouth_s",
+      "coast_12",
+      "coast_08",
+      "terrain_desert"
+    ],
+    [
+      "terrain_ocean",
+      "terrain_ocean",
+      "terrain_ocean",
+      "terrain_ocean",
+      "coast_13",
+      "coast_12"
+    ]
+  ]
+}

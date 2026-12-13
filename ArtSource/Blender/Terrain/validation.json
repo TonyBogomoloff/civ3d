@@ -1,0 +1,362 @@
+{
+  "fbx_and_sources": {
+    "passed": true,
+    "blender_version": "4.5.9 LTS",
+    "assets": [
+      {
+        "name": "terrain_desert",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 1
+      },
+      {
+        "name": "terrain_plains",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "terrain_grassland",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "terrain_forest",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "terrain_hills",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 1
+      },
+      {
+        "name": "terrain_mountains",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 1
+      },
+      {
+        "name": "terrain_tundra",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "terrain_arctic",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "terrain_swamp",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 3
+      },
+      {
+        "name": "terrain_jungle",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 3
+      },
+      {
+        "name": "terrain_ocean",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_isolated",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_n",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_e",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_ne",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_s",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_ns",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_es",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_nes",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_w",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_nw",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_ew",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_new",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_sw",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_nsw",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_esw",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_nesw",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_00",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 1
+      },
+      {
+        "name": "coast_01",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_02",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_03",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_04",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_05",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_06",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_07",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_08",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_09",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_10",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_11",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_12",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_13",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_14",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_15",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_05_water",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "coast_10_water",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_mouth_n",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_mouth_e",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_mouth_s",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      },
+      {
+        "name": "river_mouth_w",
+        "source_scene": true,
+        "fbx_round_trip": true,
+        "surface_samples": 1089,
+        "mesh_parts": 2
+      }
+    ]
+  },
+  "data_and_seams": {
+    "passed": true,
+    "base_terrain_types": 12,
+    "assets": 49,
+    "original_palette_colors": 37,
+    "compatible_coast_pairs": 164,
+    "compatible_river_pairs": 256,
+    "mouth_orientations": 4,
+    "joined_preview_edges": 49,
+    "edge_tolerance_m": 2e-05
+  }
+}
