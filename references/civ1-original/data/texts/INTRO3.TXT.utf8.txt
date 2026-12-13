@@ -8,6 +8,6 @@
 ║                            All Rights Reserved.                            ║
 ║                                                                            ║
 ╚════════════════════════════════════════════════════════════════════════════╝
-.                          Select graphics mode:                             . 
+.                          Select graphics mode:                             .
 .                             Select sound mode:                             .
 _

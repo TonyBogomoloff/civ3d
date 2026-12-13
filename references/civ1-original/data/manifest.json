@@ -158,8 +158,8 @@
     },
     {
       "file": "texts/BLURB0.TXT.utf8.txt",
-      "sha256": "383d712ec4654bef2684acd7e34558ff4e40b4e52ba839b1b3d31d54c8e70a36",
-      "bytes": 39500
+      "sha256": "f78bd66c11aa47e2c5aa1928be6168671cfa428e30a924271a110ad4e83cba9e",
+      "bytes": 39486
     },
     {
       "file": "texts/BLURB1.TXT.json",
@@ -168,8 +168,8 @@
     },
     {
       "file": "texts/BLURB1.TXT.utf8.txt",
-      "sha256": "b691b602a4b0a2b900f1cccf86165a35b1e6ebd57736dfdd4d6a3b18d37ff453",
-      "bytes": 28925
+      "sha256": "af77c344398cf97670617a11ebc8ce2bbdf343bb1c3fbc8429ec39e704da7b8f",
+      "bytes": 28923
     },
     {
       "file": "texts/BLURB2.TXT.json",
@@ -178,8 +178,8 @@
     },
     {
       "file": "texts/BLURB2.TXT.utf8.txt",
-      "sha256": "2cea20b37ec8c8a1e3ccc9cf9ddb3b393531ec86ba1e35293254eca53e152cb1",
-      "bytes": 16962
+      "sha256": "a3d8b73c8c30a44d5d2989f646cd8b4b917e2d0b89384410d95c25654bbdc434",
+      "bytes": 16956
     },
     {
       "file": "texts/BLURB3.TXT.json",
@@ -188,8 +188,8 @@
     },
     {
       "file": "texts/BLURB3.TXT.utf8.txt",
-      "sha256": "c8dec5c001d18e142c100c20fea47c7d43740d77d7906daac16995f8c57ac309",
-      "bytes": 6
+      "sha256": "54a81a1d0d050550ef08f013a9c85da96f5d4c87924fe20ce34c452543d563f8",
+      "bytes": 5
     },
     {
       "file": "texts/BLURB4.TXT.json",
@@ -198,8 +198,8 @@
     },
     {
       "file": "texts/BLURB4.TXT.utf8.txt",
-      "sha256": "c42f9b75dc724c6e880c50c0fba442dbf0bea43031e1b6d7716b9b2a8e01b4f7",
-      "bytes": 15406
+      "sha256": "55e6b8d97bfb7c34c28304c0d6ff804c01d5bd73348fed0c6124bc3f738a91b2",
+      "bytes": 15402
     },
     {
       "file": "texts/CREDITS.TXT.json",
@@ -228,8 +228,8 @@
     },
     {
       "file": "texts/HELP.TXT.utf8.txt",
-      "sha256": "1bdeee1d4ec53b0f2f0e84284a68544d7295e5441e34c07bf1c303dc4e1266a0",
-      "bytes": 4570
+      "sha256": "0b06901be0782b12873e380dc821009e0eef5dccdb6a3c917e3022bc3ef5a323",
+      "bytes": 4568
     },
     {
       "file": "texts/INTRO.TXT.json",
@@ -238,8 +238,8 @@
     },
     {
       "file": "texts/INTRO.TXT.utf8.txt",
-      "sha256": "0e177f09b6c998fd060bb16081801f05b07fea098b1dcb8d177a845b1cde9a8b",
-      "bytes": 1295
+      "sha256": "85a780e5148c5471176aec26adc611ace4262d6217e3b9f856fe042275f6a7be",
+      "bytes": 1294
     },
     {
       "file": "texts/INTRO3.TXT.json",
@@ -248,8 +248,8 @@
     },
     {
       "file": "texts/INTRO3.TXT.utf8.txt",
-      "sha256": "0e177f09b6c998fd060bb16081801f05b07fea098b1dcb8d177a845b1cde9a8b",
-      "bytes": 1295
+      "sha256": "85a780e5148c5471176aec26adc611ace4262d6217e3b9f856fe042275f6a7be",
+      "bytes": 1294
     },
     {
       "file": "texts/KING.TXT.json",
@@ -278,8 +278,8 @@
     },
     {
       "file": "texts/READ.ME.utf8.txt",
-      "sha256": "c154db64c89eefc130afc65bf3855957576831c38da6d8ec82d597220bdd6a2c",
-      "bytes": 6582
+      "sha256": "d86d9d9b3fcb64b29c75f7ebf8354a2b6b1b21ee983dcce7b2af2c904ff2af48",
+      "bytes": 6576
     },
     {
       "file": "texts/STORY.TXT.json",
@@ -288,8 +288,8 @@
     },
     {
       "file": "texts/STORY.TXT.utf8.txt",
-      "sha256": "3aa6c1753290f2169af811249697348d99221335a9fb79d51cc94dbc36e395fb",
-      "bytes": 1276
+      "sha256": "94e11fbfe97ea6337afcbbc0618fe1da43a0ce80d2f7a8b166b4abcabd7b79bb",
+      "bytes": 1270
     },
     {
       "file": "rules/technologies.json",

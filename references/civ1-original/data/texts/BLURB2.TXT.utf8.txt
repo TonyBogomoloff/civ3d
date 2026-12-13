@@ -77,7 +77,7 @@ waves for most of the next one hundred years.
 Made obsolete by CRUISERS.
 
 *TRANSPORT
-The troop TRANSPORT, which in peacetime serves as a cargo or passenger 
+The troop TRANSPORT, which in peacetime serves as a cargo or passenger
 ship, is the principal means used by modern powers to move
 large quantities of equipment and military units from one place to another.
 Always requiring protection, the TRANSPORT, when properly employed,
@@ -129,7 +129,7 @@ Carriers may carry up to 8 air and NUCLEAR units.
 
 *SUBMARINE
 The SUBMARINE is a submersible warship, designed to attack other ships from
-underwater by firing torpedos. Although weak on defense, the SUBMARINE is a 
+underwater by firing torpedos. Although weak on defense, the SUBMARINE is a
 feared offensive weapon due to its ability to attack while hidden. Often a
 torpedo striking a ship is the first warning that a SUBMARINE is nearby. A
 lurking SUBMARINE can hide near the sea lanes and then strike out at a passing
@@ -231,7 +231,7 @@ because the straight, high walls surrounding most cities could be easily
 battered down by direct fire. This was the fate of the walls at
 Constantinople, which had held various besiegers at bay for over a thousand
 years. On the battlefield, CANNON assumed an important role, but were unable
-to dominate because of the development of firearms. 
+to dominate because of the development of firearms.
 
 *CANNON2
 Made obsolete by the availability of ARTILLERY.
@@ -243,7 +243,7 @@ It could pierce or eventually batter down even the strongest gates and walls,
 while inflicting damage on buildings and the defenders. Though cumbersome and
 nearly useless on a battlefield, the CATAPULT was an effective weapon during
 sieges and attacks on fortified enemies.
- 
+
 *CATAPULT2
 Made obsolete by the availability of CANNON.
 
@@ -257,7 +257,7 @@ pursuing the losers and finishing the rout. The horse gave CAVALRY power,
 imposing size, and speed. Nathan Bedford Forrest, a Confederate general, is
 credited with saying that victory usually went to the "fustest with the
 mostest," and usually the CAVALRY were first.
- 
+
 *CAVALRY2
 Made obsolete by the availability of RIFLEMEN.
 
@@ -294,7 +294,7 @@ during World War II, so proved its worth that by the end of that war all of
 the major combatants had developed large formations of this type. Infantry
 were mounted in armored vehicles of their own, such as half-tracks or APCs
 (Armored Personnel Carriers), to carry them quickly and safely along with the
-rapidly advancing ARMOR. 
+rapidly advancing ARMOR.
 
 *MECH. INF.2
 MECH. INF. may attack up to three times in one turn.

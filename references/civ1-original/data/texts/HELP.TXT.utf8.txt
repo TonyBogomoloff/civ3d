@@ -35,7 +35,7 @@ unit. Use the keyboard arrows to move^
 this unit and the Orders menu to give^
 special commands. Military units allow^
 you to explore, expand, attack, and^
-defend your civilization. 
+defend your civilization.
 
 *FIRSTUNIT2
 Fortify units in your cities to defend^
@@ -146,7 +146,7 @@ the manual for more details.^
 
 *SCHISM
 The $THEM are a large and powerful^
-civilization. However, rebel factions^ 
+civilization. However, rebel factions^
 threaten to start a civil war. If your^
 armies can capture their capital city,^
 the shock could split the country in two!^

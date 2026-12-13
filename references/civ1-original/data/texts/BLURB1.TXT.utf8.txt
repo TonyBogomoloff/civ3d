@@ -65,7 +65,7 @@ services for sale, or seeking to find them, could meet. Here, among the tumult
 and bustle of the tents and stalls, people, wares, and livestock would all be
 gathered for display, trade and sale. As the MARKETPLACE grew in importance, so
 grew the economic vitality of the city itself.
-  
+
 *MARKETPLACE2
 Luxuries and tax revenues are increased by 50%.
 

@@ -337,7 +337,9 @@ def extract_text(path):
         doc["entries"].append({"id": f"{path.stem}:TEXT:1", "body_offset": 0,
                                "body_end": len(data.rstrip(b"\x1a")), "raw_body": readable,
                                "display_text": readable.replace("\r\n", "\n").strip(), "placeholders": []})
-    return doc, readable.replace("\r\n", "\n")
+    # The readable copy normalizes whitespace; raw_body remains byte-exact.
+    readable = "\n".join(line.rstrip() for line in readable.splitlines()).rstrip() + "\n"
+    return doc, readable
 
 
 def embedded_strings(module, exe, overlay_offset):

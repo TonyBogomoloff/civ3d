@@ -54,7 +54,7 @@ exhausted and men began digging into the ground looking for more. The mining
 and excavation of the Earth in search of minerals continues today, although
 the list of things for which we dig has greatly expanded. The discovery of
 new metals and resources, or new methods of extraction, often turned
-previously unwanted areas into mother lodes of oil, uranium, platinum, etc. 
+previously unwanted areas into mother lodes of oil, uranium, platinum, etc.
 *MINING2
 Mining increases the production value of Desert (+1), Hills (+3),
 and Mountain (+1) squares.
@@ -91,7 +91,7 @@ You may destroy the irrigation and mining improvements of enemies by moving
 a unit into an improved square and ordering the unit to pillage. This reduces
 the production of the nearby city and forces the enemy to redo the work later
 to restore it. If you have plans to capture the nearby city, it may be best
-not to pillage because the city and production may soon be yours. 
+not to pillage because the city and production may soon be yours.
 *PILLAGE2
 Any square improved by mining or irrigation may be pillaged by pressing the Pillage key
 (Shift + P key) or by choosing the Pillage option from the Orders men. The
@@ -259,7 +259,7 @@ in the city. Any surplus is added to the treasury and any shortfall is
 withdrawn from the treasury. The amount of taxes a city produces is mainly
 determined by the tax rate of the civilization, the percentage of each city's
 trade that arrives as taxes. You can modify this rate by adjusting your tax
-rate from the Game menu. 
+rate from the Game menu.
 *TAXES2
 You can also increase taxes by building Marketplace
 and Bank improvements, and by turning some of your citizens into Taxmen.
@@ -292,4 +292,3 @@ economies and large civilizations.
 Created by Caravans.
 
 *END
-

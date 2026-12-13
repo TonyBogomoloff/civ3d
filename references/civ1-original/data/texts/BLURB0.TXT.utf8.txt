@@ -6,7 +6,7 @@ ASTRONOMY allowed the adventurous to sail into the unknown with a reasonable
 chance of finding their way. Wind-powered ships risked longer voyages, tempted
 by the knowledge, trade, and new settlements offered by distant lands. The
 maps of the known world expanded as the blanks were filled in by the reports
-of the sailors who had mastered NAVIGATION. 
+of the sailors who had mastered NAVIGATION.
 
 *CONSTRUCTION
 Advancing beyond the use of mud bricks and mortar to build homes and walls,
@@ -73,7 +73,7 @@ power. Ancient Greek students of ASTRONOMY understood that the Sun was the
 center of the Solar System, made reasonable estimates for the size and
 distance of the Sun and Moon, and made a close estimate of the size of the
 Earth. These facts not rediscovered in the West for over one thousand years.
-Much later, ASTRONOMY became important in timekeeping and NAVIGATION.  
+Much later, ASTRONOMY became important in timekeeping and NAVIGATION.
 
 *ATOMIC THEORY
 Greek philosophers first proposed that matter was composed of tiny,
@@ -142,8 +142,8 @@ chastity, and loyalty. These represented a fusion of Christian and military
 morality and became the basis for gentlemanly conduct. The zenith of CHIVALRY
 were the Crusades, a series of invasions of the Middle East that attempted to
 recapture the Holy Land from the Muslims. CHIVALRY was enhanced by monastic orders of
-knighthood, including the Knights Templar and Knights Hospitaler. 
- 
+knighthood, including the Knights Templar and Knights Hospitaler.
+
 *CODE OF LAWS
 As populations and cities grew, the need grew for the establishment of rules
 of conduct within the newly organized societies. After the development of the
@@ -190,7 +190,7 @@ France during the Revolution. It was thought necessary and equitable by the
 new government surrounded by enemies. In the era of national mobilization for
 war that followed, wartime CONSCRIPTION was instituted by many nations,
 including most major participants in the World Wars. In the U.S., peacetime
-CONSCRIPTION was maintained for nearly 30 years following World War II.  
+CONSCRIPTION was maintained for nearly 30 years following World War II.
 
 *CURRENCY
 As cities grew, their internal economies became more complicated. People
@@ -211,7 +211,7 @@ tracing back to the Magna Carta agreement signed by King John of England in
 the 13th Century. Government run by elected representatives of the people was
 the basic concept of modern DEMOCRACY. DEMOCRACY made possible unprecedented
 personal and economic freedom, and the world's strongest economies to date.
- 
+
 *ELECTRICITY
 The phenomenon of ELECTRICITY has been witnessed by humans since the dawn of
 time in the form of lightning, static ELECTRICITY, and MAGNETISM, but only in
@@ -401,7 +401,7 @@ along conveyor belts to the various workstations, where each worker expertly
 performed his part of the assembly. When the car reached the end of the line,
 it was fully built. Techniques such as this resulted in dramatic increases in
 worker productivity as long as the workers were content.
- 
+
 *MATHEMATICS
 From the earliest ALPHABETS, some symbols came to represent the concept of
 numbers. MATHEMATICS arose from the needs of agriculture and commerce to keep
@@ -509,7 +509,7 @@ great distances. RAILROADS were a critical contributor to INDUSTRIALIZATION.
 They not only made it easier to obtain raw materials and reach markets, but the
 search for better equipment spurred innovation that benefited many other
 industries.
- 
+
 *RECYCLING
 Although scrap metals and other materials have been reused in manufacturing
 processes for some time, only recently has RECYCLING become a household
@@ -568,7 +568,7 @@ manned missions to the Moon. Work continues today on building space stations
 and reusable space vehicles. In the near future there may be a manned mission
 to Mars. In succeeding generations, new advances may make manned travel to
 other star systems practical.
- 
+
 *STEAM ENGINE
 Some of the properties of steam have been known since ancient times, but it
 took thousands of years of groundwork in PHYSICS and the practical skills of a
@@ -583,7 +583,7 @@ the world.
 With the Industrial Revolution came new needs for metals, both as construction
 materials and for fabrication into products. The rise of RAILROADS especially
 spurred research in METALLURGY for a metal that could be fashioned into cheap,
-strong rails and bridges. Eventually, the secret of STEEL was discovered, and 
+strong rails and bridges. Eventually, the secret of STEEL was discovered, and
 it was found to be a nearly perfect construction material. However, it could
 not be made cheaply until INDUSTRIALIZATION brought the resources and machines
 together at one time. In turn, STEEL led to great changes in the world,
@@ -608,7 +608,7 @@ stockholders that had access to sophisticated BANKING systems. These large
 industrial enterprises now dominate world business. Though often considered
 wasteful, conspiratory, and beyond the law, they are generally efficient and
 innovative, or they are soon out of business.
- 
+
 *THE REPUBLIC
 The concept of THE REPUBLIC first appeared in ancient Rome, where the local
 provinces sent representatives to the Senate to govern the nation. The head of
@@ -667,4 +667,3 @@ advance of knowledge because what was known in the past did not have to be
 relearned by each new generation.
 
 *END
-
