@@ -1,0 +1,5803 @@
+{
+  "source_page": "https://www.old-games.ru/game/download/12.html",
+  "download_page": "https://www.old-games.ru/game/download/get.php?fileid=10752&modal=1",
+  "edition": "DOS 474.01; original four 720 KiB floppy images, as labelled by Old-Games.RU",
+  "downloaded_on": "2026-12-13",
+  "source_files": [
+    {
+      "file": "ADSCREEN.PIC",
+      "bytes": 18930,
+      "sha256": "4b9ee244125d9395532fbad4688ddc1caff5f53eb3fe1e2a2e1810d41963f488"
+    },
+    {
+      "file": "ARCH.PIC",
+      "bytes": 19221,
+      "sha256": "96713c67975c146b8ae0e278cdfc627c564955f24c1bf03040d5d682ef78547f"
+    },
+    {
+      "file": "ASOUND.CVL",
+      "bytes": 37923,
+      "sha256": "8a9b5b097bf7e5d3cf3202c065c58d7a3e2bf1bcf6a1adfebc021e407bec86f9"
+    },
+    {
+      "file": "BACK0A.PAL",
+      "bytes": 782,
+      "sha256": "969bfc1de3fd0ae6de6439637cc7fbbbc3f24b20a6b84db80bc5086e08263b34"
+    },
+    {
+      "file": "BACK0A.PIC",
+      "bytes": 12474,
+      "sha256": "83410be8cfdc68a6d72432f85d55871bd6243a4edc541ad530a61b0b15145dd1"
+    },
+    {
+      "file": "BACK0M.PAL",
+      "bytes": 782,
+      "sha256": "7230cd2160b4fbf7a6245e51bcfb222321cd1cccc99d54ebb9b84683e0fec07a"
+    },
+    {
+      "file": "BACK0M.PIC",
+      "bytes": 11281,
+      "sha256": "97a2df4b26a3997338160c4c3735c6947420fc77d41b0edd8e42deb3a2b1778c"
+    },
+    {
+      "file": "BACK1A.PAL",
+      "bytes": 782,
+      "sha256": "055d1b9bed4b319702fdf5cbfcbf4ada17ec65065f87027ba9cc1d1d10ffe98d"
+    },
+    {
+      "file": "BACK1A.PIC",
+      "bytes": 8811,
+      "sha256": "7edbc884d752af827f93f3077d568f1f1bc60b4072dd76e8f570a1a23b95b4a6"
+    },
+    {
+      "file": "BACK1M.PAL",
+      "bytes": 782,
+      "sha256": "bfc55c375f53edd7dbdeb91abed23780e8ac90cfa03cb6d2afd300541b71855a"
+    },
+    {
+      "file": "BACK1M.PIC",
+      "bytes": 12920,
+      "sha256": "4ea9ccfa132b14989c634385e20633787c20da7dcc0e315ab2640db0fae5b40e"
+    },
+    {
+      "file": "BACK2A.PAL",
+      "bytes": 782,
+      "sha256": "cdac3f733a9a53245c7affd4d19f6cd7415a3f5ad8673938fbb5d95970dc08fb"
+    },
+    {
+      "file": "BACK2A.PIC",
+      "bytes": 15812,
+      "sha256": "89f91696474beab6ac6cc8b143e224bdc35c1d4679291b962112462199e4ff3e"
+    },
+    {
+      "file": "BACK2M.PAL",
+      "bytes": 782,
+      "sha256": "b64e8003afa27cc62bf0aebcb2d9b8e95eedb829116ead8a06cf4cfae5124199"
+    },
+    {
+      "file": "BACK2M.PIC",
+      "bytes": 9705,
+      "sha256": "212ad50583ca65b71f4224d0c71dee438f001bf91967b59b6edf29009b435aa2"
+    },
+    {
+      "file": "BACK3A.PAL",
+      "bytes": 782,
+      "sha256": "44c7d10b6c4514ee26ae66872dc29bf495064c37aba9f4bed85c00579061cbbd"
+    },
+    {
+      "file": "BACK3A.PIC",
+      "bytes": 12741,
+      "sha256": "53dcce27fc42b9ff4ccad03285ce6a93b1dd000fed0c1908131064fa40348bf7"
+    },
+    {
+      "file": "BIRTH0.PAL",
+      "bytes": 782,
+      "sha256": "b75f88dffbd6995e26ee4b60db36ad08132ef5957329da7e159434c1014de382"
+    },
+    {
+      "file": "BIRTH0.PIC",
+      "bytes": 15105,
+      "sha256": "1de88d63dfa6d060084cbdbd084e5ee3ba9d8e20b61b4336ae13c33a3e9808b5"
+    },
+    {
+      "file": "BIRTH1.PAL",
+      "bytes": 782,
+      "sha256": "b75f88dffbd6995e26ee4b60db36ad08132ef5957329da7e159434c1014de382"
+    },
+    {
+      "file": "BIRTH1.PIC",
+      "bytes": 34022,
+      "sha256": "aedc8d2b875e5e68572171a14755a4ee0dffd2efeff91ba08653bf719499e6d5"
+    },
+    {
+      "file": "BIRTH2.PAL",
+      "bytes": 782,
+      "sha256": "5f61a7de404c32e825ebd2ee3c537c6e47d7c645fd3e522de6479575ae2643da"
+    },
+    {
+      "file": "BIRTH2.PIC",
+      "bytes": 29218,
+      "sha256": "66ce586b8e85f2fdda973f21205444aaa5f996664bf3f68fe8c226ade22e1c38"
+    },
+    {
+      "file": "BIRTH3.PAL",
+      "bytes": 782,
+      "sha256": "949ac8b924f65ac16ad13f90948c135ae86e00c7d3e187637fd0862fc5c869fc"
+    },
+    {
+      "file": "BIRTH3.PIC",
+      "bytes": 16207,
+      "sha256": "3f006e48ae165accfb2a070666dfd098d37b18a2984a73bcc49b99d2deff7b2e"
+    },
+    {
+      "file": "BIRTH4.PAL",
+      "bytes": 782,
+      "sha256": "267b838b139046531c4e622812d88c83fc9bddb4460420b9ab60393d32cbb362"
+    },
+    {
+      "file": "BIRTH4.PIC",
+      "bytes": 17900,
+      "sha256": "695eb1881ef91e7ed028d9d2a98e4864ebcbbaee460e0c4130f55c29b20a7a4b"
+    },
+    {
+      "file": "BIRTH5.PAL",
+      "bytes": 782,
+      "sha256": "0dcea09d59dfb0c1bb2fca245322ddeb066c2dde61661ac77324fc7eccf4a411"
+    },
+    {
+      "file": "BIRTH5.PIC",
+      "bytes": 20291,
+      "sha256": "4af88b799d674f88d19ede4d1e873a9e882de12c7972ce0cc87a419df9be5db7"
+    },
+    {
+      "file": "BIRTH6.PAL",
+      "bytes": 782,
+      "sha256": "29257a4fa30c6dab612012c861bd01a0d90d494558cb77fb40bc174537316551"
+    },
+    {
+      "file": "BIRTH6.PIC",
+      "bytes": 21000,
+      "sha256": "31c03e7a4f03ccdf47b36b422e9f7e82e6503faba381c2bad3db2e13df2cac18"
+    },
+    {
+      "file": "BIRTH7.PAL",
+      "bytes": 782,
+      "sha256": "7c95017f6aeb55fbf5bc658ae2b3279a0fd08970b61b58b7749167d64b109a7d"
+    },
+    {
+      "file": "BIRTH7.PIC",
+      "bytes": 21166,
+      "sha256": "ee450d12309a0ee99bba22219fd419959b3a080cf2806e1948341be569dcecfe"
+    },
+    {
+      "file": "BIRTH8.PAL",
+      "bytes": 782,
+      "sha256": "82a779b7e80974a9a84386870ff74b1ec41d1bb73bce6af17274e65af018f988"
+    },
+    {
+      "file": "BIRTH8.PIC",
+      "bytes": 21871,
+      "sha256": "e68c94e3a1eb02cc7613cb1c0a9c9795df8e496b4f28c93563d4fa3a9b6c25f3"
+    },
+    {
+      "file": "BLURB0.TXT",
+      "bytes": 40701,
+      "sha256": "5dea88ae6e72dc045f9fc56a42eebd5b98e84ed0c6f3f81211c8ae7cd7c24c96"
+    },
+    {
+      "file": "BLURB1.TXT",
+      "bytes": 30036,
+      "sha256": "009659e517a9e79ce4c24f3a7d241d2036fc8717e96206851a0f9031a62b9ea1"
+    },
+    {
+      "file": "BLURB2.TXT",
+      "bytes": 17847,
+      "sha256": "a2068d2baf00cd2d84323df1070dbd10b4753ca495ebc1c6bb1c972b3fe61abf"
+    },
+    {
+      "file": "BLURB3.TXT",
+      "bytes": 541,
+      "sha256": "f728d802e3e727df0d4b81554cdb35cad54824e85e337ed0a262cace504c90f9"
+    },
+    {
+      "file": "BLURB4.TXT",
+      "bytes": 16232,
+      "sha256": "f11b93c3ad1e074fabb1e7a2850689eb39d305a32ea24d12236eb32903424f36"
+    },
+    {
+      "file": "CASTLE0.PIC",
+      "bytes": 3521,
+      "sha256": "f645d049710e29a37e37e0c312d0de67c121f05767b75d84dfd73f07492a3c25"
+    },
+    {
+      "file": "CASTLE1.PIC",
+      "bytes": 11346,
+      "sha256": "54ea59727549cbaf9a0fc1687c2bfacf27cec135a27cf67fc07055a300ba5ca7"
+    },
+    {
+      "file": "CASTLE2.PIC",
+      "bytes": 14741,
+      "sha256": "d59c8c9fd3b28674b9eee968d0461d7c6064a43d6a7b4f3dc1a2bf8049c851b2"
+    },
+    {
+      "file": "CASTLE3.PIC",
+      "bytes": 17055,
+      "sha256": "92f0dede5122dd6e30579b1ae65678636c5fab9a2e9650dabe488889dde16397"
+    },
+    {
+      "file": "CASTLE4.PIC",
+      "bytes": 20358,
+      "sha256": "e2e1ac76fa01d8e4f4b3d307c216225500386c36b9eb614951b85a596507d5a6"
+    },
+    {
+      "file": "CBACK.PIC",
+      "bytes": 13053,
+      "sha256": "d701adcced44a7f15286bbb51a3a465ebe4f93667e47c474f34a5ab430e2b5c6"
+    },
+    {
+      "file": "CBACKS1.PIC",
+      "bytes": 8350,
+      "sha256": "95d2e0869c1b31b7d7a9bde7cc6936869bde27f62eb212ba3ad3fdf173913001"
+    },
+    {
+      "file": "CBACKS2.PIC",
+      "bytes": 11583,
+      "sha256": "e2e60190a625ac982c18b925342179eac539d528a5a0bf0f006486e7ad7f4029"
+    },
+    {
+      "file": "CBACKS3.PIC",
+      "bytes": 9934,
+      "sha256": "444aa593d63d1310ab097003fdd35c117dc6ad93639308c551da206ac688c3dd"
+    },
+    {
+      "file": "CBRUSH0.PIC",
+      "bytes": 2349,
+      "sha256": "f42ee8b414392967aae7136ca0b514ed550533faf2c7a5ca85157e6bac0b0a2e"
+    },
+    {
+      "file": "CBRUSH1.PIC",
+      "bytes": 2317,
+      "sha256": "f5654a6a1a20b16b3e26de96af28d070836746a1736a94f081a7353fb39cdedf"
+    },
+    {
+      "file": "CBRUSH2.PIC",
+      "bytes": 3919,
+      "sha256": "24675099fcf9dcfda649c19e8cf2fc7e30b4636ccd6a97be78dafde428bbcd67"
+    },
+    {
+      "file": "CBRUSH3.PIC",
+      "bytes": 3551,
+      "sha256": "7a4b739b39efdb3976fb82c08a2ee64613b26f9d8d99844d58df7031014e85f8"
+    },
+    {
+      "file": "CBRUSH4.PIC",
+      "bytes": 5085,
+      "sha256": "eec9fce81537a234c42115bf1a0d9e90b97371b9e0d522f2d4ab8d5045018ddb"
+    },
+    {
+      "file": "CBRUSH5.PIC",
+      "bytes": 4528,
+      "sha256": "354ba774625ea5581c99e23d499be8a4cb4ed2e9420f98af030823d2983d3725"
+    },
+    {
+      "file": "CITYPIX1.PIC",
+      "bytes": 7843,
+      "sha256": "50719f5a04c5b12e804a26b10c94951a8c55164089848f522200644b6d13c26e"
+    },
+    {
+      "file": "CITYPIX2.PIC",
+      "bytes": 14593,
+      "sha256": "2e045aaa8a64eb8a301bee043309c5c7573654cbab7afc947c35feb172012659"
+    },
+    {
+      "file": "CITYPIX3.PIC",
+      "bytes": 14927,
+      "sha256": "4007c681fcb63a1be0b20147dfd1b7b5ee7a0e09bd8f903b059f441141413e6b"
+    },
+    {
+      "file": "CIV.BAT",
+      "bytes": 19,
+      "sha256": "34b9f558b8e8ce24a9e5483b5456aaeba950c4785ebf7e5ffe81d0ddac6a0bd7"
+    },
+    {
+      "file": "CIV.EXE",
+      "bytes": 304512,
+      "sha256": "21861cbb5eca78ddf22d7b84219b41a22a1d283c3f7b27f3d1bce98c30eb8e3b"
+    },
+    {
+      "file": "CREDITS.TXT",
+      "bytes": 401,
+      "sha256": "86e64a454e96b3076e3111bd9dc30ff4513cd7b7be84e6beb143ca94f7ec7931"
+    },
+    {
+      "file": "CUSTOM.PIC",
+      "bytes": 12133,
+      "sha256": "244764323529b00be99bf8a01dd0fe7be6de97ee56807a74d1407b918d42d8bd"
+    },
+    {
+      "file": "DIFFS.PIC",
+      "bytes": 9494,
+      "sha256": "df65182a50d59da85626c857a9985bfb06230ff39f57327a571f9d4adeb047cc"
+    },
+    {
+      "file": "DISCOVR1.PAL",
+      "bytes": 782,
+      "sha256": "825b1f7c79ccffeec9b557c1452da0368659a0ab0d044c86dc760c39d7d86842"
+    },
+    {
+      "file": "DISCOVR1.PIC",
+      "bytes": 15919,
+      "sha256": "d27061789b7445eaab0bdcc4573b55760ef914dce09832be52e364819290ecf8"
+    },
+    {
+      "file": "DISCOVR2.PAL",
+      "bytes": 782,
+      "sha256": "43538f7fff665ee8b57da1326a5b216fd8dc7dcc4cc725b5924fac5c4b6d6364"
+    },
+    {
+      "file": "DISCOVR2.PIC",
+      "bytes": 11452,
+      "sha256": "5224499be80c38437c13f0d7b262f1474849a0e86f7cc2ffd00e324398970be3"
+    },
+    {
+      "file": "DOCKER.PIC",
+      "bytes": 6030,
+      "sha256": "66c206d32a2b1cd412d255b8ba5617549852265bac620fff94ab80f35fcb21f8"
+    },
+    {
+      "file": "EGRAPHIC.EXE",
+      "bytes": 11584,
+      "sha256": "fd129cbd3c7db0fdc1b80762d797eaa8029374040a4ad05cabb1bfac04e1f15c"
+    },
+    {
+      "file": "ERROR.TXT",
+      "bytes": 1823,
+      "sha256": "7eca9ef6ce48f840f8108c3179cfc61e2a634d0732a85a51caef5e7d1e24fdc5"
+    },
+    {
+      "file": "FAME.DTA",
+      "bytes": 276,
+      "sha256": "2bb9675ba6c790f89694ff0c2cbd07e823b64ceed3662d8e40362ea447ca0f0e"
+    },
+    {
+      "file": "FONTS.CV",
+      "bytes": 19123,
+      "sha256": "c07a501f3a4a39dc2cd9779208aa4b59eeed823035a8da65919e2bad5f6e51cd"
+    },
+    {
+      "file": "GOVT0A.PIC",
+      "bytes": 20035,
+      "sha256": "382cb364c1c9dce665007c0608073083a850e800189d72fce1878e7a8a849f5a"
+    },
+    {
+      "file": "GOVT0M.PIC",
+      "bytes": 15079,
+      "sha256": "968af0fef1113217548830bb6cef8b98d61cab70dbd65a69b30b93174ed011e3"
+    },
+    {
+      "file": "GOVT1A.PIC",
+      "bytes": 12813,
+      "sha256": "cab4f126f1a88846166da57e4a3fd2bfcf8514016461bde28af557ae43fe04d6"
+    },
+    {
+      "file": "GOVT1M.PIC",
+      "bytes": 18237,
+      "sha256": "abb00a48cb5e4ebf638797894d8c4c56325ab1cd05a05f24fe7cafe2d655cc01"
+    },
+    {
+      "file": "GOVT2A.PIC",
+      "bytes": 18581,
+      "sha256": "2854b5131660772f7c42431fad6ae627d9b42f591260af01ee6e3da13ff3d23a"
+    },
+    {
+      "file": "GOVT2M.PIC",
+      "bytes": 18981,
+      "sha256": "defe3c6519352e083c81dc0b31459beef22b0228a4a43acf4f6951307b61168b"
+    },
+    {
+      "file": "GOVT3A.PIC",
+      "bytes": 12620,
+      "sha256": "c607ab97faacc3dcd339375e9eb6c24caea349070e1b07c8f019563d06e8b312"
+    },
+    {
+      "file": "HELP.TXT",
+      "bytes": 5255,
+      "sha256": "f7cbec0e8d5f12f1ba9ba92a6d1af313e757d634b3547ff1ea37682c726765cb"
+    },
+    {
+      "file": "HILL.PAL",
+      "bytes": 782,
+      "sha256": "c36e8b065719569e974b525ba3f26dbca8b1cfa5c28af83b4f004d36c3aa3fce"
+    },
+    {
+      "file": "HILL.PIC",
+      "bytes": 16766,
+      "sha256": "f26bf1eae5779b428dad8584084f105d1daac73cb2eeb476c54c98c452f74c72"
+    },
+    {
+      "file": "ICONPG1.PAL",
+      "bytes": 782,
+      "sha256": "34d0371a0242f92202870cd42eb75c349f8744857056762ee3aa1b818a411670"
+    },
+    {
+      "file": "ICONPG1.PIC",
+      "bytes": 9988,
+      "sha256": "671c9cdfb8621fd4fa89d88a2d5944394a88af35ad6d7bffcab13c6d9e80a295"
+    },
+    {
+      "file": "ICONPG2.PIC",
+      "bytes": 11874,
+      "sha256": "da174afdb2ef9367f9fb648de7e093d8c10ef93eb17f0558892a6fa0ba0324ed"
+    },
+    {
+      "file": "ICONPG3.PIC",
+      "bytes": 11255,
+      "sha256": "a732e68b23ed1b28dc944ca077830c5acda8a17626af875c4e97998009668ccb"
+    },
+    {
+      "file": "ICONPG4.PIC",
+      "bytes": 12393,
+      "sha256": "8fc4ed5b9a3d163b6eda29652d0dcd524d13d3297315385757eb2fac99da0256"
+    },
+    {
+      "file": "ICONPG5.PIC",
+      "bytes": 11751,
+      "sha256": "e2f31570653600772af9a6af24c32222fa367d738747872a8e38cdcb888c4cda"
+    },
+    {
+      "file": "ICONPG6.PIC",
+      "bytes": 10972,
+      "sha256": "3568d0359ae4b84f640e7c5c3bffd8d458680dc0df02184ab7ae81b3d2399e0b"
+    },
+    {
+      "file": "ICONPG7.PIC",
+      "bytes": 11818,
+      "sha256": "88c3b16345098c848f83c235c31fea2c71d56d386f16f95f8f3dc80daa6d1d40"
+    },
+    {
+      "file": "ICONPG8.PIC",
+      "bytes": 7873,
+      "sha256": "6e02b73827b45db0fd79d010ad2c4c9fc8d6685b3947c2ddb4f588fff13f2f8f"
+    },
+    {
+      "file": "ICONPGA.PAL",
+      "bytes": 782,
+      "sha256": "34d0371a0242f92202870cd42eb75c349f8744857056762ee3aa1b818a411670"
+    },
+    {
+      "file": "ICONPGA.PIC",
+      "bytes": 14279,
+      "sha256": "13f22c519bd85a66739ccde845f7972e8d693b21b665959a4cf4ac25fbf555fc"
+    },
+    {
+      "file": "ICONPGB.PIC",
+      "bytes": 13663,
+      "sha256": "3afa83646fd1760629faf11883f1fea661ed8f8fd1e68b1f450ddb6074887ed2"
+    },
+    {
+      "file": "ICONPGC.PIC",
+      "bytes": 12474,
+      "sha256": "a847b79bcac098836e8b4a23f1a7d4d3f148bf110822d4ff17145f7bb15856c7"
+    },
+    {
+      "file": "ICONPGD.PIC",
+      "bytes": 13367,
+      "sha256": "4bafab8c0f317fd97cea71f891968f07b23dfd92a1a789b9dbb393700d533441"
+    },
+    {
+      "file": "ICONPGE.PIC",
+      "bytes": 10915,
+      "sha256": "38a0457c4e249402f8ec7e2111375036bc3424a813c3b4f9433e3a5d5c766f6b"
+    },
+    {
+      "file": "ICONPGT1.PIC",
+      "bytes": 8536,
+      "sha256": "0da98b685fdef4070593b079b05a30b88ffdcfede4379efcdf5a29f202f3b83d"
+    },
+    {
+      "file": "ICONPGT2.PIC",
+      "bytes": 10227,
+      "sha256": "c2e357e389e19ee004b646da58ec10f03a8f1697f84df37848080ec612722032"
+    },
+    {
+      "file": "INSTALL.BAT",
+      "bytes": 1750,
+      "sha256": "a7dcc4c54409df302e7b19c6d992321390aebd682388c7cf621dc146acea4a82"
+    },
+    {
+      "file": "INSTALLC.BAT",
+      "bytes": 13,
+      "sha256": "96bf03ef5068d5e85d00923d26286276cf9039893c6db034dcdbf1a693c66c62"
+    },
+    {
+      "file": "INSTALLD.BAT",
+      "bytes": 13,
+      "sha256": "70afffe314053ef38180629ecd7c406847e2598259fe342ff32b8fad8eefb374"
+    },
+    {
+      "file": "INSTALLE.BAT",
+      "bytes": 13,
+      "sha256": "5369fb125a89f55ba9b988296b3c249f1e398d6dd12d430fae7aceb84677c387"
+    },
+    {
+      "file": "INTRO.TXT",
+      "bytes": 965,
+      "sha256": "43a6c8e1253082b7dbf6fbf2e97d857ecc3ff8ffbd5f7b7b6fd27c2047e664a7"
+    },
+    {
+      "file": "INTRO3.TXT",
+      "bytes": 965,
+      "sha256": "43a6c8e1253082b7dbf6fbf2e97d857ecc3ff8ffbd5f7b7b6fd27c2047e664a7"
+    },
+    {
+      "file": "INVADER2.PIC",
+      "bytes": 11055,
+      "sha256": "cc38783cf32eb9789b226c338f05bbb706fdeb65e0f897d79397b555fc263d1d"
+    },
+    {
+      "file": "INVADER3.PIC",
+      "bytes": 11819,
+      "sha256": "3ee1e081e4847aa6b7e40b2ba12e76e3060f97a614eef8df31f0b49f7595377a"
+    },
+    {
+      "file": "INVADERS.PIC",
+      "bytes": 10454,
+      "sha256": "751194dc02d7c5ef4e50d8402041b0a9ba25a9e5606b350ab8b75fa83ef13b8d"
+    },
+    {
+      "file": "ISOUND.CVL",
+      "bytes": 18264,
+      "sha256": "306447d060c71ec437c919a9032c6b313a6cf2f36c1307193184e04c5f74443e"
+    },
+    {
+      "file": "KING.TXT",
+      "bytes": 8535,
+      "sha256": "12f21554a87212d1e65ab1184d86b58474233f434cf91960824459b647fb1e16"
+    },
+    {
+      "file": "KING00.PAL",
+      "bytes": 782,
+      "sha256": "ba10bd9d201c82b5025803adaaa917b22610069a8a63f1ddd4df3d74539f0336"
+    },
+    {
+      "file": "KING00.PIC",
+      "bytes": 18984,
+      "sha256": "97f8436fc6b2bf0c82f0ae5cb2874dcfd707a6b644903e6a9ef6d6e5e22f3a33"
+    },
+    {
+      "file": "KING01.PAL",
+      "bytes": 782,
+      "sha256": "c235c0996b783676f3d5c83acbcfc1630b2e8b4267b85330170c36e40bb6e623"
+    },
+    {
+      "file": "KING01.PIC",
+      "bytes": 15196,
+      "sha256": "eba6e1e0cf887361e3dfc6b15716e4a508c9f711618cf2baf845fa6b74fbfdee"
+    },
+    {
+      "file": "KING02.PAL",
+      "bytes": 782,
+      "sha256": "2fd7c5451e3ed600e853380611cf459b270cf7899accea409be2a9cd7578a1b6"
+    },
+    {
+      "file": "KING02.PIC",
+      "bytes": 16458,
+      "sha256": "2a66902772405e165785e2a71b7e53bfd3cb7d3464027f6251e56569cefe5a07"
+    },
+    {
+      "file": "KING03.PAL",
+      "bytes": 782,
+      "sha256": "11abccb46c5d650f79255772c83e9020ef21597cb32276f8e173247a55f46394"
+    },
+    {
+      "file": "KING03.PIC",
+      "bytes": 16830,
+      "sha256": "f0f6f190c1f1e32b84a7dff5a8955ccb16392e8df3920b16bbc7ba5d7e182449"
+    },
+    {
+      "file": "KING04.PAL",
+      "bytes": 782,
+      "sha256": "bb26eb308d1e17038a7b25e7a65be41f6186526b46adf8a3d954c6d48720d4a0"
+    },
+    {
+      "file": "KING04.PIC",
+      "bytes": 22255,
+      "sha256": "e88795b9574a6856a0f68aaefc884d4c6fcaf1a0e58b0f36a8a0fa7ba0eb94d9"
+    },
+    {
+      "file": "KING05.PAL",
+      "bytes": 782,
+      "sha256": "2b74484ad72523c33913942347c533c0e0ec1a9c465ada3f2718a49fa41bf4d0"
+    },
+    {
+      "file": "KING05.PIC",
+      "bytes": 19337,
+      "sha256": "ff3e257c0070a67dc090909d8ea91b5835b2656855773dbec5c3329a3e5cefdb"
+    },
+    {
+      "file": "KING06.PAL",
+      "bytes": 782,
+      "sha256": "dabcfa3a10f3aea4d33344e89acba6a6b927e7fb376ee1b952f212fe422cac3b"
+    },
+    {
+      "file": "KING06.PIC",
+      "bytes": 13595,
+      "sha256": "39312e0862f6c4bab1dafea8729d962e008a92bf6a14c54aa528b40ba6ab25da"
+    },
+    {
+      "file": "KING07.PAL",
+      "bytes": 782,
+      "sha256": "d01416b464747cab64e900ec81f144e64f0f0bbcf548444766922520903847d3"
+    },
+    {
+      "file": "KING07.PIC",
+      "bytes": 19652,
+      "sha256": "30af7c6a52ded3fcfeef7dde6ca09758980c3fffacafccfbe579c076ea083e76"
+    },
+    {
+      "file": "KING08.PAL",
+      "bytes": 782,
+      "sha256": "c19368c01f104159792c7d9aadfb88344a9ad94e791be9d04845dcc0f19492fa"
+    },
+    {
+      "file": "KING08.PIC",
+      "bytes": 15814,
+      "sha256": "5242c9eed4887450ec6dfe6cfb1330a773e7c25ce075316c8445c7fcc0fdf694"
+    },
+    {
+      "file": "KING09.PAL",
+      "bytes": 782,
+      "sha256": "1db276d4e92467798548c5f2b982d2da5db766943194aa78da15d904d4ddb7ce"
+    },
+    {
+      "file": "KING09.PIC",
+      "bytes": 18969,
+      "sha256": "1dea39e295870f01ba6f403d2f984193786321bc9df265bfe6b0cd9e1e11fac6"
+    },
+    {
+      "file": "KING10.PAL",
+      "bytes": 782,
+      "sha256": "f3bf84e362bcc8785f2d9ffc01f5453839a5b8c6ccb9bf97623ff5fe94dd3f3e"
+    },
+    {
+      "file": "KING10.PIC",
+      "bytes": 17481,
+      "sha256": "b7fcf1acb77b72e748e6b2df375b0761f26612cc8cfc28ebc3fc7ccf14d32f36"
+    },
+    {
+      "file": "KING11.PAL",
+      "bytes": 782,
+      "sha256": "2837a2a3f6f7cd075e5dafdde03218f1bc7912ba471f3c6d56b57722677bf889"
+    },
+    {
+      "file": "KING11.PIC",
+      "bytes": 16623,
+      "sha256": "53be73c30bc2964687c7e345fb6458f4a5f564e3eb016f5e5fa3229d62912b81"
+    },
+    {
+      "file": "KING12.PAL",
+      "bytes": 782,
+      "sha256": "eb9fd17e679ac0822c854d3ef4e2fbb5f635fd875c30b57235102cf72bcd00f9"
+    },
+    {
+      "file": "KING12.PIC",
+      "bytes": 16729,
+      "sha256": "475ff7e63f855faa0928533073cd749f4c156dacc58f8436161fcfb3a7e5a0ca"
+    },
+    {
+      "file": "KING13.PAL",
+      "bytes": 782,
+      "sha256": "92bdc51d5a93cc940c71393126fb66706c0817efbec6341da54ad6ac49b7983e"
+    },
+    {
+      "file": "KING13.PIC",
+      "bytes": 17557,
+      "sha256": "9bbddf05c569cc4c9bc153c17658e99cf8502b8c152fd6d37e6984ea5941b7f1"
+    },
+    {
+      "file": "KINK00.PIC",
+      "bytes": 11724,
+      "sha256": "b7e0a3b57ba3c1d0c4d9bda18ee068a6c67b08fa07ffe6d3c25d7634161615e7"
+    },
+    {
+      "file": "KINK03.PIC",
+      "bytes": 9758,
+      "sha256": "fa9e2f906f690ae8345dbdf46a768f203d219a13284910e18e5b3d60be20cb6c"
+    },
+    {
+      "file": "LOGO.PIC",
+      "bytes": 6047,
+      "sha256": "2a5c8eb8c3eb4fede474996704b25e5bef7903ed7b5076f14c8624fa24aa9b0e"
+    },
+    {
+      "file": "LOVE1.PIC",
+      "bytes": 19567,
+      "sha256": "bc8d695f624bcb1ee1d157b62b398f05a20e63629ac3c21a2f079d057db9b3f3"
+    },
+    {
+      "file": "LOVE2.PIC",
+      "bytes": 17995,
+      "sha256": "8c3af2eb643317dd088d04cb168a28ca2134c675b9c89329397127a045b39a86"
+    },
+    {
+      "file": "MAP.PIC",
+      "bytes": 1846,
+      "sha256": "c76d218bec7bbabf9c621487f916f933332fc247f6a1796d964c816d83439c02"
+    },
+    {
+      "file": "MGRAPHIC.EXE",
+      "bytes": 7142,
+      "sha256": "bf8907e955ed52d4a629945756010cedd0b00174e06d370b87e0edd6e92471c6"
+    },
+    {
+      "file": "MISC.EXE",
+      "bytes": 980,
+      "sha256": "95b18daf25bc51fdd1c989a1d992f3e46ed17a5b73952856f783f8f31766e7fc"
+    },
+    {
+      "file": "NSOUND.CVL",
+      "bytes": 720,
+      "sha256": "543f17b217c7be4004e87eb259d463ee2e8d4d82c3a0df1cfdc80768b23f91f6"
+    },
+    {
+      "file": "NUKE1.PIC",
+      "bytes": 9452,
+      "sha256": "2bb1447ffd91f67d3258b0a3e9c30c281358767eba1c3e9879a68afceca64291"
+    },
+    {
+      "file": "PLANET1.PIC",
+      "bytes": 11090,
+      "sha256": "75a9740370f899919a1e52fd8e817ae6378fe973c2387bc4de60a38eae66ddb2"
+    },
+    {
+      "file": "PLANET2.PIC",
+      "bytes": 23206,
+      "sha256": "6c3c029b192a62c88c20e985251ab41b76f53d8b1187c8275948cad6af17e635"
+    },
+    {
+      "file": "POP.PIC",
+      "bytes": 11114,
+      "sha256": "e55b6014dcd210e42aca26cf1b6edaa5a125e04b3358064c92997f0f6b3ac5c9"
+    },
+    {
+      "file": "PRODUCE.TXT",
+      "bytes": 2199,
+      "sha256": "e6eb517776e04f361802e3310417cca7de52dbede0b26cb1f5a88c46d55c3202"
+    },
+    {
+      "file": "READ.ME",
+      "bytes": 6713,
+      "sha256": "06189f1251720f4d4b17f8c3246c86bead76adb64dd516d7bb52ba6e2198c030"
+    },
+    {
+      "file": "RIOT.PIC",
+      "bytes": 13492,
+      "sha256": "9f6bb010243ac1c9772ab5bf682145690a1de4462145ba3647b14e9ed90f4be0"
+    },
+    {
+      "file": "RIOT2.PIC",
+      "bytes": 13887,
+      "sha256": "98e633a6d5b8aba8a53609f306a9a47eee4eac815d9948eb7fabd0794eec8497"
+    },
+    {
+      "file": "RSOUND.CVL",
+      "bytes": 37322,
+      "sha256": "9e1eed445e2c9ac098220e6ea9921868bb48daa1c6407fe1a25943ebc99f54e6"
+    },
+    {
+      "file": "SAD.PIC",
+      "bytes": 14324,
+      "sha256": "98ded1019e324d3ae44718fac2f8f0b2ccc311c0e1e84aabfa069cfbf70434a0"
+    },
+    {
+      "file": "SETTLERS.PIC",
+      "bytes": 2110,
+      "sha256": "1a7201eeb84bc6d656b8e451e74a71da9b485f08648f73fa901e069e35cd99bb"
+    },
+    {
+      "file": "SLAG2.PIC",
+      "bytes": 5361,
+      "sha256": "8179dcf1d21e7363f05e254641dafe235a480ee97a8fbf09aa230123feea5e5c"
+    },
+    {
+      "file": "SLAM1.PAL",
+      "bytes": 782,
+      "sha256": "234d26faee8bcad51443552b98b5225267ad82d5802df20ec6a20fd6051b5aab"
+    },
+    {
+      "file": "SLAM1.PIC",
+      "bytes": 14073,
+      "sha256": "4376585c1e73a818abf06cdbb392e862727829f30618c30866aaeefbf36b9776"
+    },
+    {
+      "file": "SLAM2.PIC",
+      "bytes": 10006,
+      "sha256": "bccf9430be2dfbe2764b2405e02300c3340e969c879b11965adb9aa3cffbeffd"
+    },
+    {
+      "file": "SP256.PAL",
+      "bytes": 782,
+      "sha256": "c4a48f6d9c37e0d67199c739948aaf5cfc19a024bbe32734c2c1fda3f1c1dcc7"
+    },
+    {
+      "file": "SP257.PAL",
+      "bytes": 782,
+      "sha256": "c4a48f6d9c37e0d67199c739948aaf5cfc19a024bbe32734c2c1fda3f1c1dcc7"
+    },
+    {
+      "file": "SP257.PIC",
+      "bytes": 12779,
+      "sha256": "569a028b5d3421db48275578074f5f2336c52a65a6776941ac1456d5da92f9b5"
+    },
+    {
+      "file": "SP299.PIC",
+      "bytes": 8919,
+      "sha256": "c019eef0c1f3895f81ad17ca261b26d5e1cc0c52e8b0d76d905b0911da3f30d9"
+    },
+    {
+      "file": "SPACEST.PIC",
+      "bytes": 32999,
+      "sha256": "9528f03de73630ae60cf746eb7bc8beabdee753bac7d8e884f9712f244c147fc"
+    },
+    {
+      "file": "SPRITES.PIC",
+      "bytes": 9386,
+      "sha256": "72cd89dc72a2d06e37ff806e0a73fda12c66d0b29153e7c0138a2b5bb3069e70"
+    },
+    {
+      "file": "STORY.TXT",
+      "bytes": 1333,
+      "sha256": "a94804aaca4c257d8276efcaaa190b2c1110318783f1eaa6365b961e351fa37a"
+    },
+    {
+      "file": "TER257.PIC",
+      "bytes": 15788,
+      "sha256": "5648282d554d4896dc8206a780088ca77e7cd23e934e89260dfce7cb9927aaaa"
+    },
+    {
+      "file": "TGRAPHIC.EXE",
+      "bytes": 9990,
+      "sha256": "7da3631535344a05d5516e5fc71528140a692543c6c3415a3c900fa289c2f494"
+    },
+    {
+      "file": "TORCH.PIC",
+      "bytes": 839,
+      "sha256": "5cb7826e29e9006d0050d6ddebef36b9f92222211e33ed6fc34b76358f956f4c"
+    },
+    {
+      "file": "TSOUND.CVL",
+      "bytes": 28055,
+      "sha256": "0b6514a4651c5b20e609a739f0acf8760f6c9b71fb169805326706c56e3bc0a2"
+    },
+    {
+      "file": "WONDERS.PIC",
+      "bytes": 22426,
+      "sha256": "bab8e7588afc4e91476bd53c3c9205c0ff8f073daddd8b8b67a096d05acb556c"
+    },
+    {
+      "file": "WONDERS2.PIC",
+      "bytes": 7946,
+      "sha256": "e55fb5cb7f0687fa04913a78708a35b827e5e5caae926b69422709528eb321ca"
+    }
+  ],
+  "colour_conversion": "VGA RGB6 * 4, preserving original palette indices in full PNG sheets",
+  "images": [
+    {
+      "source": "ADSCREEN.PIC",
+      "file": "images/ADSCREEN.png",
+      "sha256": "417a244efd565f5970238e7e4b19798aa2f2bed21c495ce6ce0a46d632d55153",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "dacbb48b530f3f97db87e74c8a88268782fa32e8ca2b53a07bd9b32be746eb52"
+    },
+    {
+      "source": "ARCH.PIC",
+      "file": "images/ARCH.png",
+      "sha256": "53dca774c604d365becdb658eaa86c6cea8a10a96b11bd0264288f7982e76d3a",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "72fe403e8b901e8f262d04a105de69dd133256f24a74d4ee2202edd43dc78027"
+    },
+    {
+      "source": "BACK0A.PIC",
+      "file": "images/BACK0A.png",
+      "sha256": "821735e29d8736c11439fb72b60a50e8fd45b6d83ffc1879cd183700d63f607a",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "636ef107726a15b2e8abf1604bbc6a5498279d9005f554a68943cfbae4eb9732"
+    },
+    {
+      "source": "BACK0M.PIC",
+      "file": "images/BACK0M.png",
+      "sha256": "97eaa709afaea9e99919709ee29f37c244a9d670154ab18695779818581d07f8",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "7e43ae553673f0b8eaa6fdcd78b0d3aaedeb429e3d33bef30185c860affa02bc"
+    },
+    {
+      "source": "BACK1A.PIC",
+      "file": "images/BACK1A.png",
+      "sha256": "4f290657af18a11a3104a3b63124654a8f1816f37e3de6e3447b5b21cfc81787",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "a0fb2eb7fb8137c2b812be8de72e28cda86f786711567a4dc10f6aaf6e4b385e"
+    },
+    {
+      "source": "BACK1M.PIC",
+      "file": "images/BACK1M.png",
+      "sha256": "e8f4ecebc7f4194f82be495ee696fb5fb55d36fa89c3f404ddf7219d1c066283",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "703e56454cccce15037ca05c5e2bc6ac8146e5bafede419470fb23ac6447db1b"
+    },
+    {
+      "source": "BACK2A.PIC",
+      "file": "images/BACK2A.png",
+      "sha256": "17942f7e05923a81ca11cc7e4c5afb8140a185f1e467a84c3eedb12e11990956",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "277602f100ad5681756cfe48f7b8c4ec9b68294a68de2241daabaf31060dc9f7"
+    },
+    {
+      "source": "BACK2M.PIC",
+      "file": "images/BACK2M.png",
+      "sha256": "75a1f4c9de95c0996f5ec2747b616503ba30b2fc7b580e712b7693e6e9a4491e",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "b00335340bd9086b6cd3d3f28425fddc95e6060e94296477766c62eb5666d427"
+    },
+    {
+      "source": "BACK3A.PIC",
+      "file": "images/BACK3A.png",
+      "sha256": "5b3417f44452d48d00428c9d41fddec07934b23e5e6dc18107f594045a1b4319",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "4474c994bacc7828e14b9cf746b10c26dbf48225cbad0f787a681362772220fb"
+    },
+    {
+      "source": "BIRTH0.PIC",
+      "file": "images/BIRTH0.png",
+      "sha256": "b6b29c823e46db216286e5c79f12dcff3a7004023cbe1cc98001ccf5afc39364",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "d26d4851dde3543fe71444542a624e75ee8490e5ad865a5e7e0b3496ca47349c"
+    },
+    {
+      "source": "BIRTH1.PIC",
+      "file": "images/BIRTH1.png",
+      "sha256": "f8f639b091e8ef969117392b60ae0aa4406c2b519839cf32b1898e2dab8be0aa",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "113dbaee0ff9cf732aac2ba113fa0743fe023d58979daf94b995713161400016"
+    },
+    {
+      "source": "BIRTH2.PIC",
+      "file": "images/BIRTH2.png",
+      "sha256": "6d12bc741ad9bdc6b3e482fb3858b14c68ad9dab38dadaba4c44b2189ec151a8",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "7ea4fc6c29eb06219bda3d192140dfd4f89f476aacd638f62bf36582c58bde2f"
+    },
+    {
+      "source": "BIRTH3.PIC",
+      "file": "images/BIRTH3.png",
+      "sha256": "7ebe8e6ff9b1be7a0dde84a8fa93422db1894cf733cf42c6c3b049eefecd2ff1",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "853b83790f03ac591107f492d383e4aaf57fc049a1324125a582bb3980213297"
+    },
+    {
+      "source": "BIRTH4.PIC",
+      "file": "images/BIRTH4.png",
+      "sha256": "8bb67e32a9aad0a7be93057351242be8fd30cd6b2ec09ae31f1624594d5bd20c",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "7cd2f039491320800475e3e5ad2cf030309eb56e4a04e3c1ff5f69837d159dd3"
+    },
+    {
+      "source": "BIRTH5.PIC",
+      "file": "images/BIRTH5.png",
+      "sha256": "5a5fa0fd3b329ee97d1a47ad57ee01bc1303387e9f3a2a782230753448d19e02",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "692c9a28a1ee6cadb7fa351c24c106deae6c77d45d8fcb9f139528a04339b7de"
+    },
+    {
+      "source": "BIRTH6.PIC",
+      "file": "images/BIRTH6.png",
+      "sha256": "271a299b7f8d87dd2aa93b089f54c2e33598b5be66029cb7d6229a7b1ce177fa",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "8efff7be66ce1cb8421ace202e7f233c9c233d91441725addc625e77a8f5b15d"
+    },
+    {
+      "source": "BIRTH7.PIC",
+      "file": "images/BIRTH7.png",
+      "sha256": "0491fdb37a274b2c96f6ff621f87fe815436aec0984dc6124dc27805acaf2db2",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "5ba8d5d3cc23b21033419932b9051571e208b46f0b0f6f0aceab2ed39b848457"
+    },
+    {
+      "source": "BIRTH8.PIC",
+      "file": "images/BIRTH8.png",
+      "sha256": "c8013f9431fdb0b42ba1e74e818084b29d08f392a195f68dc57dd364912539b6",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "b36471d9bc7b53924ed01dcb2809e9afbe38a8bd8a8a2aaf8cd1203a7edeeee7"
+    },
+    {
+      "source": "CASTLE0.PIC",
+      "file": "images/CASTLE0.png",
+      "sha256": "73eeed1fef9a56d40cdb2a28f9592a66dc023ea40a3209ccba7361dd8921299a",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "0d2fdbf72d33bb52929529dfbe8c0deef80d4a9b44fb669b5a14c1813ccf41ef"
+    },
+    {
+      "source": "CASTLE1.PIC",
+      "file": "images/CASTLE1.png",
+      "sha256": "b43b45e46be8c20108605273099e3f5cac2f0f99b97929eca372538479ba6dd7",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "c00c8f924b16698726fd0de8d71b5e3ab83d041eefee363abe56067fc4ba1ad8"
+    },
+    {
+      "source": "CASTLE2.PIC",
+      "file": "images/CASTLE2.png",
+      "sha256": "a515f7c1cfc5eaa72f9a34b8a6e1af60d4311691d7b02a930c06c44d3bda27d2",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "76b0dffff1ee91f022701a446eb501110dd5b7ee86ac492560493b8177e019ef"
+    },
+    {
+      "source": "CASTLE3.PIC",
+      "file": "images/CASTLE3.png",
+      "sha256": "b3ed56f9b726402e39296c35e0416ffc3c87fbf5efd487b36f70aadb229dcb74",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "0aba33aca56134bdc0f84c8413482d80138eb90e764db95f7480f957748f3dff"
+    },
+    {
+      "source": "CASTLE4.PIC",
+      "file": "images/CASTLE4.png",
+      "sha256": "4a0199403dbba89168f99f4863e60baa1506a1448e2ecab88b7ed5791c343684",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "c1292af796eae5ad75538ae02f9dd28acab2612e96b6b4ea4c84b636f6f17608"
+    },
+    {
+      "source": "CBACK.PIC",
+      "file": "images/CBACK.png",
+      "sha256": "7d963540f92578b7035a21c72f1b477258a9abba0ddfabc62dae1ab29d801c8a",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "32a63834ec016bc0af57038a7132feabcdb4d890e1722d5c5043b5d532e2e71c"
+    },
+    {
+      "source": "CBACKS1.PIC",
+      "file": "images/CBACKS1.png",
+      "sha256": "87254a041d33916ad1adbaa64e253e6e23e47ab5ba0b8400340cbbd8035a442f",
+      "width": 320,
+      "height": 65,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "4922e8132c9ce295fa69e826e4cfdfff1a99596aef6c8a51f94b2a3c9161927e"
+    },
+    {
+      "source": "CBACKS2.PIC",
+      "file": "images/CBACKS2.png",
+      "sha256": "9a77a863053cf9139604b0bd7de19fc1899b65d492e08853853a3da2749475f7",
+      "width": 320,
+      "height": 65,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "ade7d570b9da615e8124affca839f8f9dff7025ff845fa9824c6360f13e7e5e8"
+    },
+    {
+      "source": "CBACKS3.PIC",
+      "file": "images/CBACKS3.png",
+      "sha256": "a55d58e5b27c31e00b56c7a5c3d46784dd0e8317df6d8bfe7f93710862c883e1",
+      "width": 320,
+      "height": 65,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "1c2bcd67ef9d12458c293d949f5ba45a11ec3ac5b1c6726eabed47aa5c152789"
+    },
+    {
+      "source": "CBRUSH0.PIC",
+      "file": "images/CBRUSH0.png",
+      "sha256": "2746269d3a8fb3fd9afcf7b871682b7ce004d450aadff12dab03dbd8e1482f83",
+      "width": 182,
+      "height": 95,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "6824c5c4e2baa2e4f5e65c31d0e649c5bc7601e151284f44693d68d068510bef"
+    },
+    {
+      "source": "CBRUSH1.PIC",
+      "file": "images/CBRUSH1.png",
+      "sha256": "15b4ef03df35b6e9e7ba174f0344c004d4eae614e6a18e94c9f1a687f89fecd5",
+      "width": 136,
+      "height": 95,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "4800f50fd19db5a1232a35fa9e0d6d4c8a298be813beb32d5c2303341d329a67"
+    },
+    {
+      "source": "CBRUSH2.PIC",
+      "file": "images/CBRUSH2.png",
+      "sha256": "7b6b67e5b2e2e6fa4eefdfd66f3ecc60398c48a5754903a10862d4c66dc0b734",
+      "width": 182,
+      "height": 95,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "0f69d3b056f965581f1ff0d1745baa1b7fe97fde4b491948757a911433f24416"
+    },
+    {
+      "source": "CBRUSH3.PIC",
+      "file": "images/CBRUSH3.png",
+      "sha256": "1640baf6e31cbb1e8e0d08837af97af543310f7cecc9483a97c0ee875efdcb78",
+      "width": 136,
+      "height": 95,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "6f979e8bc539fd57d7a279565519c3707bef8e265476c7b3796f18270788b1c1"
+    },
+    {
+      "source": "CBRUSH4.PIC",
+      "file": "images/CBRUSH4.png",
+      "sha256": "779ccff4ebb8ff259f1f380bcb7106652d7360bbcf9a4f1a2aff7f56e1a1c477",
+      "width": 182,
+      "height": 95,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "b07f0227567c44ca9b208be48b48ca0a8bfe9c382224f6148d3521605d275177"
+    },
+    {
+      "source": "CBRUSH5.PIC",
+      "file": "images/CBRUSH5.png",
+      "sha256": "6f12f4ec87263d29feaafeafd43260eda42420d699f0da18ac69b7cb6bd37749",
+      "width": 136,
+      "height": 95,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "e4888bfde65fbcfe631b755d6b7a86b113e037bd0aae5e654a4d6540cbb32df8"
+    },
+    {
+      "source": "CITYPIX1.PIC",
+      "file": "images/CITYPIX1.png",
+      "sha256": "2af3432de7e5c543f1debe23485b6ca129e660d82366c7f94bc543dacade24a3",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "bc17a211dad82b72317a18e94439900d9b4aee2230db2b5e0bb3dbd24bc76ef1"
+    },
+    {
+      "source": "CITYPIX2.PIC",
+      "file": "images/CITYPIX2.png",
+      "sha256": "3c71fb559709558b509243f0ef3f9a8839f4a6e489481691a46cbe77395e1cf1",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "73231bb620387d102da9bbaf4ac1080ee4dba93691cd6534b278e3ae59dabe92"
+    },
+    {
+      "source": "CITYPIX3.PIC",
+      "file": "images/CITYPIX3.png",
+      "sha256": "fc7c0a8407c9af9613faf54e706eadc6cc0d394ab667584586bcb64b6d8d9762",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "bdb246b4f4abe2fc83116b27ada95f1b3b7b03ac4d1749eb04ac0651e5e7dab3"
+    },
+    {
+      "source": "CUSTOM.PIC",
+      "file": "images/CUSTOM.png",
+      "sha256": "eac5537d36fd2a85862db4c14d8fda792693ca8b047a2529b798f416b446df9a",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "48ff360e8f7a9e3fa49c04d3368eb70946a566d22b3396b5e668240237b7813a"
+    },
+    {
+      "source": "DIFFS.PIC",
+      "file": "images/DIFFS.png",
+      "sha256": "b988496895c37d43d0219abd734763bd9ac81909c2c0813166b6858c0d8312e2",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "46bfa89e8404469dc0a9cfd2a55d7b20ad5ddffdc88cb256acfe7667f70da1d9"
+    },
+    {
+      "source": "DISCOVR1.PIC",
+      "file": "images/DISCOVR1.png",
+      "sha256": "197a7181d663bdded45906259364e894a3fd734041c02d56048a054438f1ca66",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "f88df555284e7a68bb7ea1545c6c9c30d8bced5a26e9887a406c32ca16fd505f"
+    },
+    {
+      "source": "DISCOVR2.PIC",
+      "file": "images/DISCOVR2.png",
+      "sha256": "b68b1a83c2feaa092216ca176dd7d640bfcf19cff80b4d37bbd99d8ed47046e6",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "3203189b5bc40b3e9c64293d01dd669b1cf327fad95a30c1bae7250e5cba3304"
+    },
+    {
+      "source": "DOCKER.PIC",
+      "file": "images/DOCKER.png",
+      "sha256": "d4159511f701eba2d518d9b19ae9fb1286ae3ec5a089090f7d524848149aa1ae",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "4cba30b6c0f45a1e1c84922a09c4cbd18701ec3e490c770688f1cac2a6c7a48c"
+    },
+    {
+      "source": "GOVT0A.PIC",
+      "file": "images/GOVT0A.png",
+      "sha256": "5731145ba0b55bf40140c91626473e03a5f4057a5521bbcdefb99103f2fd48b6",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "adb93913dc4c3f65ac5f49c2d6cd15bb7f024b8a69772c684e9b794ee2c962a4"
+    },
+    {
+      "source": "GOVT0M.PIC",
+      "file": "images/GOVT0M.png",
+      "sha256": "ce089c541c7f1723608a4ec49fecd10c55dde6fe7df03f2463adb4e306e05d25",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "d249e8202fe255e4013666537637a9392bea4cc3362a762a620875c3a89daaf2"
+    },
+    {
+      "source": "GOVT1A.PIC",
+      "file": "images/GOVT1A.png",
+      "sha256": "5ebb38026158fad6ecbb9a8b5bd7e3dad759b28aba7d83e3e190f49b48521201",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "87da900e70b3c2ad975e0dbf4c240de2d0a70dc8ccf612bc2109723abda095c5"
+    },
+    {
+      "source": "GOVT1M.PIC",
+      "file": "images/GOVT1M.png",
+      "sha256": "94f503e5c350d9bf2fec3dd1e8069e89f7816dbaf4ea91d57fcee2a3bbaf7d9f",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "a724745a94690caa9233bc5b3b62dba93ec8cda093bfed3ba76d4a7e174a8743"
+    },
+    {
+      "source": "GOVT2A.PIC",
+      "file": "images/GOVT2A.png",
+      "sha256": "7b05445067ca61b40753e43d8ae89275d39b63ea4abfc8fa7cf232b0b1aada4e",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "c5921866e136c41642aa559699ed15d0ae063beb82b89ccedc0dd0bdbdaae669"
+    },
+    {
+      "source": "GOVT2M.PIC",
+      "file": "images/GOVT2M.png",
+      "sha256": "b8bae564995feddf191acb7700a3b5e99a922ce9ec34f238ad9f38bc90cbdcbe",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "17be697fa66cedc289f3a93a0999cbdc07020242c154ff0a941ce15925a9fa4e"
+    },
+    {
+      "source": "GOVT3A.PIC",
+      "file": "images/GOVT3A.png",
+      "sha256": "35793ec8e498b703bbc1e5afbebe47a8bdb1d0835734cf2bcdcdbe6fefa4002d",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "80b2c6846afd0d5b0be7e2ce56715fc035c2264677598109f736c5a59937e0ea"
+    },
+    {
+      "source": "HILL.PIC",
+      "file": "images/HILL.png",
+      "sha256": "afd49baf5e40dce9e5c622c483e61434ea5f3e1ea0db14af3c1bc93cd9355d20",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "8833ed39b2fed204cc6bfe85f97f337eefcdcf84930f1a19e6ae2b7f96c0db1e"
+    },
+    {
+      "source": "ICONPG1.PIC",
+      "file": "images/ICONPG1.png",
+      "sha256": "d60a2f2bb6a02def15c5d8a00eec3dd7ec3162bfa183d37ece648341a83b090e",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "ced3b91f09d636f106763614790a47d2456c7fb3e324bc6188ec1174af97a8c4"
+    },
+    {
+      "source": "ICONPG2.PIC",
+      "file": "images/ICONPG2.png",
+      "sha256": "13afc4016f75ff0e9bc06ca41a934de89c1ea6158481687214a78dd14190ccb2",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "0b6503206043e3227c841fff0b296341d7d830d474c4f6db9d95c08a9c1625a4"
+    },
+    {
+      "source": "ICONPG3.PIC",
+      "file": "images/ICONPG3.png",
+      "sha256": "99e3bb213483e3762c7b16a01b17015627948cad37186b21aa57e12378f5ab6f",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "b4f13475311021ead9f5c53ed88428da291352f4c49e5955b9ad2e830ec03148"
+    },
+    {
+      "source": "ICONPG4.PIC",
+      "file": "images/ICONPG4.png",
+      "sha256": "b2d0ea12a0406e4ced1477b8b4dba450dc9df345295c976a105527f3000eaae7",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "9436e9046b03d7eee9c394a5ccdf945ad63a94ef67496cf8ec12775648806ad9"
+    },
+    {
+      "source": "ICONPG5.PIC",
+      "file": "images/ICONPG5.png",
+      "sha256": "5807273918fa0d83e62cf6e935730a4557305b8493e9cb5009c39b74a565ba15",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "283ddf4d2e66dc77ea5f1ab0553d2e714001932bb2c5e6995a423ec74b8b02f6"
+    },
+    {
+      "source": "ICONPG6.PIC",
+      "file": "images/ICONPG6.png",
+      "sha256": "077c95172c80197dee6239f3039566015046c6b26dd1717f65d2c6a85549a37f",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "3c4ad08cfdb27dfb454392872a9985ead62f2274b5ac7903c1638703dc221d66"
+    },
+    {
+      "source": "ICONPG7.PIC",
+      "file": "images/ICONPG7.png",
+      "sha256": "9a2e9270de897c98b3899460053d87f768a8ebf6d32495bfa2b6be0e6b644c30",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "14cdfb3fff591851e94abd5bf4736d4d7dc66d8b5be11e4d3e6135d153065e5a"
+    },
+    {
+      "source": "ICONPG8.PIC",
+      "file": "images/ICONPG8.png",
+      "sha256": "5f90b716c6abb8c2469674ada1dd305c132fb480f401807beeaa0edbd243a77d",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "7b2cea87b2f8f068d9e049720596855bcec5674f7d07a515518a6c3b33c8550d"
+    },
+    {
+      "source": "ICONPGA.PIC",
+      "file": "images/ICONPGA.png",
+      "sha256": "7c406c53e7701a0a1f035fa851452e326d95744a6bcd879a0de0eb12d7bd6eb3",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "6eec4500f365c0cb04ed53ab3de275eef38611b1bca6c51a711b768a6c253795"
+    },
+    {
+      "source": "ICONPGB.PIC",
+      "file": "images/ICONPGB.png",
+      "sha256": "c915e53872043ebef093664312b2382195b4f3c4962d92a60478bf2a1d68d980",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "8b6a7482d0b9756c5abeef1f6e69e89e0297f2f26855979419954fb63a4d7e3e"
+    },
+    {
+      "source": "ICONPGC.PIC",
+      "file": "images/ICONPGC.png",
+      "sha256": "43fc6bab2ef99c9bc01c1eb03861a4e872b11b454d18e325d53e0b9156e3f5d6",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "39f0e56dd7cd899082bfb2538764dae04e4afd76cffe9e47224fc315616eacd1"
+    },
+    {
+      "source": "ICONPGD.PIC",
+      "file": "images/ICONPGD.png",
+      "sha256": "b02ef9b4bc2e50c46cd99c5ee3127a4823cb168b846fb4ebc58c6093d825678c",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "4858d2690b582835acbfc641b5299ff06305a2d674577fdfa8f5aebdd3bee880"
+    },
+    {
+      "source": "ICONPGE.PIC",
+      "file": "images/ICONPGE.png",
+      "sha256": "3fd20cbab7c0567d7e849109cca7a8ecca9e6efc6169e5f45d7f075f4bd2bb4e",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "3b23c9cb9b983817cf0c98949c1ad6ee6cc50605d76c3237ffef54c8bdc22448"
+    },
+    {
+      "source": "ICONPGT1.PIC",
+      "file": "images/ICONPGT1.png",
+      "sha256": "c7ac3afe2f4914a1dcb854025da97b409670fb756fdb6f7e4394f2945a0d4e3d",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "f7c1f9c9aef95b35a019f3c7289d310f0e1776e25c8988e69152f3836dfe4ed2"
+    },
+    {
+      "source": "ICONPGT2.PIC",
+      "file": "images/ICONPGT2.png",
+      "sha256": "7ee2a9ff685025076bbfcba09b13489ca685f0d3d2a9f728d2c8bf0d0fc9a53b",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "c30261178750626bb3334ac7b5ed7ec08d31ec875fb881bf1ed2a7fbb98788b1"
+    },
+    {
+      "source": "INVADER2.PIC",
+      "file": "images/INVADER2.png",
+      "sha256": "497f6cfbb238d12d5a3a2f6b362c975b1ac146b8971ed5f2ba3d8fe783c87694",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "189d4ab95a36ea85c324dbb15469b634d0d518eaffb8872beda895811e98b895"
+    },
+    {
+      "source": "INVADER3.PIC",
+      "file": "images/INVADER3.png",
+      "sha256": "215b446685a125f811445692e22475997562e411eb8b5972c96817e77fad9230",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "d9173c4c65777c042839a99905899710c265921ac3032be454ee5d37569bc842"
+    },
+    {
+      "source": "INVADERS.PIC",
+      "file": "images/INVADERS.png",
+      "sha256": "8a0e320886c298df76a62e1ab040b7fec15308da6be08d0207ca5694dbb9c326",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "d58f458bc81832b1368db48cfc24ae55e7d18ab4aa0b217d39273fd5deed01a6"
+    },
+    {
+      "source": "KING00.PIC",
+      "file": "images/KING00.png",
+      "sha256": "1c3f264ecab8577e2ce6a50a77e5aa7dba3595884d4694c7c0ec627abae32e76",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "86fb9ce2fcb0ade959e739aadb87530a0d1a39719b970ea8c2a2e5f9375d50c9"
+    },
+    {
+      "source": "KING01.PIC",
+      "file": "images/KING01.png",
+      "sha256": "8c7e6d22a111154f3f3a05752f37ad3f7a4ef5c6719f03e2f4b7e4eb3ce71653",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "bca9b398c5eb27df3b4f820bf06e4e7d4a7d5bbd385d0b95d334258737abcc42"
+    },
+    {
+      "source": "KING02.PIC",
+      "file": "images/KING02.png",
+      "sha256": "0cd37d831fb7cba6dc9cf7989b2c10bd10735a733fc0da5b68c19812d33f14df",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "c5ad16290ef3a2f5bf32f1eb19d4107e97102e58bfb35818b826290d71363d94"
+    },
+    {
+      "source": "KING03.PIC",
+      "file": "images/KING03.png",
+      "sha256": "fadb8439b4a10ac83627bdd1867d7919e84eaad93c0f52102ab6a247aef8eeb8",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "ba63bd43dcd98eff5d3b403491a6ebda3b01cd01868373dd3fffcfa08c8e699f"
+    },
+    {
+      "source": "KING04.PIC",
+      "file": "images/KING04.png",
+      "sha256": "81d925beea886da34d8c469aaa70b0668d95e3eaabb1ca3590a53266ee4ac1e8",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "534e3376fb752e1831f9395ce2b4de808b5bc6b987e7bb38ef7019ae56e3776b"
+    },
+    {
+      "source": "KING05.PIC",
+      "file": "images/KING05.png",
+      "sha256": "89ec8f2edf1280f9f8e77ea6835645cf93092c1bb2101b7bc51b830c154354ff",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "a536506f54e11c9255234e5fcf2ba2d866b4b4f8b9840973cfe1586ec5725cbf"
+    },
+    {
+      "source": "KING06.PIC",
+      "file": "images/KING06.png",
+      "sha256": "30c9550318f25b6a1dfa0654ccb5329147352dbe2c8ce6f5a2c908617a5a245b",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "a2591aea7d408702d4348ace0450c8b5a18ca76cd8b238f509b732977098b219"
+    },
+    {
+      "source": "KING07.PIC",
+      "file": "images/KING07.png",
+      "sha256": "fd3391a71527dd1473edaff23c89122da5af356f7b9da08e3fe7d9d6d0383bca",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "39fd6dc2e147902d12d1241008cf4af6dde8b5526d0b903c605ca55d1181d52a"
+    },
+    {
+      "source": "KING08.PIC",
+      "file": "images/KING08.png",
+      "sha256": "2ec434044df1033fb98db85e8283404fcbc4ca3fda956ddf96073a3ca0b1fdf2",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "1f73cd620f2fec5db7452514c6d01399d94bec25d745d44eca07744507b1a050"
+    },
+    {
+      "source": "KING09.PIC",
+      "file": "images/KING09.png",
+      "sha256": "3a4e2c687270d47e73acb5e11300a3345783ab467dfa12cdcb991f817b2ce3a6",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "57d6267d909e8dd29af947b73205d1cf88ad3ca8f78428d1810b973aecb98d0f"
+    },
+    {
+      "source": "KING10.PIC",
+      "file": "images/KING10.png",
+      "sha256": "739f366ab91ba82ac30ec37e2913b28a25a8472af1115584542e9f890566e64d",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "c5a79457b19f62e1d67bd45e2fdf53252ec406e81bb987fe5c45af184d2d3fe8"
+    },
+    {
+      "source": "KING11.PIC",
+      "file": "images/KING11.png",
+      "sha256": "819ce9fb33e39d7b5267e5b8816b8702aebb530012160925fedfb3a14164ee96",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "e73542df9948a387da1d11f9bbdb44a72e4a8d3614b619ebfc0d022844bb6f61"
+    },
+    {
+      "source": "KING12.PIC",
+      "file": "images/KING12.png",
+      "sha256": "adc9a5413e5899bd244c6c3a727e1dacbaeb2710ed5db705dde0bc72c005a39d",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "53cd32e7a8972df5e1b1e4e773787ec987d118eececa636e061998e6e7ac6c42"
+    },
+    {
+      "source": "KING13.PIC",
+      "file": "images/KING13.png",
+      "sha256": "1846c75bb9b8f142725237e08adc18b123ec48a02a50ca35a3de3c1067098357",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "9994673d7e7acd4e7eca04456ad5fc993811a079db22bdc2827e1df136d96e63"
+    },
+    {
+      "source": "KINK00.PIC",
+      "file": "images/KINK00.png",
+      "sha256": "ff2ecf3ec016db017306330055230a23bd1f915d1d5a8e11bd3db2567ed86672",
+      "width": 320,
+      "height": 200,
+      "encoding": "X1",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "d7e1746a56b75d5e2ca6d95d0286e3bcd8b6df77ec62f830295ea0b2cd683eb9"
+    },
+    {
+      "source": "KINK03.PIC",
+      "file": "images/KINK03.png",
+      "sha256": "922d047b14181671d5cc2d5cfca05193997b4217b1e75065ae785d9df4bfd753",
+      "width": 320,
+      "height": 200,
+      "encoding": "X1",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "b15c5d38f80324f009a23fdd9d56a8f49b3830058783a7a71f7cc38d49ae55aa"
+    },
+    {
+      "source": "LOGO.PIC",
+      "file": "images/LOGO.png",
+      "sha256": "deae04e4da49715e03ac616e47878df2f06a4893e3a93f6258b72c5f33cd8aed",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "04c5f70943706d743f90c8ea98f2c9b9330fa1998ccb8af84969217f639e8b9f"
+    },
+    {
+      "source": "LOVE1.PIC",
+      "file": "images/LOVE1.png",
+      "sha256": "9b68c472599145747456c8b103910ef59154f0213fe4d820527d0c4cfe531333",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "ea7aff3e7b4f3b2366fc67f9beddad6c8326246ced24a53fbd93bc6f47f933e2"
+    },
+    {
+      "source": "LOVE2.PIC",
+      "file": "images/LOVE2.png",
+      "sha256": "1c1a5716d9b2c8e550ae4b7ea667090913ee32978ae993d995a5b524face048e",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "a69ae8f3257ab44174709c0424ab4345740e32a22ccdf3b41877c3ffea0e899f"
+    },
+    {
+      "source": "MAP.PIC",
+      "file": "images/MAP.png",
+      "sha256": "a5c03df805cf18b5593778fa3dd8e0b992ec135da3526e22b8a6b883d8069dba",
+      "width": 320,
+      "height": 200,
+      "encoding": "X1",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "b2badc2a7315acde79ae2eb0264c4f1be00cfe9561e24377e7a48a5a35814126"
+    },
+    {
+      "source": "NUKE1.PIC",
+      "file": "images/NUKE1.png",
+      "sha256": "f2ecdb5dad23b08effd09abbdaf09a8347994a8cb47b9dcabadd2233b61ef1ef",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "9537d7b3b52a2fc239de132b53e2a47769f6e3b743cd296b7aedc02c6b5483fc"
+    },
+    {
+      "source": "PLANET1.PIC",
+      "file": "images/PLANET1.png",
+      "sha256": "04a92b310e99378961aad6282601df87c330333f58818cfcaf4ba99297bb63e5",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "b3a4e8be0c27866523e3d3c6bb6da6130a9ddb27813d8c88c32709184ec4db0a"
+    },
+    {
+      "source": "PLANET2.PIC",
+      "file": "images/PLANET2.png",
+      "sha256": "14001ac6db6546a92df5ab0000b0abd631ca18704fd2657773fd63d5ed2a3e41",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "e272779bf94e684561ea6ff03c4a3aef94daaf64df05da02312a2c8071532dba"
+    },
+    {
+      "source": "POP.PIC",
+      "file": "images/POP.png",
+      "sha256": "d173e0c706f7be355bf5e36906cefc4e7a4eb99eef59856edcc7e069dd2a14e0",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "e076538d5203efac97edea6e41b2f67b581e8b20e8526aca3aee2a47b5a4f9fb"
+    },
+    {
+      "source": "RIOT.PIC",
+      "file": "images/RIOT.png",
+      "sha256": "2b2a720b5a3865eacebe9aa1286676a2e2f2d92715d8e4c818ea3e2925325f6d",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "17ea6a6476da2b69ce5b9dba077828bc6d15dafc32cd27ce5d8c9d420283b9d9"
+    },
+    {
+      "source": "RIOT2.PIC",
+      "file": "images/RIOT2.png",
+      "sha256": "fdd4006b40040ca00d86f498235779f5f7f6dbe35728c1cb4be8212d7f3a86a3",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "984b652b96ea1d163633cb9bde7fdccac8ce2b57327d2debceec344be4315acd"
+    },
+    {
+      "source": "SAD.PIC",
+      "file": "images/SAD.png",
+      "sha256": "88a886bffe6c9940576e156627adf1bae64c54e9cc257293fede5915442f1a11",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "9d6688b06faaeadd2c881ec3665b80eee101ae1f0b52978291d70a5348d0d692"
+    },
+    {
+      "source": "SETTLERS.PIC",
+      "file": "images/SETTLERS.png",
+      "sha256": "79081f4615aa4b343de535b3b17b20c919e7504a37f6496d1137e9cd5cafc92b",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "6e7e800cd78d253551c5d6cf60e648c2ef1a31bd0f6cc443b840b6c7a4f20ac9"
+    },
+    {
+      "source": "SLAG2.PIC",
+      "file": "images/SLAG2.png",
+      "sha256": "d9c16eef72269b9e8f6e29e488a166a66b00d9df914134e29eb69f35af37d0f8",
+      "width": 197,
+      "height": 67,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "f7ebab4d22a0e640c7b286c221468570547d1a5e079a3bbd05a71f68ca0b9a7e"
+    },
+    {
+      "source": "SLAM1.PIC",
+      "file": "images/SLAM1.png",
+      "sha256": "5be5629944f9e4828b54d79dbb5a239f53992804864eb5287a5ee173378cb07f",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "386e327cd01617d477c8692c84cf8592ea88e6e1cc2d869958deaceafb454a2a"
+    },
+    {
+      "source": "SLAM2.PIC",
+      "file": "images/SLAM2.png",
+      "sha256": "e27096e731a9eea206536b947e23dd1bc7a0234767fbfa1a2c1c50c82742073c",
+      "width": 197,
+      "height": 67,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "6448754ba48c67717a276a068aa43423a647527d742360df7182ee0f61040e06"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "images/SP257.png",
+      "sha256": "3e5a5a1235e619fbebe4ee8eac5dff24924d6e6f7269bcce7ca939f1f4d4cd75",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "87f48a3747872e33378ebdc3c321f778a53675bb560c2d053d35cbbf6aa83f01"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "images/SP299.png",
+      "sha256": "a85d6b0827b35df21bc4b6a637c1e586112dd573fe2eea45eb69196cc1c42469",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "e50c940b2ed9863f59dddbed2352704eba2794121839157fb698baedfe3e950b"
+    },
+    {
+      "source": "SPACEST.PIC",
+      "file": "images/SPACEST.png",
+      "sha256": "520be450eea3501134873746a63f68196b5f1198ec85ddc59ff6aaa468234888",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "78c66eab4cd3ba1b146c75bb8250c205e7cf95bccad3f3256ed7c711176c1e05"
+    },
+    {
+      "source": "SPRITES.PIC",
+      "file": "images/SPRITES.png",
+      "sha256": "13eefb422ecf6b0f9bb71d9d9c05f0b531bd3f5d854172bf6559b69b2560cbe9",
+      "width": 320,
+      "height": 200,
+      "encoding": "X1",
+      "palette": "standard EGA preview; source has no embedded palette",
+      "pixels_sha256": "b2a12107b3811c82f5a1b457ade564a7ff347601f69ec4523d000bcdee6d6bab"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "images/TER257.png",
+      "sha256": "bf52e89409362f2fac39dff5e024aeb00413608a402bfc2109e1cfe618ed4f3d",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "852112bd22a533497d83664c68264b245644948f459e41e3db3fd2e32b50b82f"
+    },
+    {
+      "source": "TORCH.PIC",
+      "file": "images/TORCH.png",
+      "sha256": "364f168d25136f713b17aaeeb106e291e9e347acd0f99903afda041b0eda3855",
+      "width": 13,
+      "height": 14,
+      "encoding": "X1",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "a9783e5dd3ff5683c0588adce1cb02fcd1d74703422ecc34a0e82db66cb2c527"
+    },
+    {
+      "source": "WONDERS.PIC",
+      "file": "images/WONDERS.png",
+      "sha256": "b08020987913e3a23e9eebe9cd729a282aa58588f32b9306f9d00cb648b80863",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "8469abbb992785f1e46d036619766b2ff57a5236f7b39dfd264d9d4e9325540f"
+    },
+    {
+      "source": "WONDERS2.PIC",
+      "file": "images/WONDERS2.png",
+      "sha256": "df57eead3acbf99bc466045e1f49c87ff22b89c46cae18acf4575d8f124e57c1",
+      "width": 320,
+      "height": 200,
+      "encoding": "X0",
+      "palette": "embedded M0; 6-bit VGA components multiplied by 4",
+      "pixels_sha256": "7da387e746d7153caefa8a4dc974c92a6b1ebe411012432e5dbc4eab042bd94a"
+    }
+  ],
+  "sprites": [
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/cursor/go.png",
+      "rect": [
+        33,
+        33,
+        12,
+        12
+      ],
+      "sha256": "46147803cae1820ba7f5c66e116a06ab71dda447f7bfcc8d21f5f761ae6e9c37"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/pollution.png",
+      "rect": [
+        48,
+        32,
+        16,
+        16
+      ],
+      "sha256": "7aecb41a5b6b626d3c39ff896763d09f5bd8f24ce7b2bf40e0db3e5919d259bc"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/irrigation.png",
+      "rect": [
+        64,
+        32,
+        16,
+        16
+      ],
+      "sha256": "3988630b4a1f7e90a00358eac3597648bb41fbb94de2be11945187f84c4deee5"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/mine.png",
+      "rect": [
+        80,
+        32,
+        16,
+        16
+      ],
+      "sha256": "fd77cd7101e81b2edcaed593a4af0a591ca81fc63074b3de2c80def235a6c564"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/pollution.png",
+      "rect": [
+        96,
+        32,
+        16,
+        16
+      ],
+      "sha256": "2e0a9a2d5f28563463f634d5b81ec2ef90d91afe472a0c6e2c6ef4082f93ec5f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/cursor/torch.png",
+      "rect": [
+        113,
+        33,
+        13,
+        13
+      ],
+      "sha256": "ec61a35011b1d772a77feaed1ffdd7aea4282617d909988e98c4400b7aeb920b"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/food.png",
+      "rect": [
+        129,
+        33,
+        7,
+        7
+      ],
+      "sha256": "4f348ebe0b33dfa5a15fbab4fb384238ac1bbd286ef85f1dceca4c2e27283bbe"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/production.png",
+      "rect": [
+        137,
+        33,
+        7,
+        7
+      ],
+      "sha256": "f6dcfb9c660ad40015e30fdd6b7091d230a28ada59aa7fb5a377bb477e2459b7"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/trade.png",
+      "rect": [
+        145,
+        33,
+        7,
+        7
+      ],
+      "sha256": "15e1ce7337f95a7b75a26d05bdd6c2b1024fbc7e54cc9661345c26a04470e34c"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/gold.png",
+      "rect": [
+        153,
+        33,
+        7,
+        7
+      ],
+      "sha256": "8d401621900529e216b0ad3b82c0a09ba4eb972eaf4a3db2e3047c486d984e8f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/bulb.png",
+      "rect": [
+        129,
+        41,
+        7,
+        7
+      ],
+      "sha256": "3975a9475289385dfc67badb3287f0624946dae49bb22bb3b939dbfd696ce322"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/sad.png",
+      "rect": [
+        137,
+        41,
+        7,
+        7
+      ],
+      "sha256": "77a396bd63e5aec286a9c005fe1450e09fea895edc3e9d7972f169678cbebaf1"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/luxury.png",
+      "rect": [
+        145,
+        41,
+        7,
+        7
+      ],
+      "sha256": "8e7ad64259261ab9e4f7afe76876eaf8f2316ba449cf426994eae60b7cc82573"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/shield.png",
+      "rect": [
+        153,
+        41,
+        7,
+        7
+      ],
+      "sha256": "2dc7d5473a34c36c35f018236b900d15776e7d39b1b383a8b73cc5cc24891acf"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/road_n.png",
+      "rect": [
+        0,
+        48,
+        16,
+        16
+      ],
+      "sha256": "27babf8435b040b8c4634d91cc2d015a2fc04e0690456cd63ed3119b7252ff78"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/road_ne.png",
+      "rect": [
+        16,
+        48,
+        16,
+        16
+      ],
+      "sha256": "cd91c7db0b6d09f152edaa71e751d7b0867c5651956745a429246dd00164dd38"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/road_e.png",
+      "rect": [
+        32,
+        48,
+        16,
+        16
+      ],
+      "sha256": "75e753ffaa74c6213295098de9b5bb6484df38b20ed9cc13f7077faf43db14e0"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/road_se.png",
+      "rect": [
+        48,
+        48,
+        16,
+        16
+      ],
+      "sha256": "2ed70d691d250d3bfc20a6eb199e7ba39acf2f995b9af0ec80807f6e96cf82b4"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/road_s.png",
+      "rect": [
+        64,
+        48,
+        16,
+        16
+      ],
+      "sha256": "fc31a904c6080310e49a7c2f536f14f65d020003c769b3a4e80292011e975c81"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/road_sw.png",
+      "rect": [
+        80,
+        48,
+        16,
+        16
+      ],
+      "sha256": "edf7fe118a580d07c2a9467953fa97995d9145b10d5a16d0fe97ea9f9b55e92e"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/road_w.png",
+      "rect": [
+        96,
+        48,
+        16,
+        16
+      ],
+      "sha256": "39a2595ced5cd09fec6dbccafbebbd300ce7d298e2b896386be5ee6fd760fc18"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/road_nw.png",
+      "rect": [
+        112,
+        48,
+        16,
+        16
+      ],
+      "sha256": "3fd3cc94cd3c881e33daf23b1b96bad4cffa998de4f1b443b155a371120c3219"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/status/science_0.png",
+      "rect": [
+        128,
+        48,
+        8,
+        8
+      ],
+      "sha256": "0d03ee6815a1848a38effbf18f3eb2818d784a28348509ea17f298764102bd8a"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/status/science_25.png",
+      "rect": [
+        136,
+        48,
+        8,
+        8
+      ],
+      "sha256": "3c6a368a3fe7c655d90d0d6d0c6d127a5ffed94dc294903b1499733e2a785de1"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/status/science_50.png",
+      "rect": [
+        144,
+        48,
+        8,
+        8
+      ],
+      "sha256": "c4ee425805319af3c7104003fbcb0fadc3f82a91415e3594a8b4e0f51ca19268"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/status/science_75.png",
+      "rect": [
+        152,
+        48,
+        8,
+        8
+      ],
+      "sha256": "986ca8cf0c137c428f007ae6ae564d4ddc3e7c8bfa242c91ce2a193e670b8721"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/status/pollution_0.png",
+      "rect": [
+        128,
+        56,
+        8,
+        8
+      ],
+      "sha256": "20ebb671a31a5a7b5ba2ef17c7e6ee8abfbbf5a77a9f04bec65a5902cd85926f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/status/pollution_25.png",
+      "rect": [
+        136,
+        56,
+        8,
+        8
+      ],
+      "sha256": "47a6d19d164791718fe6c9ec335ff9f4cc5f035025402720a8ec00c885646567"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/status/pollution_50.png",
+      "rect": [
+        144,
+        56,
+        8,
+        8
+      ],
+      "sha256": "4cfc1de6077bafd61feb7bfb14b8d3456aa34763658ca92ea935adb6bc49ca79"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/status/pollution_75.png",
+      "rect": [
+        152,
+        56,
+        8,
+        8
+      ],
+      "sha256": "11e339cd746048cf78fe3d320225cc8f80577d50aefbfbc9c80bc480dabda26e"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/land.png",
+      "rect": [
+        0,
+        64,
+        16,
+        16
+      ],
+      "sha256": "28e0282f891c091b53cdd0d25a4556d498d177aab6cb5715ad1742803020d8e8"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_n.png",
+      "rect": [
+        16,
+        64,
+        16,
+        16
+      ],
+      "sha256": "5b34de195c998e70372e954cdc2bd52cfdb3cd66c965a1bc32812eceaa0f47b8"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_e.png",
+      "rect": [
+        32,
+        64,
+        16,
+        16
+      ],
+      "sha256": "463bb3b9ab13c18b00ceb3c15562b734a3f1c7fa9a775929911988aabe444e53"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_ne.png",
+      "rect": [
+        48,
+        64,
+        16,
+        16
+      ],
+      "sha256": "5af6210991f6b4f728fe6a74080b50bd1dd8317eb9da0c3a153999fcd9cd5a6f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_s.png",
+      "rect": [
+        64,
+        64,
+        16,
+        16
+      ],
+      "sha256": "b52334c0c706a1e32a0cc2f958da151b485516a4599f85e820c9165996a701dc"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_ns.png",
+      "rect": [
+        80,
+        64,
+        16,
+        16
+      ],
+      "sha256": "35ad92b76e4c94a0d72db7de00af07615dbebcb99fd0ba03e8676b0aa8edceb9"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_es.png",
+      "rect": [
+        96,
+        64,
+        16,
+        16
+      ],
+      "sha256": "97ab5eaacf4526f64a4df4e7540c374237e9dfe91c4a7bde6c10599f75a7394d"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_nes.png",
+      "rect": [
+        112,
+        64,
+        16,
+        16
+      ],
+      "sha256": "7714fdb042b86e13eda7d63b4ec81f5ebba173bbc82e02a280790c546ecb4f78"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_w.png",
+      "rect": [
+        128,
+        64,
+        16,
+        16
+      ],
+      "sha256": "3d33040bf9025c7d2fab669850c238fc07f93aec53227bc652ebdde00e7a20eb"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_nw.png",
+      "rect": [
+        144,
+        64,
+        16,
+        16
+      ],
+      "sha256": "0d5d217cf97f2eb3463829d6b050e6231ce60873fbc6ee2931471e2bd88264b0"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_ew.png",
+      "rect": [
+        160,
+        64,
+        16,
+        16
+      ],
+      "sha256": "76696325616a50483fe7a29b0622963e8fd3116d8a6ff0c4414a97fcc7fad89e"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_new.png",
+      "rect": [
+        176,
+        64,
+        16,
+        16
+      ],
+      "sha256": "b3b12815195cf98cfae4e7d692667da20e8623ec1c89325afe98f15b52c33eca"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_sw.png",
+      "rect": [
+        192,
+        64,
+        16,
+        16
+      ],
+      "sha256": "70aa443df4905f8211d7170ad91c1b008559ad7786107be7efa0c34341bb19a7"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_nsw.png",
+      "rect": [
+        208,
+        64,
+        16,
+        16
+      ],
+      "sha256": "2637640c5c1bf19c0e175838af7096374caf31e10807520feb7602169d162228"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_esw.png",
+      "rect": [
+        224,
+        64,
+        16,
+        16
+      ],
+      "sha256": "18396fda8ab8bdf475eda922b80b173838b540054452f95cf1e94b1cdfa2fa84"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/river_nesw.png",
+      "rect": [
+        240,
+        64,
+        16,
+        16
+      ],
+      "sha256": "8afc4f92a6715366e32c674bc025847df3c266537fb1c8b87e75d3b2ff1a9a34"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/combat_1.png",
+      "rect": [
+        1,
+        97,
+        15,
+        15
+      ],
+      "sha256": "ceb3561af1a0e1f8c9872dfe81ab9a99f6e691494234e13829fc8fbdff1a2c01"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/combat_2.png",
+      "rect": [
+        17,
+        97,
+        15,
+        15
+      ],
+      "sha256": "9d438f0edbcaaccebd35711a3c37838a34d682fe4f37e25e590c752d79d4636e"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/combat_3.png",
+      "rect": [
+        33,
+        97,
+        15,
+        15
+      ],
+      "sha256": "a4a69ace3b8e79c222d0c1cf5e1d717193956438658771f6c478a5379b34dbd6"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/combat_4.png",
+      "rect": [
+        49,
+        97,
+        15,
+        15
+      ],
+      "sha256": "fff71b2bb534dc036854e8148bbd7db89b69a31887adfc39ac3e63b7641823bf"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/combat_5.png",
+      "rect": [
+        65,
+        97,
+        15,
+        15
+      ],
+      "sha256": "8a075141adbe5009d9464568d24864f852da9e1da409c7c01d15ca815c545820"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/combat_6.png",
+      "rect": [
+        81,
+        97,
+        15,
+        15
+      ],
+      "sha256": "10ac4312718e12512a7d65d811be25ed3110923ca9b7f6178cf1b80307a79aab"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/combat_7.png",
+      "rect": [
+        97,
+        97,
+        15,
+        15
+      ],
+      "sha256": "1b142d90cabf84bfc68a1415463041ac27dd30393b71d08c3227cf6359b6008a"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/combat_8.png",
+      "rect": [
+        113,
+        97,
+        15,
+        15
+      ],
+      "sha256": "d54ddc607f88c9b46b23ef763f9a1654dc5f81a99adc7e72625fa8b2f349f83f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/railroad_n.png",
+      "rect": [
+        128,
+        96,
+        16,
+        16
+      ],
+      "sha256": "409ef6bcb9fbcc8c577ab777cf458b96853073bf77afa5c8794c1dba9547da7c"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/railroad_ne.png",
+      "rect": [
+        144,
+        96,
+        16,
+        16
+      ],
+      "sha256": "2e0a9a2d5f28563463f634d5b81ec2ef90d91afe472a0c6e2c6ef4082f93ec5f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/railroad_e.png",
+      "rect": [
+        160,
+        96,
+        16,
+        16
+      ],
+      "sha256": "f3248bb0f6c82f9aa5e4124cf0a193ac38107319e042d9d4cca21d89f04a8bef"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/railroad_se.png",
+      "rect": [
+        176,
+        96,
+        16,
+        16
+      ],
+      "sha256": "2e0a9a2d5f28563463f634d5b81ec2ef90d91afe472a0c6e2c6ef4082f93ec5f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/railroad_s.png",
+      "rect": [
+        192,
+        96,
+        16,
+        16
+      ],
+      "sha256": "05581a508958073dfb9d74b8f92527c17e18892b106646fd02713aa403b011f9"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/railroad_sw.png",
+      "rect": [
+        208,
+        96,
+        16,
+        16
+      ],
+      "sha256": "2e0a9a2d5f28563463f634d5b81ec2ef90d91afe472a0c6e2c6ef4082f93ec5f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/railroad_w.png",
+      "rect": [
+        224,
+        96,
+        16,
+        16
+      ],
+      "sha256": "26998057a68aee2d1d107ff004a5d9d43f0d05e32336a6e2f11f865e3cb92de2"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/improvements/railroad_nw.png",
+      "rect": [
+        240,
+        96,
+        16,
+        16
+      ],
+      "sha256": "2e0a9a2d5f28563463f634d5b81ec2ef90d91afe472a0c6e2c6ef4082f93ec5f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/oasis.png",
+      "rect": [
+        1,
+        113,
+        15,
+        15
+      ],
+      "sha256": "03f3905cdbe4ecbfb4b0182cb21aa376dcf050f59449b4ef4109ad6aa28771ce"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/horse.png",
+      "rect": [
+        17,
+        113,
+        15,
+        15
+      ],
+      "sha256": "73fa2203a6bf1b4ca2a283f6623f8ab633585685260257796f6f12db76b73c76"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/doe.png",
+      "rect": [
+        49,
+        113,
+        15,
+        15
+      ],
+      "sha256": "c124e2a8fb69078ff68ffcf1c00deddd179c922b30fdaf6e252fa138e5a925a5"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/coal.png",
+      "rect": [
+        65,
+        113,
+        15,
+        15
+      ],
+      "sha256": "ca72c56960dd3602084ccb1dcd77b4018a7ff73f32226d4fde1513825b73c16d"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/gold.png",
+      "rect": [
+        81,
+        113,
+        15,
+        15
+      ],
+      "sha256": "f8fa34bc37004182a99da9ba12d47f5abc04242a3d011b4e983cedf86f1fcd5a"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/game.png",
+      "rect": [
+        97,
+        113,
+        15,
+        15
+      ],
+      "sha256": "3f8d28b6d28dc84d5e670638697abfd1c58b0386c6213eecdfc1337fbf67d9f0"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/seal.png",
+      "rect": [
+        113,
+        113,
+        15,
+        15
+      ],
+      "sha256": "082a8ee775fe091f51ce4da820831382ac8f4b198613a70becba3969f8512a59"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/oil.png",
+      "rect": [
+        129,
+        113,
+        15,
+        15
+      ],
+      "sha256": "ad6acbfc2c3c7bd098372d8c1dec2b0faad61ddc93488733c0d204cfce10f504"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/gems.png",
+      "rect": [
+        145,
+        113,
+        15,
+        15
+      ],
+      "sha256": "5bd4c7f23fccf662ba7e3937f347a92ca23648cbf912ac45a145a92ef2b92a40"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/terrain/fish.png",
+      "rect": [
+        161,
+        113,
+        15,
+        15
+      ],
+      "sha256": "35b7d2062b4cb7dda9c8d860214a032f0782b6450e61e23a027f9adc889b8079"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/map/city.png",
+      "rect": [
+        193,
+        113,
+        16,
+        16
+      ],
+      "sha256": "84b15d3d6715887ff031d8a87ed7593c8714808261de21cff91822473620d968"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/map/fortify.png",
+      "rect": [
+        209,
+        113,
+        15,
+        15
+      ],
+      "sha256": "4c3787544437fe3e0c2ed16f907365b2924f57585909b03cd5d293ea201f5d75"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/map/fort.png",
+      "rect": [
+        225,
+        113,
+        15,
+        15
+      ],
+      "sha256": "d7a3800fa4050c0b9316e42860c13659358f9ac4abdb89a560fd878842299fb0"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/map/hut.png",
+      "rect": [
+        241,
+        113,
+        15,
+        15
+      ],
+      "sha256": "5caebf32ccfb0029b2093363016498cf15fca8954d476e44078a4ddd7059b689"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/people_happy_m.png",
+      "rect": [
+        0,
+        128,
+        8,
+        16
+      ],
+      "sha256": "b8bb670537b6bfba8c08728e3a16d8505030d6b5084629d25b8b11463a2b857e"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/people_happy_f.png",
+      "rect": [
+        8,
+        128,
+        8,
+        16
+      ],
+      "sha256": "03d86bceec5d6c931aa6ed0328129a9e400d18c6d53b4d96e0e628b3f819afa8"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/people_content_m.png",
+      "rect": [
+        16,
+        128,
+        8,
+        16
+      ],
+      "sha256": "94a0b507230d8418468ae3f319eab0347d4a977d34bd37da956ae769eeb4117a"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/people_content_f.png",
+      "rect": [
+        24,
+        128,
+        8,
+        16
+      ],
+      "sha256": "7df5f791ef4baf5b4aee1b5e5d20e9eb656f33b5fec1e770b2c4ed6a82dffe21"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/people_unhappy_m.png",
+      "rect": [
+        32,
+        128,
+        8,
+        16
+      ],
+      "sha256": "fa098626599a673a47888172e56c90713a463e97f4293244e4e2516456992f2d"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/people_unhappy_f.png",
+      "rect": [
+        40,
+        128,
+        8,
+        16
+      ],
+      "sha256": "e63c7712e35d68b9ff0d9a36ab07793d89537d08254f604b8ee235da105947f4"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/people_tax.png",
+      "rect": [
+        48,
+        128,
+        8,
+        16
+      ],
+      "sha256": "5e416989764ba423edd5faf20bcd9d1137d9e0ef08ccd69d97efe8c2ad660dd2"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/people_science.png",
+      "rect": [
+        56,
+        128,
+        8,
+        16
+      ],
+      "sha256": "5be5c4d5b24e21efa74d7785bc280227a45625d335950ce89c4a4e85205dac57"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/city/people_luxury.png",
+      "rect": [
+        64,
+        128,
+        8,
+        16
+      ],
+      "sha256": "7d2308dd53800e6ed8a2b8e93d2b2c2b2e46ad1dc7fef91b52aa85b8158467d9"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/map/fog_n.png",
+      "rect": [
+        80,
+        128,
+        16,
+        16
+      ],
+      "sha256": "d799fd8d997dc8c9eeb49bd2818e1d6103d080d53c692af70818786c8bf0a2a4"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/map/fog_e.png",
+      "rect": [
+        96,
+        128,
+        16,
+        16
+      ],
+      "sha256": "95e076f3fcf7a0d42bfb4c769b08544bb9db05174dd4b3295d8e45fd9632d605"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/map/fog_s.png",
+      "rect": [
+        112,
+        128,
+        16,
+        16
+      ],
+      "sha256": "a54373ef28634fd2b28a3f8050fecc787e254f3eee7b45ff9368ea4d42cfecdc"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/map/fog_w.png",
+      "rect": [
+        128,
+        128,
+        16,
+        16
+      ],
+      "sha256": "b987144ea6d4054fc95ded785a59f1e1ad872ae8fffef8ce9648e33c6073fb93"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/settlers.png",
+      "rect": [
+        1,
+        161,
+        15,
+        15
+      ],
+      "sha256": "897531f86eba7b2d597333b00d271a3bc930f764b30b5561feb72a997046d73b"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/warrior.png",
+      "rect": [
+        17,
+        161,
+        15,
+        15
+      ],
+      "sha256": "46afc3c979ec2ea3281ee64070e9293728fa6ad270e56bff6d07c804def5c980"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/spearman.png",
+      "rect": [
+        33,
+        161,
+        15,
+        15
+      ],
+      "sha256": "55985ac2ac94ee94ad9fb5f82e20f1d7d2d747b87458c8824a37cf7b2ac4a345"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/swordman.png",
+      "rect": [
+        49,
+        161,
+        15,
+        15
+      ],
+      "sha256": "49bc89cf45861eb4cd708782ee238bbcd332ecbc5c81aadc64ad60a69d2b4176"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/musketman.png",
+      "rect": [
+        65,
+        161,
+        15,
+        15
+      ],
+      "sha256": "659be09d35eadb5fcb025a5cf33c07226807726db5544822b32d58b9fb0cf864"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/rifleman.png",
+      "rect": [
+        81,
+        161,
+        15,
+        15
+      ],
+      "sha256": "769801ee5a49cd6afe4408e54e6d112895aff0aad69cdef1aa6607d33f4314b0"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/horseman.png",
+      "rect": [
+        97,
+        161,
+        15,
+        15
+      ],
+      "sha256": "aeeed641e2bb77fe91c02e31344f0412f149979dd941202f01efd348f8c5dc72"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/knight.png",
+      "rect": [
+        113,
+        161,
+        15,
+        15
+      ],
+      "sha256": "51459877d88b23715248502f7db9f0b2623d7f312da1f16afe76673a5919d35e"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/catapult.png",
+      "rect": [
+        129,
+        161,
+        15,
+        15
+      ],
+      "sha256": "cf435f124d108cded74949aa1d93859b36f9ac12888fec8ce1cdc584865b2b89"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/cannon.png",
+      "rect": [
+        145,
+        161,
+        15,
+        15
+      ],
+      "sha256": "a8f56de31f7b3c44aba1dfa486385e5fb29c463f44396f082365a96e844045dc"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/chariot.png",
+      "rect": [
+        161,
+        161,
+        15,
+        15
+      ],
+      "sha256": "8e49f5d3b7d30564911376929989bf377c4ff24e970d7fa9f180500064a8e574"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/tank.png",
+      "rect": [
+        177,
+        161,
+        15,
+        15
+      ],
+      "sha256": "7bc610bca693d3fb5585bb9282c043233ff9ea21162d5603358999c43630c26a"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/mechanizedinfantry.png",
+      "rect": [
+        193,
+        161,
+        15,
+        15
+      ],
+      "sha256": "4b069202b0e810189154ba49ac08fefc4c5da621e93ecb7fc1295559d5a7f6b1"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/artillery.png",
+      "rect": [
+        209,
+        161,
+        15,
+        15
+      ],
+      "sha256": "c8b22dfe5dff9e162b5ff2cbc0f76d4b8413c6442d0dc133db94a94abeaef43f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/fighter.png",
+      "rect": [
+        225,
+        161,
+        15,
+        15
+      ],
+      "sha256": "53a13190ee387b13139227c45528435835375fddb6a32a71b16685e0e8399e38"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/bomber.png",
+      "rect": [
+        241,
+        161,
+        15,
+        15
+      ],
+      "sha256": "0badf5927a80c11c4d391e01913e1bf75da4cc032aad424c0367dd9f7519d33d"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/trireme.png",
+      "rect": [
+        257,
+        161,
+        15,
+        15
+      ],
+      "sha256": "b4b3a6d4bb96298c71ef26602f0b165bc79493ad271aaeb0ee043b4401735555"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/sail.png",
+      "rect": [
+        273,
+        161,
+        15,
+        15
+      ],
+      "sha256": "19482c1e17f3a3a2ae7da4d01adfb8943e20b7d3271f2ae47c3c45fb9895ed9e"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/frigate.png",
+      "rect": [
+        289,
+        161,
+        15,
+        15
+      ],
+      "sha256": "c14ff7de434fad81d008f456dffba3112df22184e9ffb0978782169a8d0959d4"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/ironclad.png",
+      "rect": [
+        305,
+        161,
+        15,
+        15
+      ],
+      "sha256": "1166a41328f2caa340b60ac36aaa23805fa313517c14cf0336277bd088fa5cea"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/cruiser.png",
+      "rect": [
+        1,
+        177,
+        15,
+        15
+      ],
+      "sha256": "bd992a7dc0f803027e81df9d56e1e9d8a0826d0def0bf8e784f56635d5e4e110"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/battleship.png",
+      "rect": [
+        17,
+        177,
+        15,
+        15
+      ],
+      "sha256": "0e38c59b282dfbdbe7081f2b5774bb2ff919a17ec4f49112b319d18d8c7366ea"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/submarine.png",
+      "rect": [
+        33,
+        177,
+        15,
+        15
+      ],
+      "sha256": "b113f23a728fef2649a1b7d4dce8b59dbeae124a6c5b42a1c40d05bc7dbed955"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/carrier.png",
+      "rect": [
+        49,
+        177,
+        15,
+        15
+      ],
+      "sha256": "8096dd85d61163481eec2490b769038f29cb02ddd1b7816d4c34f92d18f6bb7b"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/transport.png",
+      "rect": [
+        65,
+        177,
+        15,
+        15
+      ],
+      "sha256": "ead226f707e85ed444cad96ee272cfb50e2d2c5c047cc09d3ed677d3d6bb30c5"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/nuclear.png",
+      "rect": [
+        81,
+        177,
+        15,
+        15
+      ],
+      "sha256": "bdc3ee24b7b8b7b79c738910ffcf8061deb5a71294af7672cfb895fbbda94be3"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/diplomat.png",
+      "rect": [
+        97,
+        177,
+        15,
+        15
+      ],
+      "sha256": "213a6f9ed1ba0e8384632c02f95c205b4de3786799ff6d3eb7e178c095d6e21f"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/units/caravan.png",
+      "rect": [
+        113,
+        177,
+        15,
+        15
+      ],
+      "sha256": "f32b61591ab6d9911d703409b2916f739dcedad8cd575c6a43f0d213d95a3171"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/general/texture_1.png",
+      "rect": [
+        288,
+        176,
+        16,
+        16
+      ],
+      "sha256": "b8274e7e80c2bef7fbe328676c3e1184ff086e42a7f9a82dd1383b16b62b3a2c"
+    },
+    {
+      "source": "SP257.PIC",
+      "file": "sprites/general/texture_2.png",
+      "rect": [
+        304,
+        176,
+        16,
+        16
+      ],
+      "sha256": "9e693afa393297354a59e8cb7aa07e89351af4f204fe029fd0b30c1a02002822"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert.png",
+      "rect": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "sha256": "fff8fd2e7d26593cabcefe49ffcdb8952977f3c963ca4b9d4bc8b1a361185904"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_n.png",
+      "rect": [
+        16,
+        0,
+        16,
+        16
+      ],
+      "sha256": "81fac2c78008cdfa3d7083a98b672777238ea857e3ad94679be46519afa54aed"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_e.png",
+      "rect": [
+        32,
+        0,
+        16,
+        16
+      ],
+      "sha256": "ee6abad0e54d95c8e637c861b418ad7176f1037080c9398566bfcb009be185a3"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_ne.png",
+      "rect": [
+        48,
+        0,
+        16,
+        16
+      ],
+      "sha256": "6ea362c7ccdc7ac0a9c9d5c133947718f52a6ad351c8eead50843992c8220af0"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_s.png",
+      "rect": [
+        64,
+        0,
+        16,
+        16
+      ],
+      "sha256": "6bed31761f8c3272f0ec6b0a7c20f39435845df393d2c1713ff9309c6cd66b22"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_ns.png",
+      "rect": [
+        80,
+        0,
+        16,
+        16
+      ],
+      "sha256": "a0b7b7a669fe7f025833c576cb82ac332741189abb338d1aef7256e902a6fd79"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_es.png",
+      "rect": [
+        96,
+        0,
+        16,
+        16
+      ],
+      "sha256": "a19bd76d150d82d773170670a1a38e9f11241514536cd4ee3e2ef6456e3257a8"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_nes.png",
+      "rect": [
+        112,
+        0,
+        16,
+        16
+      ],
+      "sha256": "a5c3198699293f279d0ed5df332ce7975b63c350d15649eeb6b45bc0420d3d30"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_w.png",
+      "rect": [
+        128,
+        0,
+        16,
+        16
+      ],
+      "sha256": "0aa1b54f10b96cf61369a435102b491a7c3df4a7c40e309f357a049abba398c1"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_nw.png",
+      "rect": [
+        144,
+        0,
+        16,
+        16
+      ],
+      "sha256": "287b2ddf4f5ac9bc0bc99dbd319ad79622f8df1ed227ce5d84f18a62d23c2312"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_ew.png",
+      "rect": [
+        160,
+        0,
+        16,
+        16
+      ],
+      "sha256": "5fac6fd056621b4e7ae0e302125715f101b5f898d3b3df33daf4d2ef4ede7780"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_new.png",
+      "rect": [
+        176,
+        0,
+        16,
+        16
+      ],
+      "sha256": "be08dbe0989242950f27784e39d0377c5cdc54579a1a6b9948cf707d2ba1264f"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_sw.png",
+      "rect": [
+        192,
+        0,
+        16,
+        16
+      ],
+      "sha256": "ac1dd55596cb5cd912c287aff4d43208d59a5c76fa3b758ec3f5a174128323da"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_nsw.png",
+      "rect": [
+        208,
+        0,
+        16,
+        16
+      ],
+      "sha256": "9f4697412f5b6eeb3bc33df7defe964ffa046b620206dcbcdb7aeb510c906bb7"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_esw.png",
+      "rect": [
+        222,
+        0,
+        16,
+        16
+      ],
+      "sha256": "84ee49b62a517eef2faa55357af98764c81594e4e084bbdde91d3d24203bfb36"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/desert_nesw.png",
+      "rect": [
+        228,
+        0,
+        16,
+        16
+      ],
+      "sha256": "c3b3ad58134acc895c38f65e46fed1b9e5db1bbe693fec427a82247c53c22119"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains.png",
+      "rect": [
+        0,
+        16,
+        16,
+        16
+      ],
+      "sha256": "bc7744599c0305dd7e38493cbf7c766dc3c7143ded2110a33c1141d0bf694bba"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_n.png",
+      "rect": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "sha256": "35960dad6fa9e61e8be32875d0f5108e40636daa9e0838d85eb71db330a82c81"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_e.png",
+      "rect": [
+        32,
+        16,
+        16,
+        16
+      ],
+      "sha256": "bc7744599c0305dd7e38493cbf7c766dc3c7143ded2110a33c1141d0bf694bba"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_ne.png",
+      "rect": [
+        48,
+        16,
+        16,
+        16
+      ],
+      "sha256": "35960dad6fa9e61e8be32875d0f5108e40636daa9e0838d85eb71db330a82c81"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_s.png",
+      "rect": [
+        64,
+        16,
+        16,
+        16
+      ],
+      "sha256": "bc7744599c0305dd7e38493cbf7c766dc3c7143ded2110a33c1141d0bf694bba"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_ns.png",
+      "rect": [
+        80,
+        16,
+        16,
+        16
+      ],
+      "sha256": "35960dad6fa9e61e8be32875d0f5108e40636daa9e0838d85eb71db330a82c81"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_es.png",
+      "rect": [
+        96,
+        16,
+        16,
+        16
+      ],
+      "sha256": "bc7744599c0305dd7e38493cbf7c766dc3c7143ded2110a33c1141d0bf694bba"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_nes.png",
+      "rect": [
+        112,
+        16,
+        16,
+        16
+      ],
+      "sha256": "35960dad6fa9e61e8be32875d0f5108e40636daa9e0838d85eb71db330a82c81"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_w.png",
+      "rect": [
+        128,
+        16,
+        16,
+        16
+      ],
+      "sha256": "bc7744599c0305dd7e38493cbf7c766dc3c7143ded2110a33c1141d0bf694bba"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_nw.png",
+      "rect": [
+        144,
+        16,
+        16,
+        16
+      ],
+      "sha256": "35960dad6fa9e61e8be32875d0f5108e40636daa9e0838d85eb71db330a82c81"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_ew.png",
+      "rect": [
+        160,
+        16,
+        16,
+        16
+      ],
+      "sha256": "bc7744599c0305dd7e38493cbf7c766dc3c7143ded2110a33c1141d0bf694bba"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_new.png",
+      "rect": [
+        176,
+        16,
+        16,
+        16
+      ],
+      "sha256": "35960dad6fa9e61e8be32875d0f5108e40636daa9e0838d85eb71db330a82c81"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_sw.png",
+      "rect": [
+        192,
+        16,
+        16,
+        16
+      ],
+      "sha256": "bc7744599c0305dd7e38493cbf7c766dc3c7143ded2110a33c1141d0bf694bba"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_nsw.png",
+      "rect": [
+        208,
+        16,
+        16,
+        16
+      ],
+      "sha256": "35960dad6fa9e61e8be32875d0f5108e40636daa9e0838d85eb71db330a82c81"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_esw.png",
+      "rect": [
+        222,
+        16,
+        16,
+        16
+      ],
+      "sha256": "4ee8285e635289bce84b653d828666d36edaafbb16e3ade39202fcfae0861a79"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/plains_nesw.png",
+      "rect": [
+        228,
+        16,
+        16,
+        16
+      ],
+      "sha256": "f95fb48f2055cdc7c04bd7e419349bbb40757a747862bfa370920abbeb53cce2"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland.png",
+      "rect": [
+        0,
+        32,
+        16,
+        16
+      ],
+      "sha256": "cf1cf6f374dcb380812e4cb5c8fa52dac394c4c651ff3e374170594d2da97389"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_n.png",
+      "rect": [
+        16,
+        32,
+        16,
+        16
+      ],
+      "sha256": "e521d207d557d8581489e9ebb05096c8c24727de0e3c144072246591334c9301"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_e.png",
+      "rect": [
+        32,
+        32,
+        16,
+        16
+      ],
+      "sha256": "cf1cf6f374dcb380812e4cb5c8fa52dac394c4c651ff3e374170594d2da97389"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_ne.png",
+      "rect": [
+        48,
+        32,
+        16,
+        16
+      ],
+      "sha256": "e521d207d557d8581489e9ebb05096c8c24727de0e3c144072246591334c9301"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_s.png",
+      "rect": [
+        64,
+        32,
+        16,
+        16
+      ],
+      "sha256": "cf1cf6f374dcb380812e4cb5c8fa52dac394c4c651ff3e374170594d2da97389"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_ns.png",
+      "rect": [
+        80,
+        32,
+        16,
+        16
+      ],
+      "sha256": "e521d207d557d8581489e9ebb05096c8c24727de0e3c144072246591334c9301"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_es.png",
+      "rect": [
+        96,
+        32,
+        16,
+        16
+      ],
+      "sha256": "cf1cf6f374dcb380812e4cb5c8fa52dac394c4c651ff3e374170594d2da97389"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_nes.png",
+      "rect": [
+        112,
+        32,
+        16,
+        16
+      ],
+      "sha256": "e521d207d557d8581489e9ebb05096c8c24727de0e3c144072246591334c9301"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_w.png",
+      "rect": [
+        128,
+        32,
+        16,
+        16
+      ],
+      "sha256": "cf1cf6f374dcb380812e4cb5c8fa52dac394c4c651ff3e374170594d2da97389"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_nw.png",
+      "rect": [
+        144,
+        32,
+        16,
+        16
+      ],
+      "sha256": "e521d207d557d8581489e9ebb05096c8c24727de0e3c144072246591334c9301"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_ew.png",
+      "rect": [
+        160,
+        32,
+        16,
+        16
+      ],
+      "sha256": "cf1cf6f374dcb380812e4cb5c8fa52dac394c4c651ff3e374170594d2da97389"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_new.png",
+      "rect": [
+        176,
+        32,
+        16,
+        16
+      ],
+      "sha256": "e521d207d557d8581489e9ebb05096c8c24727de0e3c144072246591334c9301"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_sw.png",
+      "rect": [
+        192,
+        32,
+        16,
+        16
+      ],
+      "sha256": "cf1cf6f374dcb380812e4cb5c8fa52dac394c4c651ff3e374170594d2da97389"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_nsw.png",
+      "rect": [
+        208,
+        32,
+        16,
+        16
+      ],
+      "sha256": "e521d207d557d8581489e9ebb05096c8c24727de0e3c144072246591334c9301"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_esw.png",
+      "rect": [
+        222,
+        32,
+        16,
+        16
+      ],
+      "sha256": "e87495f1de99141faa99e79729a2aa4c28a474b68f0ae2694b849d773633fbb2"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/grassland_nesw.png",
+      "rect": [
+        228,
+        32,
+        16,
+        16
+      ],
+      "sha256": "58f4341b7e46a69b7916e231c3efca9e8970548d1714b3c0f106e31ad309f80c"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest.png",
+      "rect": [
+        0,
+        48,
+        16,
+        16
+      ],
+      "sha256": "dc4ee32f54ce9d81d4f99b305f359a00b990a2f34323b83156d329ee0edda131"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_n.png",
+      "rect": [
+        16,
+        48,
+        16,
+        16
+      ],
+      "sha256": "54555a74eeaefacd43537f592871c26ca1ede9751c928a418197f55c00d5557c"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_e.png",
+      "rect": [
+        32,
+        48,
+        16,
+        16
+      ],
+      "sha256": "a3b889fbaa7bbad35a481e4d3f71ef16e54f74648cbaa1312d3b6eb3ee699c0b"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_ne.png",
+      "rect": [
+        48,
+        48,
+        16,
+        16
+      ],
+      "sha256": "27bd796ae7b6af71540a363ba02d117e70a1f5250981f82d69999b9b24091adc"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_s.png",
+      "rect": [
+        64,
+        48,
+        16,
+        16
+      ],
+      "sha256": "0b12390a27745cc1ac48d4de32cdcc9916193733d5e87ab54ecaf1d06ab05409"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_ns.png",
+      "rect": [
+        80,
+        48,
+        16,
+        16
+      ],
+      "sha256": "8a9bd2cc62cd991423ef8cbddfc2ee1603c290afead1eca10bab5e5569ea0e8b"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_es.png",
+      "rect": [
+        96,
+        48,
+        16,
+        16
+      ],
+      "sha256": "ed7c9e2e693aa11672a2424518102962087c449f691f45d494258d77586cdcd2"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_nes.png",
+      "rect": [
+        112,
+        48,
+        16,
+        16
+      ],
+      "sha256": "ea84324f3bda97cd3161caa723b2fc617695ac60b81ef3e0d482261f59f5c481"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_w.png",
+      "rect": [
+        128,
+        48,
+        16,
+        16
+      ],
+      "sha256": "919ce71f600151ceea3efe5f0df4e70f6a7cb49c7a0c15c4c33a3d902cbe1cf0"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_nw.png",
+      "rect": [
+        144,
+        48,
+        16,
+        16
+      ],
+      "sha256": "203c2add1d4189bbd6aa474f0acce86035bd7f25d2b8d322084f94d988d7272f"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_ew.png",
+      "rect": [
+        160,
+        48,
+        16,
+        16
+      ],
+      "sha256": "bc362610c428718984197b9b1dc2d148ec9299885a2f3ce22db139b34d9b862c"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_new.png",
+      "rect": [
+        176,
+        48,
+        16,
+        16
+      ],
+      "sha256": "60b3863c3f412a2a299c068455cb5cdade3ae03adbc153de6db4fbdf476c136e"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_sw.png",
+      "rect": [
+        192,
+        48,
+        16,
+        16
+      ],
+      "sha256": "1f3d3d7adff54931e62bc0f0371738720ea94fc7d61218cd06afd2a493389fc2"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_nsw.png",
+      "rect": [
+        208,
+        48,
+        16,
+        16
+      ],
+      "sha256": "21cb2bbe707013817224d6fb4e5ed6130622dbb8469dd5174bee2cd02f3c415e"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_esw.png",
+      "rect": [
+        222,
+        48,
+        16,
+        16
+      ],
+      "sha256": "6a507fb392f5edcdfec667f035d5665b90a9c4eaf99a00e614f8b81e7f9223bc"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/forest_nesw.png",
+      "rect": [
+        228,
+        48,
+        16,
+        16
+      ],
+      "sha256": "fa6757b12da1ad5b46ce6ca9a068d3076a1fabfbabeaa095f4df00b0c0d50046"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills.png",
+      "rect": [
+        0,
+        64,
+        16,
+        16
+      ],
+      "sha256": "e8dc9ecd16286aa63834883f655dbd4dccd800163414bf7f28245d76759e3e38"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_n.png",
+      "rect": [
+        16,
+        64,
+        16,
+        16
+      ],
+      "sha256": "145ee988bc5834a444463f3b1e56bc96a6a91d53daf3c4d38733f1c4de091064"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_e.png",
+      "rect": [
+        32,
+        64,
+        16,
+        16
+      ],
+      "sha256": "78c2ee16726fff6b1a1c405c2e9e718f33bef5342774f7e4319bc8e4c7b753df"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_ne.png",
+      "rect": [
+        48,
+        64,
+        16,
+        16
+      ],
+      "sha256": "acbc67306b67516e80de5e71538fff2fc3dd86247042046d62f7534d004320d5"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_s.png",
+      "rect": [
+        64,
+        64,
+        16,
+        16
+      ],
+      "sha256": "680ad75ad17e0ec5ca89480bbe3ac8fd80b91fa587f6d6ea7ccb8a8750bb20c8"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_ns.png",
+      "rect": [
+        80,
+        64,
+        16,
+        16
+      ],
+      "sha256": "2341415fec814e47603c26d753175eb24cfea1535a92c582d60e3f096a21e77b"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_es.png",
+      "rect": [
+        96,
+        64,
+        16,
+        16
+      ],
+      "sha256": "d36bbdc4a205a1a2618a7c19a11f11cdb99d261c5adb3c1325afd0e4639c680c"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_nes.png",
+      "rect": [
+        112,
+        64,
+        16,
+        16
+      ],
+      "sha256": "08db00cfce6abefc17cb17ffb115e09e44a15448f427e7427ef71e7d7f019c44"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_w.png",
+      "rect": [
+        128,
+        64,
+        16,
+        16
+      ],
+      "sha256": "effc049c19338b80e71827d0fa33e33f40836924c688b69466b8660ea27dfb98"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_nw.png",
+      "rect": [
+        144,
+        64,
+        16,
+        16
+      ],
+      "sha256": "1371c4aebb30bf35887e4ef6ec68c68f46484713e1a9c2494c6ad64306844978"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_ew.png",
+      "rect": [
+        160,
+        64,
+        16,
+        16
+      ],
+      "sha256": "70a4284831094feaa59964c4330ef594b9d4c86e92cc62d9ba96e1d2ac22a7e9"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_new.png",
+      "rect": [
+        176,
+        64,
+        16,
+        16
+      ],
+      "sha256": "51f8c1857c98b7de89dfad863344053f93f32085ec04b3f3c2f44c55b9fd7554"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_sw.png",
+      "rect": [
+        192,
+        64,
+        16,
+        16
+      ],
+      "sha256": "fc6a439b90236645a06c3328f509f5f2a03268ba2f28723156dc53ddc016fd4c"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_nsw.png",
+      "rect": [
+        208,
+        64,
+        16,
+        16
+      ],
+      "sha256": "0b0c43c8a5e4d5fb4a9bda506cd3f928a2b1935627b900ad170d13436ca84a2b"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_esw.png",
+      "rect": [
+        222,
+        64,
+        16,
+        16
+      ],
+      "sha256": "f736d5b93adffddafc14cf15954773dd38f75f8c789a84bbf8dc82cca4182d03"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/hills_nesw.png",
+      "rect": [
+        228,
+        64,
+        16,
+        16
+      ],
+      "sha256": "154f372be8b545189016dee0c3efdac3b43ab5c88b75060a5e2e04538b6ca5d3"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains.png",
+      "rect": [
+        0,
+        80,
+        16,
+        16
+      ],
+      "sha256": "a353128a8cd90b1c6284f97341388fa438dcd5fd06dcc9f103e1b3f68f7c2f10"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_n.png",
+      "rect": [
+        16,
+        80,
+        16,
+        16
+      ],
+      "sha256": "9adfeeba1605bd3ea3012eb40546361a15ceab1b60aa512d9a07fc0e8571f8da"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_e.png",
+      "rect": [
+        32,
+        80,
+        16,
+        16
+      ],
+      "sha256": "a548261680b36948c783083ab9eeb714d4a9e9543b69848c0e4c692050e2bc66"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_ne.png",
+      "rect": [
+        48,
+        80,
+        16,
+        16
+      ],
+      "sha256": "0eab763196104298ec2c224ca75443dc58f29e57efbac5a94e227f8d25c5b7e8"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_s.png",
+      "rect": [
+        64,
+        80,
+        16,
+        16
+      ],
+      "sha256": "c793cbd066b6e95eac100dcf19c082f7a8b83792385240f71b073d97861432a5"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_ns.png",
+      "rect": [
+        80,
+        80,
+        16,
+        16
+      ],
+      "sha256": "cb6710f2c8f4fe5ff47fc235fd5395b800e3359f4b56f4ab23d0296d4c49c3e7"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_es.png",
+      "rect": [
+        96,
+        80,
+        16,
+        16
+      ],
+      "sha256": "259ab6ae33338e0d25996c6f94c6dd6c707a6f997c87fec70cfaeb2dc0b61ed8"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_nes.png",
+      "rect": [
+        112,
+        80,
+        16,
+        16
+      ],
+      "sha256": "4ce311be945ed52fe9cfac64b31803e85cd0fde00e191653e36f56fd5f873e60"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_w.png",
+      "rect": [
+        128,
+        80,
+        16,
+        16
+      ],
+      "sha256": "5077c57e706bb67787bdd052c496a1f9eb0d65bcbd17a483d38cff1dd1564898"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_nw.png",
+      "rect": [
+        144,
+        80,
+        16,
+        16
+      ],
+      "sha256": "d1b37b26c798819c338d548be632918732631dc84fecff2d412c94751f6578bb"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_ew.png",
+      "rect": [
+        160,
+        80,
+        16,
+        16
+      ],
+      "sha256": "52afbe51021b67870203b55dcd72512ef009569c57609a241ea1fe7b2dd2d1b7"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_new.png",
+      "rect": [
+        176,
+        80,
+        16,
+        16
+      ],
+      "sha256": "8e3a1761ec94423177b4a3616eda6e208b770956945fc0f48701c6986f8aaa6f"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_sw.png",
+      "rect": [
+        192,
+        80,
+        16,
+        16
+      ],
+      "sha256": "99fd3ee7248107b210730ec8862ce7ceb482aaef940a52049141f6b247ef7c15"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_nsw.png",
+      "rect": [
+        208,
+        80,
+        16,
+        16
+      ],
+      "sha256": "48928e39b9036b0966cccf436434f328f99f954dbdb5d2efaba7f4c893ac2623"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_esw.png",
+      "rect": [
+        222,
+        80,
+        16,
+        16
+      ],
+      "sha256": "910a797042908a02b6904b8a2bbdaa69ea2e71836aaefa0c2c3d96f469ea2166"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/mountains_nesw.png",
+      "rect": [
+        228,
+        80,
+        16,
+        16
+      ],
+      "sha256": "36ca54e5e42dd5768c5c31694f9b391816b978864f30b49d2abe5a590eb32d6c"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra.png",
+      "rect": [
+        0,
+        96,
+        16,
+        16
+      ],
+      "sha256": "c10bff8608d4ec46553619ed4cf83099f4cec7005d2587d556cca3b1b5c48e6b"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_n.png",
+      "rect": [
+        16,
+        96,
+        16,
+        16
+      ],
+      "sha256": "5e6482efc2408eda14fb0b4dc3798cf35f4cf6fa9145053fc6661898c22f8d0e"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_e.png",
+      "rect": [
+        32,
+        96,
+        16,
+        16
+      ],
+      "sha256": "7e20074bc5c19335e1b613ed2ff064eef2b03af111f4b05de3cf1c55202ea053"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_ne.png",
+      "rect": [
+        48,
+        96,
+        16,
+        16
+      ],
+      "sha256": "1241bbbf79d7a70a40045d75b50dd9ae52378afd35ff00346ce5c62424867ea6"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_s.png",
+      "rect": [
+        64,
+        96,
+        16,
+        16
+      ],
+      "sha256": "6c2d955fc54994c713fd34305e023b5b23db6539b84010426a9b8d886384057f"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_ns.png",
+      "rect": [
+        80,
+        96,
+        16,
+        16
+      ],
+      "sha256": "3529afb8832eca82ed21fae07231bc263ff935514110d49d68c0a8c5f700171b"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_es.png",
+      "rect": [
+        96,
+        96,
+        16,
+        16
+      ],
+      "sha256": "9495e56977892dfad694558f86d6ff17400717a30e92d2d0e1f93eed7f43a66b"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_nes.png",
+      "rect": [
+        112,
+        96,
+        16,
+        16
+      ],
+      "sha256": "4ed8a913701ccb050a28d07404387f0690bdcc44ff857b81f533444448589850"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_w.png",
+      "rect": [
+        128,
+        96,
+        16,
+        16
+      ],
+      "sha256": "602a9bb62862c2011eff29e93bcb0f3bdad6a2f3a5d4d9bb218d929045ec668e"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_nw.png",
+      "rect": [
+        144,
+        96,
+        16,
+        16
+      ],
+      "sha256": "c845a51c940cc96d568daa28057aeff0b6ca3fea6820f253b01032c15dcd0cfb"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_ew.png",
+      "rect": [
+        160,
+        96,
+        16,
+        16
+      ],
+      "sha256": "5270360f7ccb8e54681c3b10d51ceafe51e3cf596a3375045bc2ca7b321c5415"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_new.png",
+      "rect": [
+        176,
+        96,
+        16,
+        16
+      ],
+      "sha256": "f01303cd09102236f9941a9cbfd97bf697c9cdc56c74c6d38102e3107918ab10"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_sw.png",
+      "rect": [
+        192,
+        96,
+        16,
+        16
+      ],
+      "sha256": "e837f4b78f3bd04c465732944809cc2210e552eaf19d648be9b50d9eaf923c8a"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_nsw.png",
+      "rect": [
+        208,
+        96,
+        16,
+        16
+      ],
+      "sha256": "04c8cf74712c36b73e7513fc0e270c51903812343568ce2778e895edd7865dfa"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_esw.png",
+      "rect": [
+        222,
+        96,
+        16,
+        16
+      ],
+      "sha256": "622d0fda6100f37138b6f6d13cd607a7d9ab682383235d20c3daf5c80d2089cf"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/tundra_nesw.png",
+      "rect": [
+        228,
+        96,
+        16,
+        16
+      ],
+      "sha256": "03ec74ed9346f1445ad66835d9fcebebd6de5f7aa996673c76dd3478004ccbc7"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic.png",
+      "rect": [
+        0,
+        112,
+        16,
+        16
+      ],
+      "sha256": "e8949c13deaf7bf30b7c997c5d57a3633b95b1d3527b379a14c2ecd6e5ddb2cf"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_n.png",
+      "rect": [
+        16,
+        112,
+        16,
+        16
+      ],
+      "sha256": "31c1a84d61ec94e0a906faea16ff467d6be9c07ec6775435373cce429a93e9e9"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_e.png",
+      "rect": [
+        32,
+        112,
+        16,
+        16
+      ],
+      "sha256": "0b53a18649e2d89344cb68714e1bbe5159168ee6d573dd65ba369f24e405efd9"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_ne.png",
+      "rect": [
+        48,
+        112,
+        16,
+        16
+      ],
+      "sha256": "607c4b36229d6c7082d94e8345d119f58665cef7e397bafc1d2691242853d6bf"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_s.png",
+      "rect": [
+        64,
+        112,
+        16,
+        16
+      ],
+      "sha256": "abc193e4e4fb14ca85c22adca6a688837ee9b9b96190bd34b412fa3fbf116cea"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_ns.png",
+      "rect": [
+        80,
+        112,
+        16,
+        16
+      ],
+      "sha256": "574b8ab99bf255ccea7bed2dec94f8c4cee644e8214d24771b496bae650c7c4e"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_es.png",
+      "rect": [
+        96,
+        112,
+        16,
+        16
+      ],
+      "sha256": "d8124229b7deedf611a83b6175891cc5a4828fd61b700ebcd1d005ca5fe8945e"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_nes.png",
+      "rect": [
+        112,
+        112,
+        16,
+        16
+      ],
+      "sha256": "da7d6fad28add412f35763f6835d329ab0aac2ef36bc40b761582e99cf24ce46"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_w.png",
+      "rect": [
+        128,
+        112,
+        16,
+        16
+      ],
+      "sha256": "8ae578687a0a9067d9161a8d0f18db819e18a37caf46c4a669088ae7e2d7ffee"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_nw.png",
+      "rect": [
+        144,
+        112,
+        16,
+        16
+      ],
+      "sha256": "9c7ead3fcfabfeb2e717c25e5c81c5eee4498a3a30f96261173cd8a86776cc1e"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_ew.png",
+      "rect": [
+        160,
+        112,
+        16,
+        16
+      ],
+      "sha256": "0d4d213fb9a3fa3435d5cf70f1481e7155bb9f6323920a3315d7fc61c153c3e8"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_new.png",
+      "rect": [
+        176,
+        112,
+        16,
+        16
+      ],
+      "sha256": "47fe1db534a2887ee0da646e027b1f0c3ed70ff46d925086b319a5fd6e4ccd50"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_sw.png",
+      "rect": [
+        192,
+        112,
+        16,
+        16
+      ],
+      "sha256": "375aec3bb9aa223a35131ef4e52d37fb22ca3dbe643cd4389ba1555f4ddca5eb"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_nsw.png",
+      "rect": [
+        208,
+        112,
+        16,
+        16
+      ],
+      "sha256": "8d032cc42f4f37d3984f068223692e7e115df8d306677c1c0198cbf6aaa11af4"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_esw.png",
+      "rect": [
+        222,
+        112,
+        16,
+        16
+      ],
+      "sha256": "fb179f93689ad7a842820dcb91884d8eb3bbc0927556edcc803298b8aea5f960"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/arctic_nesw.png",
+      "rect": [
+        228,
+        112,
+        16,
+        16
+      ],
+      "sha256": "bda2700a50dd57db24eddab6fe117fe5d2cdd827f6247ce704b00d6892ea05be"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp.png",
+      "rect": [
+        0,
+        128,
+        16,
+        16
+      ],
+      "sha256": "ea1e1dd3196d2f1ea85ce0a3b0d94c85379399002fc64d4a81a7b385eb05a045"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_n.png",
+      "rect": [
+        16,
+        128,
+        16,
+        16
+      ],
+      "sha256": "3ebffd941377b11717d39283bc5b97479550dc5f68b9d2b99d71660b9111f7d6"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_e.png",
+      "rect": [
+        32,
+        128,
+        16,
+        16
+      ],
+      "sha256": "1e29f6405202d88cb2a764f0bfe17338c82135ed1987d65a546cbbc559439ac1"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_ne.png",
+      "rect": [
+        48,
+        128,
+        16,
+        16
+      ],
+      "sha256": "634223f240bc04924dee5f1c61e90bba3da0dc5570480738bb5b4a7b73c006ef"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_s.png",
+      "rect": [
+        64,
+        128,
+        16,
+        16
+      ],
+      "sha256": "1e29f6405202d88cb2a764f0bfe17338c82135ed1987d65a546cbbc559439ac1"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_ns.png",
+      "rect": [
+        80,
+        128,
+        16,
+        16
+      ],
+      "sha256": "634223f240bc04924dee5f1c61e90bba3da0dc5570480738bb5b4a7b73c006ef"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_es.png",
+      "rect": [
+        96,
+        128,
+        16,
+        16
+      ],
+      "sha256": "1e29f6405202d88cb2a764f0bfe17338c82135ed1987d65a546cbbc559439ac1"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_nes.png",
+      "rect": [
+        112,
+        128,
+        16,
+        16
+      ],
+      "sha256": "634223f240bc04924dee5f1c61e90bba3da0dc5570480738bb5b4a7b73c006ef"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_w.png",
+      "rect": [
+        128,
+        128,
+        16,
+        16
+      ],
+      "sha256": "1e29f6405202d88cb2a764f0bfe17338c82135ed1987d65a546cbbc559439ac1"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_nw.png",
+      "rect": [
+        144,
+        128,
+        16,
+        16
+      ],
+      "sha256": "634223f240bc04924dee5f1c61e90bba3da0dc5570480738bb5b4a7b73c006ef"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_ew.png",
+      "rect": [
+        160,
+        128,
+        16,
+        16
+      ],
+      "sha256": "1e29f6405202d88cb2a764f0bfe17338c82135ed1987d65a546cbbc559439ac1"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_new.png",
+      "rect": [
+        176,
+        128,
+        16,
+        16
+      ],
+      "sha256": "634223f240bc04924dee5f1c61e90bba3da0dc5570480738bb5b4a7b73c006ef"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_sw.png",
+      "rect": [
+        192,
+        128,
+        16,
+        16
+      ],
+      "sha256": "1e29f6405202d88cb2a764f0bfe17338c82135ed1987d65a546cbbc559439ac1"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_nsw.png",
+      "rect": [
+        208,
+        128,
+        16,
+        16
+      ],
+      "sha256": "634223f240bc04924dee5f1c61e90bba3da0dc5570480738bb5b4a7b73c006ef"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_esw.png",
+      "rect": [
+        222,
+        128,
+        16,
+        16
+      ],
+      "sha256": "c7edda62157bdedb5fd40615aa6f12694955dbbe5ff17a91d48845c692edc24a"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/swamp_nesw.png",
+      "rect": [
+        228,
+        128,
+        16,
+        16
+      ],
+      "sha256": "3caa2ea462df7fee6964bc2db0fc7f253a898a61122d5f9cc44edf07f64f8922"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle.png",
+      "rect": [
+        0,
+        144,
+        16,
+        16
+      ],
+      "sha256": "3e0a554a62d91c98755753bdd60e7df0c7f1112ffb14142f6245204a32b4e2f8"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_n.png",
+      "rect": [
+        16,
+        144,
+        16,
+        16
+      ],
+      "sha256": "8fa52eea86d3e102e59ddbb94c9f8fa9dbcd1a47982d2d3255e1791c62c05218"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_e.png",
+      "rect": [
+        32,
+        144,
+        16,
+        16
+      ],
+      "sha256": "04992d6b4d0fad3fbd7f1574b14b95eb25f8cc75f3960e1b31fa2329c4bc25fd"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_ne.png",
+      "rect": [
+        48,
+        144,
+        16,
+        16
+      ],
+      "sha256": "570cc469269b6b4ba99958e06262127b6eccbbca9176d7d595d53ffdd9ae3f77"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_s.png",
+      "rect": [
+        64,
+        144,
+        16,
+        16
+      ],
+      "sha256": "5f95356b4c2ef002f6124314e23915ec21f949c4726107de08054116967e256d"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_ns.png",
+      "rect": [
+        80,
+        144,
+        16,
+        16
+      ],
+      "sha256": "b50efff81c33650c536651e42499edcaafb1e6308c465862d9e0e18c2ab85241"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_es.png",
+      "rect": [
+        96,
+        144,
+        16,
+        16
+      ],
+      "sha256": "e65646bd63f352f1c3aae744db65b396208b3e6e74ebf86151471293e0fe2452"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_nes.png",
+      "rect": [
+        112,
+        144,
+        16,
+        16
+      ],
+      "sha256": "4a3d53fd13039ecbcbfc044cac1fe5aa61c4112d7332e5575074bfa140dc9756"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_w.png",
+      "rect": [
+        128,
+        144,
+        16,
+        16
+      ],
+      "sha256": "22738cdd5839ae6e9e7f21a2c26960bbd48b1355cc1e2d0ee2c8ef15dc785a7f"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_nw.png",
+      "rect": [
+        144,
+        144,
+        16,
+        16
+      ],
+      "sha256": "6a50480a5e27b5b639ad3470109634ee47a1f64afbfbba3801ea466fd39a3d39"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_ew.png",
+      "rect": [
+        160,
+        144,
+        16,
+        16
+      ],
+      "sha256": "9413bcf521200ae7d5e5ccbb7ef3d848ce8473bae62c702516a1b5bd7576bfb2"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_new.png",
+      "rect": [
+        176,
+        144,
+        16,
+        16
+      ],
+      "sha256": "9c57725e7ed4cb89099b392d3142c6082e992e253ec7fa300e7e4e8fb6364563"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_sw.png",
+      "rect": [
+        192,
+        144,
+        16,
+        16
+      ],
+      "sha256": "19f8270eab0c849c77468799670790dca0bc29b9752881286d08895f4f93dc1d"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_nsw.png",
+      "rect": [
+        208,
+        144,
+        16,
+        16
+      ],
+      "sha256": "a0b0d8b0dbb475aca173424eca2205588e87eea9c7e1817feea5061d6130e869"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_esw.png",
+      "rect": [
+        222,
+        144,
+        16,
+        16
+      ],
+      "sha256": "dad4ebb6321b29df0219ef2313e5bd0444f320327a43d844674e129d2b048221"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/jungle_nesw.png",
+      "rect": [
+        228,
+        144,
+        16,
+        16
+      ],
+      "sha256": "93d616dbbe19eb07cf1acc8ff70d1b3d318c2c09dc3df32a500fc938a6d9beae"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/ocean.png",
+      "rect": [
+        0,
+        160,
+        16,
+        16
+      ],
+      "sha256": "87369cadabb065a7f707dc0fd8741a5f4f2328d26ebdb48eaf7ba14784931f7a"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/coast_sprite.png",
+      "rect": [
+        0,
+        176,
+        128,
+        16
+      ],
+      "sha256": "4e728d3389d299344198fc75e3058cd2d6a8cb407aa031ee5a29ebaf756f8773"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/river.png",
+      "rect": [
+        240,
+        160,
+        16,
+        16
+      ],
+      "sha256": "70d256da73e059705376ad3ddf296030232a7318a135868850c0e25618bcaeb0"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/river_mouth_n.png",
+      "rect": [
+        128,
+        176,
+        16,
+        16
+      ],
+      "sha256": "5ae0c6dcf208f2e4e71e06ad11b6c8c9bdfc7512928921cf6f2b1e5f4eb3d6fa"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/river_mouth_e.png",
+      "rect": [
+        144,
+        176,
+        16,
+        16
+      ],
+      "sha256": "2065bbb7946a940c40e78fe3d52da336496480e94fd513ca96704f293d00953d"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/river_mouth_s.png",
+      "rect": [
+        160,
+        176,
+        16,
+        16
+      ],
+      "sha256": "ec7637dcb66b4b602925d0b7b56db03e0633c40bfdca4af60cb516a6b3073099"
+    },
+    {
+      "source": "TER257.PIC",
+      "file": "sprites/terrain/river_mouth_w.png",
+      "rect": [
+        176,
+        176,
+        16,
+        16
+      ],
+      "sha256": "eaa71b3eb3fef5dae275549189afbb4fb532ca92cd41dc40f0baeee540d58490"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/palace.png",
+      "rect": [
+        161,
+        50,
+        18,
+        10
+      ],
+      "sha256": "4edebbadabc5c4b6be1837a2941d567f5892b9af386d7757c7df165fc049d7a3"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/barracks.png",
+      "rect": [
+        161,
+        60,
+        18,
+        10
+      ],
+      "sha256": "b3b09fc6e6a2957b2a2dc454ddf5a293e56c789c96fe7b791dcdd994e6b249bb"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/granary.png",
+      "rect": [
+        161,
+        70,
+        18,
+        10
+      ],
+      "sha256": "66f9dc41a3c9d2d8e50b5959260df89a39d20d4373534a017a7c121211ae90cf"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/temple.png",
+      "rect": [
+        161,
+        80,
+        18,
+        10
+      ],
+      "sha256": "2b8591db074965d3405bdb0142452fa45dee15a87179b08850873c5a92b94d0a"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/marketplace.png",
+      "rect": [
+        161,
+        90,
+        18,
+        10
+      ],
+      "sha256": "a6c8b61615f619e7dd9b21eb9013fff03d08f60b2ed080035f70956491ea1455"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/library.png",
+      "rect": [
+        180,
+        50,
+        18,
+        10
+      ],
+      "sha256": "a522c79e3456983b5790e4d3a35461d13c75afef0138909a1529b9e53bfb5efa"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/courthouse.png",
+      "rect": [
+        180,
+        60,
+        18,
+        10
+      ],
+      "sha256": "afcb5fae9454dba574d3e3c472267edf805bc6b61d04d079ef3be7e60551bd25"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/citywalls.png",
+      "rect": [
+        180,
+        70,
+        18,
+        10
+      ],
+      "sha256": "e8c37e8ac6815ab03085f5be9da8b08b3f96bc27a1fe8e9e1d0feabc5f8acee2"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/aqueduct.png",
+      "rect": [
+        180,
+        80,
+        18,
+        10
+      ],
+      "sha256": "286f4dc035eb91828b966b0f7f8b254878d2ddc38ee71407fd22335511181d1d"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/bank.png",
+      "rect": [
+        180,
+        90,
+        18,
+        10
+      ],
+      "sha256": "767021046ac83746a73bfc624e090145796149269089ae06ca53780cce5dd16a"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/cathedral.png",
+      "rect": [
+        199,
+        50,
+        18,
+        10
+      ],
+      "sha256": "f976fab7818975669abdec3212106afe67be0e8d35de11ba106a8607fb7bd23a"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/university.png",
+      "rect": [
+        199,
+        60,
+        18,
+        10
+      ],
+      "sha256": "a154b0710eb8708479423bf8f826e9616f134fb3186d739eee3144aed7eafb8b"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/masstransit.png",
+      "rect": [
+        199,
+        70,
+        18,
+        10
+      ],
+      "sha256": "6b63f80b9c7340b385012884319b801b57ec89bbbfc38c267f7e3d0df12eb901"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/colosseum.png",
+      "rect": [
+        199,
+        80,
+        18,
+        10
+      ],
+      "sha256": "954ed2fcef83e0f83847b30e024b7de2bf4bc3ac9ed294269c49b322170112a3"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/factory.png",
+      "rect": [
+        199,
+        90,
+        18,
+        10
+      ],
+      "sha256": "a809742b4cb97bb6cba7258afa511ce688cb03af74d417a34fc312b184ed6225"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/manufacturingplant.png",
+      "rect": [
+        218,
+        50,
+        18,
+        10
+      ],
+      "sha256": "67ec1f7f06bc0fb21e164693d6fb8e77ed0c8473b0a341df5dbd03bbd33a2634"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/sdidefence.png",
+      "rect": [
+        218,
+        60,
+        18,
+        10
+      ],
+      "sha256": "8cbe535b30a1a5159470c45737e4f34d4a66cfad97fec4c0aa4fbfd07aa068e2"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/recyclingcenter.png",
+      "rect": [
+        218,
+        70,
+        18,
+        10
+      ],
+      "sha256": "881d0e28770d22c530d09c4c65395954349394d0fbcb2bd732f2627edc93e24f"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/powerplant.png",
+      "rect": [
+        218,
+        80,
+        18,
+        10
+      ],
+      "sha256": "6e702ca58f830c12a3917e100cc180d2b16890490f0bbb6ef313fd5b8e02ff01"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/hydroplant.png",
+      "rect": [
+        218,
+        90,
+        18,
+        10
+      ],
+      "sha256": "968af9aa45b225f7cc69d4ecdcacb8b62ebd817de4d3b3f493c09c753b81c39e"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/city-improvements/nuclearplant.png",
+      "rect": [
+        237,
+        50,
+        18,
+        10
+      ],
+      "sha256": "316afa6e2104b4f6ee2a87c61e82370ae11a61a2f48c619b264b54e3b97ceb8f"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/pyramids.png",
+      "rect": [
+        237,
+        60,
+        18,
+        10
+      ],
+      "sha256": "34cd0eb7293753deffd9ebc81291dac995bf5a5c62dbf0193896c2f659e9211b"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/hanginggardens.png",
+      "rect": [
+        237,
+        70,
+        18,
+        10
+      ],
+      "sha256": "891d5d953abac84e85d6726a89f435063b95bffb7a3f29dd634b5a148946a8aa"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/colossus.png",
+      "rect": [
+        237,
+        80,
+        18,
+        10
+      ],
+      "sha256": "e962d85c460a8e97fe1ab050e2de2c8c71a5bf935a03803b729dfef8cbbfb0dd"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/lighthouse.png",
+      "rect": [
+        237,
+        90,
+        18,
+        10
+      ],
+      "sha256": "5ce39190dca646e18d53c5ca331152546e1abe261d73c73a25a5a324a7242ca0"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/greatlibrary.png",
+      "rect": [
+        256,
+        50,
+        18,
+        10
+      ],
+      "sha256": "4bc9f1d6a27292c442fdff3cfb897a1d280e32f499cb76f711eb2923cb461c7f"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/oracle.png",
+      "rect": [
+        256,
+        60,
+        18,
+        10
+      ],
+      "sha256": "326336d1f047c0cc08f60f66b554d8872beb852e17255ded3e684e40d421ac06"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/greatwall.png",
+      "rect": [
+        256,
+        70,
+        18,
+        10
+      ],
+      "sha256": "7caa0ac398108605a7021303bcb1248bfbab183ca4b7cdf374c6dba9282153a9"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/magellansexpedition.png",
+      "rect": [
+        256,
+        80,
+        18,
+        10
+      ],
+      "sha256": "8332b7f6581356ce84195d69dea38ec24e593a8b4482f13cfdfcea5a71d8a692"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/michelangeloschapel.png",
+      "rect": [
+        256,
+        90,
+        18,
+        10
+      ],
+      "sha256": "1356e8d692669a49945b83ae9ed2a4807a55f7c946ad55553940415bdb845d1f"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/copernicusobservatory.png",
+      "rect": [
+        275,
+        50,
+        18,
+        10
+      ],
+      "sha256": "79cf53fc060cb27311db0ffb0692e91fa75e269b45c6ecd216e266650b175796"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/shakespearestheatre.png",
+      "rect": [
+        275,
+        60,
+        18,
+        10
+      ],
+      "sha256": "0bfc8ca719ef16a40807e4a307d35d80ef3e30b128e644a21c9a3ddfb7d7ddaf"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/isaacnewtonscollege.png",
+      "rect": [
+        275,
+        70,
+        18,
+        10
+      ],
+      "sha256": "3910d36431751afffac479f281c9d2e6af4a524c65c10de87f8983984299f7de"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/jsbachscathedral.png",
+      "rect": [
+        275,
+        80,
+        18,
+        10
+      ],
+      "sha256": "70d3ee5b6608c2153b6ac5451fa96d95357dbfd2e5ae2bf5b2a1bfbd5ea6efef"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/darwinsvoyage.png",
+      "rect": [
+        275,
+        90,
+        18,
+        10
+      ],
+      "sha256": "5f05e6733f905e8f9afd667310690117dabd16ded19f5000cbe4005fe3af0b5e"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/hooverdam.png",
+      "rect": [
+        294,
+        50,
+        18,
+        10
+      ],
+      "sha256": "fb7027ea7674da1291d1d00255326df457b61e5b7208921014b363187132eeaa"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/womenssuffrage.png",
+      "rect": [
+        294,
+        60,
+        18,
+        10
+      ],
+      "sha256": "312f169213983a59e57c976b296881b72cb7ccad149121af8e09009945e04e98"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/manhattanproject.png",
+      "rect": [
+        294,
+        70,
+        18,
+        10
+      ],
+      "sha256": "f145ef70e7966c9161d8389a8093b214bf540a4ef9853a5a621081d63bd62f5f"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/unitednations.png",
+      "rect": [
+        294,
+        80,
+        18,
+        10
+      ],
+      "sha256": "ab9afc2be3e0bcb2d140b2012f5bd9fc3a5dc8c9deab6b022a17508ff5381171"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/apolloprogram.png",
+      "rect": [
+        294,
+        90,
+        18,
+        10
+      ],
+      "sha256": "baf0d2bf79eed3e44a02558cb54dc8c45cb95ce06159162ebcf707dc09ef231c"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/setiprogram.png",
+      "rect": [
+        161,
+        100,
+        18,
+        10
+      ],
+      "sha256": "1e073dfc0f76da51e331f20829871c8d4496da6c849a764bbf2796186faddf26"
+    },
+    {
+      "source": "SP299.PIC",
+      "file": "sprites/wonders/cureforcancer.png",
+      "rect": [
+        180,
+        100,
+        18,
+        10
+      ],
+      "sha256": "dda257d6cd4fc23e4e35681f5390b7aa73595dc445783fd8eff6c9f332035d20"
+    }
+  ],
+  "palettes": [
+    {
+      "source": "BACK0A.PAL",
+      "file": "palettes/BACK0A.json",
+      "colours": 256
+    },
+    {
+      "source": "BACK0M.PAL",
+      "file": "palettes/BACK0M.json",
+      "colours": 256
+    },
+    {
+      "source": "BACK1A.PAL",
+      "file": "palettes/BACK1A.json",
+      "colours": 256
+    },
+    {
+      "source": "BACK1M.PAL",
+      "file": "palettes/BACK1M.json",
+      "colours": 256
+    },
+    {
+      "source": "BACK2A.PAL",
+      "file": "palettes/BACK2A.json",
+      "colours": 256
+    },
+    {
+      "source": "BACK2M.PAL",
+      "file": "palettes/BACK2M.json",
+      "colours": 256
+    },
+    {
+      "source": "BACK3A.PAL",
+      "file": "palettes/BACK3A.json",
+      "colours": 256
+    },
+    {
+      "source": "BIRTH0.PAL",
+      "file": "palettes/BIRTH0.json",
+      "colours": 256
+    },
+    {
+      "source": "BIRTH1.PAL",
+      "file": "palettes/BIRTH1.json",
+      "colours": 256
+    },
+    {
+      "source": "BIRTH2.PAL",
+      "file": "palettes/BIRTH2.json",
+      "colours": 256
+    },
+    {
+      "source": "BIRTH3.PAL",
+      "file": "palettes/BIRTH3.json",
+      "colours": 256
+    },
+    {
+      "source": "BIRTH4.PAL",
+      "file": "palettes/BIRTH4.json",
+      "colours": 256
+    },
+    {
+      "source": "BIRTH5.PAL",
+      "file": "palettes/BIRTH5.json",
+      "colours": 256
+    },
+    {
+      "source": "BIRTH6.PAL",
+      "file": "palettes/BIRTH6.json",
+      "colours": 256
+    },
+    {
+      "source": "BIRTH7.PAL",
+      "file": "palettes/BIRTH7.json",
+      "colours": 256
+    },
+    {
+      "source": "BIRTH8.PAL",
+      "file": "palettes/BIRTH8.json",
+      "colours": 256
+    },
+    {
+      "source": "DISCOVR1.PAL",
+      "file": "palettes/DISCOVR1.json",
+      "colours": 256
+    },
+    {
+      "source": "DISCOVR2.PAL",
+      "file": "palettes/DISCOVR2.json",
+      "colours": 256
+    },
+    {
+      "source": "HILL.PAL",
+      "file": "palettes/HILL.json",
+      "colours": 256
+    },
+    {
+      "source": "ICONPG1.PAL",
+      "file": "palettes/ICONPG1.json",
+      "colours": 256
+    },
+    {
+      "source": "ICONPGA.PAL",
+      "file": "palettes/ICONPGA.json",
+      "colours": 256
+    },
+    {
+      "source": "KING00.PAL",
+      "file": "palettes/KING00.json",
+      "colours": 256
+    },
+    {
+      "source": "KING01.PAL",
+      "file": "palettes/KING01.json",
+      "colours": 256
+    },
+    {
+      "source": "KING02.PAL",
+      "file": "palettes/KING02.json",
+      "colours": 256
+    },
+    {
+      "source": "KING03.PAL",
+      "file": "palettes/KING03.json",
+      "colours": 256
+    },
+    {
+      "source": "KING04.PAL",
+      "file": "palettes/KING04.json",
+      "colours": 256
+    },
+    {
+      "source": "KING05.PAL",
+      "file": "palettes/KING05.json",
+      "colours": 256
+    },
+    {
+      "source": "KING06.PAL",
+      "file": "palettes/KING06.json",
+      "colours": 256
+    },
+    {
+      "source": "KING07.PAL",
+      "file": "palettes/KING07.json",
+      "colours": 256
+    },
+    {
+      "source": "KING08.PAL",
+      "file": "palettes/KING08.json",
+      "colours": 256
+    },
+    {
+      "source": "KING09.PAL",
+      "file": "palettes/KING09.json",
+      "colours": 256
+    },
+    {
+      "source": "KING10.PAL",
+      "file": "palettes/KING10.json",
+      "colours": 256
+    },
+    {
+      "source": "KING11.PAL",
+      "file": "palettes/KING11.json",
+      "colours": 256
+    },
+    {
+      "source": "KING12.PAL",
+      "file": "palettes/KING12.json",
+      "colours": 256
+    },
+    {
+      "source": "KING13.PAL",
+      "file": "palettes/KING13.json",
+      "colours": 256
+    },
+    {
+      "source": "SLAM1.PAL",
+      "file": "palettes/SLAM1.json",
+      "colours": 256
+    },
+    {
+      "source": "SP256.PAL",
+      "file": "palettes/SP256.json",
+      "colours": 256
+    },
+    {
+      "source": "SP257.PAL",
+      "file": "palettes/SP257.json",
+      "colours": 256
+    }
+  ],
+  "excluded_modern_overlays": [
+    "city/people_tax_f",
+    "city/people_science_f",
+    "city/people_luxury_f"
+  ],
+  "archive": {
+    "file": "Sid_Meiers_Civilization_IMA.rar",
+    "bytes": 1635624,
+    "sha256": "588ab2bcbf58611909237718a4a4b4f65722925b609e7bb6b4ba8990178d052c"
+  },
+  "disks": [
+    {
+      "file": "Civilization [1991] [3.5] [1 of 4].ima",
+      "bytes": 737280,
+      "sha256": "3f1b165970fb8827ffb89ebce8ef0cd9e1620ed2c2a17b9eac5fe3962c8d3bc4"
+    },
+    {
+      "file": "Civilization [1991] [3.5] [2 of 4].ima",
+      "bytes": 737280,
+      "sha256": "c13cbdc702d4308b9955ef7129bd3ea4adbbd43cb51f7550988c407ab80020cd"
+    },
+    {
+      "file": "Civilization [1991] [3.5] [3 of 4].ima",
+      "bytes": 737280,
+      "sha256": "b11866213b25ac63af35116d4d54b46dcf3328149c32a5eaaa13b43d951578da"
+    },
+    {
+      "file": "Civilization [1991] [3.5] [4 of 4].ima",
+      "bytes": 737280,
+      "sha256": "d12855f60247c22ce58b20983fce38e11ec576c2fbd41fa2d9279442fa4f565f"
+    }
+  ],
+  "counts": {
+    "source_files": 175,
+    "images": 106,
+    "sprites": 328,
+    "palettes": 38
+  },
+  "sprite_categories": {
+    "city": 17,
+    "city-improvements": 21,
+    "cursor": 2,
+    "general": 2,
+    "improvements": 19,
+    "map": 8,
+    "status": 8,
+    "terrain": 194,
+    "units": 36,
+    "wonders": 21
+  },
+  "sprite_policy": "Exact opaque RGB crops; original backdrops retained; overlays excluded",
+  "crop_definitions": {
+    "repository": "https://github.com/civ-clone/civ1-asset-extractor",
+    "commit": "1b28963c249091c4fa0bd1bb2e68de5577bfb7a2"
+  }
+}

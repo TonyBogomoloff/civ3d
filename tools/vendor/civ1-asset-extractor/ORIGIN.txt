@@ -1,0 +1,9 @@
+Repository: https://github.com/civ-clone/civ1-asset-extractor
+Commit: 1b28963c249091c4fa0bd1bb2e68de5577bfb7a2
+Retrieved: 2026-12-13
+License: MIT (see LICENSE)
+
+extract-data.json is copied unchanged. Its three overlay-based sprites are
+modern additions and are deliberately excluded by tools/extract_civ1.py.
+The Python LZW/RLE decoder is adapted from this project's LZW.ts and
+LZWDictionary.ts. No game images are included in this vendor directory.
