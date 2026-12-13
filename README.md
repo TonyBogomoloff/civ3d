@@ -12,7 +12,7 @@ PoC ранней Civilization I: подготовленный остров 24×2
 
 - Unity Editor **6000.6.0f1**, URP-шаблон **17.2.1**, Unity CLI **1.3.0**. Linux Standalone Support установлен.
 - Blender **4.5.9 LTS**, переносимый бинарник `.tooling/blender-4.5.9-linux-x64/blender`.
-- URP, Input System, UI Toolkit, Unity Test Framework. Точные разрешённые версии пакетов будут записаны Unity в `Packages/packages-lock.json` при успешном создании проекта.
+- Шаблон закрепляет URP **17.6.0**, Input System **1.19.0**, Unity Test Framework **1.8.0**; UI Toolkit входит в Editor. Сохранены исходные `Packages` и `ProjectSettings` шаблона. Разрешение пакетов, импорт и создание `ProjectVersion.txt` ещё должны успешно завершиться в Editor.
 - `.blend` остаются в `ArtSource`; игра импортирует FBX. Исходные ассеты малы (на момент подготовки максимум 1.33 MB), Git LFS пока не нужен.
 - Проект локальный, без облачных сервисов, аккаунтов игрока и сетевой зависимости.
 

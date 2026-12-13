@@ -35,7 +35,12 @@
       "militia.fbx": "639f7a7860ce7999931941084cc4d95b28a1f4e96782fae354930a9ba7fc3c5c",
       "Textures/Civ1UnitPalette.png": "9df159ffb105eddee01cfdb608ae7d0e168ec3417de69991ca54cefc60da1014"
     },
-    "runtimeFingerprint": "Verified that changing a managed assembly changes the receipt fingerprint; no actual Player available yet"
+    "runtimeFingerprint": "Verified that changing a managed assembly changes the receipt fingerprint; no actual Player available yet",
+    "templatePackageVersions": {
+      "com.unity.render-pipelines.universal": "17.6.0",
+      "com.unity.inputsystem": "1.19.0",
+      "com.unity.test-framework": "1.8.0"
+    }
   },
   "pending": [
     "Unity project creation and package resolution",
