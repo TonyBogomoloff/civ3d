@@ -1,0 +1,2774 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "records": [
+    {
+      "id": 0,
+      "name": "Alphabet",
+      "kind": "standard",
+      "prerequisites_raw": [
+        -1,
+        -1
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [
+        1,
+        7,
+        9,
+        22
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:ALPHABET:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173706,
+        "offset_hex": "0x2a68a",
+        "length": 22,
+        "sha256": "4b2adf51edb7e9eac1a73fc7c436286d2b794db7c634c8d5c92f426aa7531c52"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175290,
+        "offset_hex": "0x2acba",
+        "length": 2,
+        "sha256": "2921a11f25dadaa24aa79a548e4e81508c2e5e56af2d833d65e2bcce448ce2f5"
+      }
+    },
+    {
+      "id": 1,
+      "name": "Code of Laws",
+      "kind": "standard",
+      "prerequisites_raw": [
+        0,
+        -1
+      ],
+      "requires_all_technology_ids": [
+        0
+      ],
+      "leads_to_technology_ids": [
+        5,
+        24,
+        30,
+        44
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        7
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:CODE OF LAWS:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173728,
+        "offset_hex": "0x2a6a0",
+        "length": 22,
+        "sha256": "2d45184cf982facca077a0c99111ab8052cf6a6805a429738f50dc9ed6bf62b4"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175292,
+        "offset_hex": "0x2acbc",
+        "length": 2,
+        "sha256": "38b8bc5c86db41a80615b2f4694fc754cccffb95e8933d5b376021feab83cea3"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Currency",
+      "kind": "standard",
+      "prerequisites_raw": [
+        17,
+        -1
+      ],
+      "requires_all_technology_ids": [
+        17
+      ],
+      "leads_to_technology_ids": [
+        24,
+        45
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        5
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:CURRENCY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173750,
+        "offset_hex": "0x2a6b6",
+        "length": 22,
+        "sha256": "e047cbfb102d8d8ad2ce7b0ac8d4e0996cb45cb500045fec3b27b8ad8b7c3b7c"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175294,
+        "offset_hex": "0x2acbe",
+        "length": 2,
+        "sha256": "38b8bc5c86db41a80615b2f4694fc754cccffb95e8933d5b376021feab83cea3"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Atomic Theory",
+      "kind": "standard",
+      "prerequisites_raw": [
+        51,
+        11
+      ],
+      "requires_all_technology_ids": [
+        51,
+        11
+      ],
+      "leads_to_technology_ids": [
+        27
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:ATOMIC THEORY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173772,
+        "offset_hex": "0x2a6cc",
+        "length": 22,
+        "sha256": "d37280079aa248f48fd770767b8e777bc01b9ffe76e23d6a8b4c392c5412cefa"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175296,
+        "offset_hex": "0x2acc0",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Democracy",
+      "kind": "standard",
+      "prerequisites_raw": [
+        28,
+        30
+      ],
+      "requires_all_technology_ids": [
+        28,
+        30
+      ],
+      "leads_to_technology_ids": [
+        61
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 2,
+      "text_entry_ids": [
+        "BLURB0:DEMOCRACY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173794,
+        "offset_hex": "0x2a6e2",
+        "length": 22,
+        "sha256": "299efc37afe30f7f58e978aec684577ed53702786a0621c28c853546be132bf1"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175298,
+        "offset_hex": "0x2acc2",
+        "length": 2,
+        "sha256": "d4ea3fc5537ce615543ea44f074bff451fb6c9749e9e8692c111f7070b4780c7"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Monarchy",
+      "kind": "standard",
+      "prerequisites_raw": [
+        25,
+        1
+      ],
+      "requires_all_technology_ids": [
+        25,
+        1
+      ],
+      "leads_to_technology_ids": [
+        32
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:MONARCHY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173816,
+        "offset_hex": "0x2a6f8",
+        "length": 22,
+        "sha256": "9072fa7ce424e1c5eeaaa69807bcc69a620e2f07a05d1243bbf46a3f17a4083e"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175300,
+        "offset_hex": "0x2acc4",
+        "length": 2,
+        "sha256": "2347f5a2b07e8617c56ff8a8f88f2d970f977345034e04068c4644900393e2d4"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Astronomy",
+      "kind": "standard",
+      "prerequisites_raw": [
+        26,
+        9
+      ],
+      "requires_all_technology_ids": [
+        26,
+        9
+      ],
+      "leads_to_technology_ids": [
+        8,
+        51
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        34
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:ASTRONOMY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173838,
+        "offset_hex": "0x2a70e",
+        "length": 22,
+        "sha256": "69c0be82ef23f499a91ffd0f0579ba5d46ca126a3d6c4a87fb047dff832cad2e"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175302,
+        "offset_hex": "0x2acc6",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 7,
+      "name": "MapMaking",
+      "kind": "standard",
+      "prerequisites_raw": [
+        0,
+        -1
+      ],
+      "requires_all_technology_ids": [
+        0
+      ],
+      "leads_to_technology_ids": [
+        8
+      ],
+      "unlocks_unit_ids": [
+        16
+      ],
+      "unlocks_building_ids": [
+        28
+      ],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:MAPMAKING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173860,
+        "offset_hex": "0x2a724",
+        "length": 22,
+        "sha256": "23b87469e166080cee387a95b6ac3fa3e0c46874bbfa68bfe634225dd6c661e0"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175304,
+        "offset_hex": "0x2acc8",
+        "length": 2,
+        "sha256": "74682a9acd9930437acf049f4a2507f3047053d5a57a7f4fb2e4c70c25898641"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Navigation",
+      "kind": "standard",
+      "prerequisites_raw": [
+        7,
+        6
+      ],
+      "requires_all_technology_ids": [
+        7,
+        6
+      ],
+      "leads_to_technology_ids": [
+        11,
+        14
+      ],
+      "unlocks_unit_ids": [
+        17
+      ],
+      "unlocks_building_ids": [
+        32
+      ],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:NAVIGATION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173882,
+        "offset_hex": "0x2a73a",
+        "length": 22,
+        "sha256": "624c0643860f38715b8f58f2319ff0c2d2dd2345f2dfdf590c97e096597f1f72"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175306,
+        "offset_hex": "0x2acca",
+        "length": 2,
+        "sha256": "74682a9acd9930437acf049f4a2507f3047053d5a57a7f4fb2e4c70c25898641"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Mathematics",
+      "kind": "standard",
+      "prerequisites_raw": [
+        0,
+        16
+      ],
+      "requires_all_technology_ids": [
+        0,
+        16
+      ],
+      "leads_to_technology_ids": [
+        6,
+        11,
+        13,
+        21
+      ],
+      "unlocks_unit_ids": [
+        8
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:MATHEMATICS:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173904,
+        "offset_hex": "0x2a750",
+        "length": 22,
+        "sha256": "0c23f9507ede8003e811f632814b02810d30fbb92adb5b414867efe9612ee8ca"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175308,
+        "offset_hex": "0x2accc",
+        "length": 2,
+        "sha256": "74682a9acd9930437acf049f4a2507f3047053d5a57a7f4fb2e4c70c25898641"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Medicine",
+      "kind": "standard",
+      "prerequisites_raw": [
+        28,
+        24
+      ],
+      "requires_all_technology_ids": [
+        28,
+        24
+      ],
+      "leads_to_technology_ids": [
+        36,
+        59
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        35
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:MEDICINE:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173926,
+        "offset_hex": "0x2a766",
+        "length": 22,
+        "sha256": "cf53ce0842e844fe018539f9772b536e3abc67a73616216f91ad95b7b92b6f47"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175310,
+        "offset_hex": "0x2acce",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 11,
+      "name": "Physics",
+      "kind": "standard",
+      "prerequisites_raw": [
+        9,
+        8
+      ],
+      "requires_all_technology_ids": [
+        9,
+        8
+      ],
+      "leads_to_technology_ids": [
+        3,
+        14,
+        23,
+        38
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:PHYSICS:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173948,
+        "offset_hex": "0x2a77c",
+        "length": 22,
+        "sha256": "3dfc51cef1622038f4052e0df11adf0be973191115055aef632c7e0d5ead21c1"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175312,
+        "offset_hex": "0x2acd0",
+        "length": 2,
+        "sha256": "9b4fb24edd6d1d8830e272398263cdbf026b97392cc35387b991dc0248a628f9"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Engineering",
+      "kind": "standard",
+      "prerequisites_raw": [
+        33,
+        45
+      ],
+      "requires_all_technology_ids": [
+        33,
+        45
+      ],
+      "leads_to_technology_ids": [
+        15,
+        20
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:ENGINEERING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173970,
+        "offset_hex": "0x2a792",
+        "length": 22,
+        "sha256": "891b0742e124f576a032aea4f3c8d00807caab510f86f35096af8aed8a6e35d7"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175314,
+        "offset_hex": "0x2acd2",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 13,
+      "name": "University",
+      "kind": "standard",
+      "prerequisites_raw": [
+        9,
+        28
+      ],
+      "requires_all_technology_ids": [
+        9,
+        28
+      ],
+      "leads_to_technology_ids": [
+        36,
+        48,
+        51
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        12
+      ],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:UNIVERSITY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173992,
+        "offset_hex": "0x2a7a8",
+        "length": 22,
+        "sha256": "b5405fe749fcff3855aef896107fc4de025c6dc753d4109424ba8a635a545a5f"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175316,
+        "offset_hex": "0x2acd4",
+        "length": 2,
+        "sha256": "67294d0eff78c6dbf4ae91576d495f81ca8f9967119cff318132f79d41285dfc"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Magnetism",
+      "kind": "standard",
+      "prerequisites_raw": [
+        8,
+        11
+      ],
+      "requires_all_technology_ids": [
+        8,
+        11
+      ],
+      "leads_to_technology_ids": [
+        54
+      ],
+      "unlocks_unit_ids": [
+        18
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": -2,
+      "text_entry_ids": [
+        "BLURB0:MAGNETISM:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174014,
+        "offset_hex": "0x2a7be",
+        "length": 22,
+        "sha256": "83523182e724b049040e8843061b43e3a930b5b01e151dc42b29b44ec7a6b8ae"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175318,
+        "offset_hex": "0x2acd6",
+        "length": 2,
+        "sha256": "84ee2e90e2dfb50cbdbd59b39ef147802dcf9320be125ed2557dc8d6318fe5f1"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Electronics",
+      "kind": "standard",
+      "prerequisites_raw": [
+        12,
+        54
+      ],
+      "requires_all_technology_ids": [
+        12,
+        54
+      ],
+      "leads_to_technology_ids": [
+        21,
+        46,
+        50
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        20,
+        39
+      ],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:ELECTRONICS:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174036,
+        "offset_hex": "0x2a7d4",
+        "length": 22,
+        "sha256": "fe55518702600033200bfd9d96bb1d34ce6c75cb9b760f01bc6651b4bd306bd8"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175320,
+        "offset_hex": "0x2acd8",
+        "length": 2,
+        "sha256": "9b4fb24edd6d1d8830e272398263cdbf026b97392cc35387b991dc0248a628f9"
+      }
+    },
+    {
+      "id": 16,
+      "name": "Masonry",
+      "kind": "standard",
+      "prerequisites_raw": [
+        -1,
+        -1
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [
+        9,
+        32,
+        45
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        1,
+        8,
+        25,
+        31
+      ],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:MASONRY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174058,
+        "offset_hex": "0x2a7ea",
+        "length": 22,
+        "sha256": "1c92e67d0949ff3b7dc293b1af6e7d977adde935517e7b7a6471f04f750be93c"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175322,
+        "offset_hex": "0x2acda",
+        "length": 2,
+        "sha256": "67294d0eff78c6dbf4ae91576d495f81ca8f9967119cff318132f79d41285dfc"
+      }
+    },
+    {
+      "id": 17,
+      "name": "Bronze Working",
+      "kind": "standard",
+      "prerequisites_raw": [
+        -1,
+        -1
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [
+        2,
+        18
+      ],
+      "unlocks_unit_ids": [
+        2
+      ],
+      "unlocks_building_ids": [
+        27
+      ],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:BRONZE WORKING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174080,
+        "offset_hex": "0x2a800",
+        "length": 22,
+        "sha256": "a61151cbafb137085baa0737fdc1f1d2a01c61abe31d43993211b0cb989b43f2"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175324,
+        "offset_hex": "0x2acdc",
+        "length": 2,
+        "sha256": "74682a9acd9930437acf049f4a2507f3047053d5a57a7f4fb2e4c70c25898641"
+      }
+    },
+    {
+      "id": 18,
+      "name": "Iron Working",
+      "kind": "standard",
+      "prerequisites_raw": [
+        17,
+        -1
+      ],
+      "requires_all_technology_ids": [
+        17
+      ],
+      "leads_to_technology_ids": [
+        19,
+        34
+      ],
+      "unlocks_unit_ids": [
+        3
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": -2,
+      "text_entry_ids": [
+        "BLURB0:IRON WORKING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174102,
+        "offset_hex": "0x2a816",
+        "length": 22,
+        "sha256": "b5bc33b0492632b0df25884febccf8df4607568adee1813247ff2d9b81b861bf"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175326,
+        "offset_hex": "0x2acde",
+        "length": 2,
+        "sha256": "e98fa8e801f27b1134e03e69929d18f6ef9894c63240e1029113e94caadf1aea"
+      }
+    },
+    {
+      "id": 19,
+      "name": "Bridge Building",
+      "kind": "standard",
+      "prerequisites_raw": [
+        18,
+        45
+      ],
+      "requires_all_technology_ids": [
+        18,
+        45
+      ],
+      "leads_to_technology_ids": [
+        49
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:BRIDGE BUILDING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174124,
+        "offset_hex": "0x2a82c",
+        "length": 22,
+        "sha256": "4f68340d02edc4793f2f2cfd79be0446ebe2ec00451fc2311c4bac857c7c1ced"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175328,
+        "offset_hex": "0x2ace0",
+        "length": 2,
+        "sha256": "9b4fb24edd6d1d8830e272398263cdbf026b97392cc35387b991dc0248a628f9"
+      }
+    },
+    {
+      "id": 20,
+      "name": "Invention",
+      "kind": "standard",
+      "prerequisites_raw": [
+        12,
+        30
+      ],
+      "requires_all_technology_ids": [
+        12,
+        30
+      ],
+      "leads_to_technology_ids": [
+        23,
+        34
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:INVENTION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174146,
+        "offset_hex": "0x2a842",
+        "length": 22,
+        "sha256": "b64339c9ab4f63526a2bb216d70c88086e7c081d27347bff9fdae76a6964e6f6"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175330,
+        "offset_hex": "0x2ace2",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 21,
+      "name": "Computers",
+      "kind": "standard",
+      "prerequisites_raw": [
+        9,
+        15
+      ],
+      "requires_all_technology_ids": [
+        9,
+        15
+      ],
+      "leads_to_technology_ids": [
+        40,
+        63
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        44
+      ],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:COMPUTERS:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174168,
+        "offset_hex": "0x2a858",
+        "length": 22,
+        "sha256": "29dded389e860123ddbef015bc2269bb540f25e62ecf89f68b23a2d03e4232c3"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175332,
+        "offset_hex": "0x2ace4",
+        "length": 2,
+        "sha256": "9b4fb24edd6d1d8830e272398263cdbf026b97392cc35387b991dc0248a628f9"
+      }
+    },
+    {
+      "id": 22,
+      "name": "Writing",
+      "kind": "standard",
+      "prerequisites_raw": [
+        0,
+        -1
+      ],
+      "requires_all_technology_ids": [
+        0
+      ],
+      "leads_to_technology_ids": [
+        29,
+        30
+      ],
+      "unlocks_unit_ids": [
+        26
+      ],
+      "unlocks_building_ids": [
+        6
+      ],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:WRITING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174190,
+        "offset_hex": "0x2a86e",
+        "length": 22,
+        "sha256": "52d291ee591bffa626dcf30e4ea6dcaaa60225387f3b7ca80d945dab5204004f"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175334,
+        "offset_hex": "0x2ace6",
+        "length": 2,
+        "sha256": "67294d0eff78c6dbf4ae91576d495f81ca8f9967119cff318132f79d41285dfc"
+      }
+    },
+    {
+      "id": 23,
+      "name": "Steam Engine",
+      "kind": "standard",
+      "prerequisites_raw": [
+        11,
+        20
+      ],
+      "requires_all_technology_ids": [
+        11,
+        20
+      ],
+      "leads_to_technology_ids": [
+        49
+      ],
+      "unlocks_unit_ids": [
+        19
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:STEAM ENGINE:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174212,
+        "offset_hex": "0x2a884",
+        "length": 22,
+        "sha256": "3ab4ff84cb4478c7cd477dd258f9b348ef9cbbbfb4643bc4341a242b925287ca"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175336,
+        "offset_hex": "0x2ace8",
+        "length": 2,
+        "sha256": "355f86acb7461b89c1064c72c80ffde3eb6478d3eb0c7f41c954cea2fe7de49a"
+      }
+    },
+    {
+      "id": 24,
+      "name": "Trade",
+      "kind": "standard",
+      "prerequisites_raw": [
+        2,
+        1
+      ],
+      "requires_all_technology_ids": [
+        2,
+        1
+      ],
+      "leads_to_technology_ids": [
+        10,
+        53
+      ],
+      "unlocks_unit_ids": [
+        27
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:TRADE:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174234,
+        "offset_hex": "0x2a89a",
+        "length": 22,
+        "sha256": "fb46caacf2ad1575787de84ce371798eb406627ae091ae58973cec26ab996b85"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175338,
+        "offset_hex": "0x2acea",
+        "length": 2,
+        "sha256": "38b8bc5c86db41a80615b2f4694fc754cccffb95e8933d5b376021feab83cea3"
+      }
+    },
+    {
+      "id": 25,
+      "name": "Ceremonial Burial",
+      "kind": "standard",
+      "prerequisites_raw": [
+        -1,
+        -1
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [
+        5,
+        26
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        4
+      ],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:CEREMONIAL BURIAL:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174256,
+        "offset_hex": "0x2a8b0",
+        "length": 22,
+        "sha256": "86a5300cb90a44b9d38553612a8b9caa64d14acde85b988207978c7974371335"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175340,
+        "offset_hex": "0x2acec",
+        "length": 2,
+        "sha256": "2921a11f25dadaa24aa79a548e4e81508c2e5e56af2d833d65e2bcce448ce2f5"
+      }
+    },
+    {
+      "id": 26,
+      "name": "Mysticism",
+      "kind": "standard",
+      "prerequisites_raw": [
+        25,
+        -1
+      ],
+      "requires_all_technology_ids": [
+        25
+      ],
+      "leads_to_technology_ids": [
+        6,
+        28
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        30
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:MYSTICISM:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174278,
+        "offset_hex": "0x2a8c6",
+        "length": 22,
+        "sha256": "3959a5814dcef6d707869caed98fc41c48f4a435b84e3a0357e868f03ec3a0ef"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175342,
+        "offset_hex": "0x2acee",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 27,
+      "name": "Nuclear Fission",
+      "kind": "standard",
+      "prerequisites_raw": [
+        41,
+        3
+      ],
+      "requires_all_technology_ids": [
+        41,
+        3
+      ],
+      "leads_to_technology_ids": [
+        50
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        41
+      ],
+      "ai_value_base": 8,
+      "ai_value_civilized_multiplier": -2,
+      "text_entry_ids": [
+        "BLURB0:NUCLEAR FISSION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174300,
+        "offset_hex": "0x2a8dc",
+        "length": 22,
+        "sha256": "bbf2b6a676925f86c251ac3aaa30a12b219bdfc9ebb3f21954397ad2138c067a"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175344,
+        "offset_hex": "0x2acf0",
+        "length": 2,
+        "sha256": "516bf453440c61ffa8bdf845340049080736cf10026b21c50917f4ab5b07e41b"
+      }
+    },
+    {
+      "id": 28,
+      "name": "Philosophy",
+      "kind": "standard",
+      "prerequisites_raw": [
+        26,
+        30
+      ],
+      "requires_all_technology_ids": [
+        26,
+        30
+      ],
+      "leads_to_technology_ids": [
+        4,
+        10,
+        13,
+        29,
+        43
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:PHILOSOPHY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174322,
+        "offset_hex": "0x2a8f2",
+        "length": 22,
+        "sha256": "f2a7afd7480332b681e3f14689e7c4102f916459981dda2839f3b5d979993509"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175346,
+        "offset_hex": "0x2acf2",
+        "length": 2,
+        "sha256": "67294d0eff78c6dbf4ae91576d495f81ca8f9967119cff318132f79d41285dfc"
+      }
+    },
+    {
+      "id": 29,
+      "name": "Religion",
+      "kind": "standard",
+      "prerequisites_raw": [
+        28,
+        22
+      ],
+      "requires_all_technology_ids": [
+        28,
+        22
+      ],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        11,
+        33,
+        37
+      ],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 2,
+      "text_entry_ids": [
+        "BLURB0:RELIGION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174344,
+        "offset_hex": "0x2a908",
+        "length": 22,
+        "sha256": "6eebdf33bfbe2dd462f5964e337a1d72bae87533b0330cf6f1602a7760f3d57c"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175348,
+        "offset_hex": "0x2acf4",
+        "length": 2,
+        "sha256": "d4ea3fc5537ce615543ea44f074bff451fb6c9749e9e8692c111f7070b4780c7"
+      }
+    },
+    {
+      "id": 30,
+      "name": "Literacy",
+      "kind": "standard",
+      "prerequisites_raw": [
+        22,
+        1
+      ],
+      "requires_all_technology_ids": [
+        22,
+        1
+      ],
+      "leads_to_technology_ids": [
+        4,
+        20,
+        28,
+        44
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        29
+      ],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 2,
+      "text_entry_ids": [
+        "BLURB0:LITERACY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174366,
+        "offset_hex": "0x2a91e",
+        "length": 22,
+        "sha256": "479836d0d2f24c8030ef3b1c3cc4b4bec8045a8b0e5c385aa3172526dacd164c"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175350,
+        "offset_hex": "0x2acf6",
+        "length": 2,
+        "sha256": "d4ea3fc5537ce615543ea44f074bff451fb6c9749e9e8692c111f7070b4780c7"
+      }
+    },
+    {
+      "id": 31,
+      "name": "Horseback Riding",
+      "kind": "standard",
+      "prerequisites_raw": [
+        -1,
+        -1
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [
+        62
+      ],
+      "unlocks_unit_ids": [
+        6
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:HORSEBACK RIDING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174388,
+        "offset_hex": "0x2a934",
+        "length": 22,
+        "sha256": "4ac29e0301059beb166621cab0989053463459b7c32d3fada4eab3b515e6956c"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175352,
+        "offset_hex": "0x2acf8",
+        "length": 2,
+        "sha256": "355f86acb7461b89c1064c72c80ffde3eb6478d3eb0c7f41c954cea2fe7de49a"
+      }
+    },
+    {
+      "id": 32,
+      "name": "Feudalism",
+      "kind": "standard",
+      "prerequisites_raw": [
+        16,
+        5
+      ],
+      "requires_all_technology_ids": [
+        16,
+        5
+      ],
+      "leads_to_technology_ids": [
+        62
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:FEUDALISM:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174410,
+        "offset_hex": "0x2a94a",
+        "length": 22,
+        "sha256": "59cc26e45fa4afcc1b955d03f1af076e833f9e4b5908a71672b9a3c7252071f2"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175354,
+        "offset_hex": "0x2acfa",
+        "length": 2,
+        "sha256": "4e0ba7465816435344fd7436503d756017511462144238409e3e37af51c2a867"
+      }
+    },
+    {
+      "id": 33,
+      "name": "The Wheel",
+      "kind": "standard",
+      "prerequisites_raw": [
+        -1,
+        -1
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [
+        12
+      ],
+      "unlocks_unit_ids": [
+        10
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": -2,
+      "text_entry_ids": [
+        "BLURB0:THE WHEEL:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174432,
+        "offset_hex": "0x2a960",
+        "length": 22,
+        "sha256": "a0ed06ab6f4e2c425b9ddc355a1e0ee4daa23a1151ab8e458d9a42f2dc0fb2c3"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175356,
+        "offset_hex": "0x2acfc",
+        "length": 2,
+        "sha256": "f30688671dc6901f8fff161afb672387ddd45b3cce141f7a5b50da09931bd96d"
+      }
+    },
+    {
+      "id": 34,
+      "name": "Gunpowder",
+      "kind": "standard",
+      "prerequisites_raw": [
+        20,
+        18
+      ],
+      "requires_all_technology_ids": [
+        20,
+        18
+      ],
+      "leads_to_technology_ids": [
+        48,
+        56
+      ],
+      "unlocks_unit_ids": [
+        4
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 8,
+      "ai_value_civilized_multiplier": -2,
+      "text_entry_ids": [
+        "BLURB0:GUNPOWDER:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174454,
+        "offset_hex": "0x2a976",
+        "length": 22,
+        "sha256": "199108387e939d5a1cd542a254ce0a4e42b95fe7750cdfcb14ec4fc4f7f84ef0"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175358,
+        "offset_hex": "0x2acfe",
+        "length": 2,
+        "sha256": "516bf453440c61ffa8bdf845340049080736cf10026b21c50917f4ab5b07e41b"
+      }
+    },
+    {
+      "id": 35,
+      "name": "Industrialization",
+      "kind": "standard",
+      "prerequisites_raw": [
+        49,
+        53
+      ],
+      "requires_all_technology_ids": [
+        49,
+        53
+      ],
+      "leads_to_technology_ids": [
+        43,
+        47,
+        52
+      ],
+      "unlocks_unit_ids": [
+        24
+      ],
+      "unlocks_building_ids": [
+        15,
+        40
+      ],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:INDUSTRIALIZATION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174476,
+        "offset_hex": "0x2a98c",
+        "length": 22,
+        "sha256": "d5c6aa7d3b851888fd6b73d42ad4a2245e9c838d633178346d6279b6727fc3bc"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175360,
+        "offset_hex": "0x2ad00",
+        "length": 2,
+        "sha256": "4e0ba7465816435344fd7436503d756017511462144238409e3e37af51c2a867"
+      }
+    },
+    {
+      "id": 36,
+      "name": "Chemistry",
+      "kind": "standard",
+      "prerequisites_raw": [
+        13,
+        10
+      ],
+      "requires_all_technology_ids": [
+        13,
+        10
+      ],
+      "leads_to_technology_ids": [
+        55,
+        56
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:CHEMISTRY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174498,
+        "offset_hex": "0x2a9a2",
+        "length": 22,
+        "sha256": "a75a8794c4ca83a9f2aa055c4405eb99fc2b782bde66b77ca0f5e65c3111171a"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175362,
+        "offset_hex": "0x2ad02",
+        "length": 2,
+        "sha256": "4e0ba7465816435344fd7436503d756017511462144238409e3e37af51c2a867"
+      }
+    },
+    {
+      "id": 37,
+      "name": "Combustion",
+      "kind": "standard",
+      "prerequisites_raw": [
+        55,
+        56
+      ],
+      "requires_all_technology_ids": [
+        55,
+        56
+      ],
+      "leads_to_technology_ids": [
+        38,
+        58
+      ],
+      "unlocks_unit_ids": [
+        20
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:COMBUSTION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174520,
+        "offset_hex": "0x2a9b8",
+        "length": 22,
+        "sha256": "e16359eca0eea3235e6b63d3620d5196872d6402a7eeb791e82b0ec6a1d8513d"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175364,
+        "offset_hex": "0x2ad04",
+        "length": 2,
+        "sha256": "74682a9acd9930437acf049f4a2507f3047053d5a57a7f4fb2e4c70c25898641"
+      }
+    },
+    {
+      "id": 38,
+      "name": "Flight",
+      "kind": "standard",
+      "prerequisites_raw": [
+        37,
+        11
+      ],
+      "requires_all_technology_ids": [
+        37,
+        11
+      ],
+      "leads_to_technology_ids": [
+        39
+      ],
+      "unlocks_unit_ids": [
+        14
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:FLIGHT:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174542,
+        "offset_hex": "0x2a9ce",
+        "length": 22,
+        "sha256": "2d14335d2eb89b4e95ab0d3df35e4ed863426ef85c2bcd8bae47c257ffccb895"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175366,
+        "offset_hex": "0x2ad06",
+        "length": 2,
+        "sha256": "355f86acb7461b89c1064c72c80ffde3eb6478d3eb0c7f41c954cea2fe7de49a"
+      }
+    },
+    {
+      "id": 39,
+      "name": "Advanced Flight",
+      "kind": "standard",
+      "prerequisites_raw": [
+        38,
+        54
+      ],
+      "requires_all_technology_ids": [
+        38,
+        54
+      ],
+      "leads_to_technology_ids": [
+        46
+      ],
+      "unlocks_unit_ids": [
+        15,
+        23
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:ADVANCED FLIGHT:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174564,
+        "offset_hex": "0x2a9e4",
+        "length": 22,
+        "sha256": "3cf7b353257d006474bbaea1c87339fef8683f749e3dbdd90ec81f170cbbe201"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175368,
+        "offset_hex": "0x2ad08",
+        "length": 2,
+        "sha256": "4e0ba7465816435344fd7436503d756017511462144238409e3e37af51c2a867"
+      }
+    },
+    {
+      "id": 40,
+      "name": "Space Flight",
+      "kind": "standard",
+      "prerequisites_raw": [
+        21,
+        46
+      ],
+      "requires_all_technology_ids": [
+        21,
+        46
+      ],
+      "leads_to_technology_ids": [
+        60
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        22,
+        43
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:SPACE FLIGHT:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174586,
+        "offset_hex": "0x2a9fa",
+        "length": 22,
+        "sha256": "2b21d44cdf6ef00d2e5d9a39fc94a85d70a76a613b4ead87eee740dbfd800416"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175370,
+        "offset_hex": "0x2ad0a",
+        "length": 2,
+        "sha256": "38b8bc5c86db41a80615b2f4694fc754cccffb95e8933d5b376021feab83cea3"
+      }
+    },
+    {
+      "id": 41,
+      "name": "Mass Production",
+      "kind": "standard",
+      "prerequisites_raw": [
+        58,
+        47
+      ],
+      "requires_all_technology_ids": [
+        58,
+        47
+      ],
+      "leads_to_technology_ids": [
+        27,
+        57,
+        61,
+        65
+      ],
+      "unlocks_unit_ids": [
+        22
+      ],
+      "unlocks_building_ids": [
+        13
+      ],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:MASS PRODUCTION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174608,
+        "offset_hex": "0x2aa10",
+        "length": 22,
+        "sha256": "c17959ac4c9cd56c075b2d3c29f8909ac7ff830daa99c91080093e36bf283dce"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175372,
+        "offset_hex": "0x2ad0c",
+        "length": 2,
+        "sha256": "ceb827ad3d3884fd4d50ae6099d6d50c09a21e72ebd309708e8b69d93df19e55"
+      }
+    },
+    {
+      "id": 42,
+      "name": "Pottery",
+      "kind": "standard",
+      "prerequisites_raw": [
+        -1,
+        -1
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        3,
+        26
+      ],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:POTTERY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174630,
+        "offset_hex": "0x2aa26",
+        "length": 22,
+        "sha256": "eb8c7cfee3884c5e0033e4440537801eb67a62179aad39f6f54b207900f8334b"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175374,
+        "offset_hex": "0x2ad0e",
+        "length": 2,
+        "sha256": "2347f5a2b07e8617c56ff8a8f88f2d970f977345034e04068c4644900393e2d4"
+      }
+    },
+    {
+      "id": 43,
+      "name": "Communism",
+      "kind": "standard",
+      "prerequisites_raw": [
+        28,
+        35
+      ],
+      "requires_all_technology_ids": [
+        28,
+        35
+      ],
+      "leads_to_technology_ids": [
+        65
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        42
+      ],
+      "ai_value_base": 2,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:COMMUNISM:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174652,
+        "offset_hex": "0x2aa3c",
+        "length": 22,
+        "sha256": "e6c52f7df1b748921a6986aa5e73c09f1b5f39014a0680a7ee5b6727215de3e1"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175376,
+        "offset_hex": "0x2ad10",
+        "length": 2,
+        "sha256": "99be5efb88ca2013bd8e4eb035fd42d5245468fe9afa70d8ba9c1c419a48c4e8"
+      }
+    },
+    {
+      "id": 44,
+      "name": "The Republic",
+      "kind": "standard",
+      "prerequisites_raw": [
+        1,
+        30
+      ],
+      "requires_all_technology_ids": [
+        1,
+        30
+      ],
+      "leads_to_technology_ids": [
+        53,
+        64
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:THE REPUBLIC:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174674,
+        "offset_hex": "0x2aa52",
+        "length": 22,
+        "sha256": "8126f92346053257d0938021d228da99640166ddb71f99f969699422db0aa2b3"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175378,
+        "offset_hex": "0x2ad12",
+        "length": 2,
+        "sha256": "8aabab9ba98811ca008e888337c0290d8486cb190834590effdd74e974b1f1db"
+      }
+    },
+    {
+      "id": 45,
+      "name": "Construction",
+      "kind": "standard",
+      "prerequisites_raw": [
+        16,
+        2
+      ],
+      "requires_all_technology_ids": [
+        16,
+        2
+      ],
+      "leads_to_technology_ids": [
+        12,
+        19
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        9,
+        14
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:CONSTRUCTION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174696,
+        "offset_hex": "0x2aa68",
+        "length": 22,
+        "sha256": "7e58b4b1601ac8352d353a90146b040e7e012adcd6ca8439ec1cc4532136093f"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175380,
+        "offset_hex": "0x2ad14",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 46,
+      "name": "Rocketry",
+      "kind": "standard",
+      "prerequisites_raw": [
+        39,
+        15
+      ],
+      "requires_all_technology_ids": [
+        39,
+        15
+      ],
+      "leads_to_technology_ids": [
+        40
+      ],
+      "unlocks_unit_ids": [
+        25
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": -2,
+      "text_entry_ids": [
+        "BLURB0:ROCKETRY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174718,
+        "offset_hex": "0x2aa7e",
+        "length": 22,
+        "sha256": "1b3af91042f1be06eff943dcdc059cb715aad69b94482d4f1e78214b0bf5bb53"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175382,
+        "offset_hex": "0x2ad16",
+        "length": 2,
+        "sha256": "3ed58f6cc9c21d6f3b1a005307fcb89462627d0cd9bfad1246fd789cbf218d7f"
+      }
+    },
+    {
+      "id": 47,
+      "name": "The Corporation",
+      "kind": "standard",
+      "prerequisites_raw": [
+        53,
+        35
+      ],
+      "requires_all_technology_ids": [
+        53,
+        35
+      ],
+      "leads_to_technology_ids": [
+        41,
+        55,
+        59
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:THE CORPORATION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174740,
+        "offset_hex": "0x2aa94",
+        "length": 22,
+        "sha256": "6149090d3239e3185c52a79c9b9a8f4c84208e0b2f22d4c3a81488e092d7a864"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175384,
+        "offset_hex": "0x2ad18",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 48,
+      "name": "Metallurgy",
+      "kind": "standard",
+      "prerequisites_raw": [
+        34,
+        13
+      ],
+      "requires_all_technology_ids": [
+        34,
+        13
+      ],
+      "leads_to_technology_ids": [
+        52,
+        54
+      ],
+      "unlocks_unit_ids": [
+        9
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": -2,
+      "text_entry_ids": [
+        "BLURB0:METALLURGY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174762,
+        "offset_hex": "0x2aaaa",
+        "length": 22,
+        "sha256": "ead75be29922e3f7358ceaef4e8400aaeac0d91099bdef39adba14fccafa8e59"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175386,
+        "offset_hex": "0x2ad1a",
+        "length": 2,
+        "sha256": "3ed58f6cc9c21d6f3b1a005307fcb89462627d0cd9bfad1246fd789cbf218d7f"
+      }
+    },
+    {
+      "id": 49,
+      "name": "RailRoad",
+      "kind": "standard",
+      "prerequisites_raw": [
+        23,
+        19
+      ],
+      "requires_all_technology_ids": [
+        23,
+        19
+      ],
+      "leads_to_technology_ids": [
+        35
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        38
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:RAILROAD:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174784,
+        "offset_hex": "0x2aac0",
+        "length": 22,
+        "sha256": "e6c66d17fbdbc26704c24c0222bbe7e1af4d497d69fff05ba7380a3735850db0"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175388,
+        "offset_hex": "0x2ad1c",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 50,
+      "name": "Nuclear Power",
+      "kind": "standard",
+      "prerequisites_raw": [
+        27,
+        15
+      ],
+      "requires_all_technology_ids": [
+        27,
+        15
+      ],
+      "leads_to_technology_ids": [
+        66
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        21
+      ],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:NUCLEAR POWER:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174806,
+        "offset_hex": "0x2aad6",
+        "length": 22,
+        "sha256": "3800e861eb1847b2788e764d17becc63ccae83d0c65a1d021cae33322df79599"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175390,
+        "offset_hex": "0x2ad1e",
+        "length": 2,
+        "sha256": "9b4fb24edd6d1d8830e272398263cdbf026b97392cc35387b991dc0248a628f9"
+      }
+    },
+    {
+      "id": 51,
+      "name": "Theory of Gravity",
+      "kind": "standard",
+      "prerequisites_raw": [
+        6,
+        13
+      ],
+      "requires_all_technology_ids": [
+        6,
+        13
+      ],
+      "leads_to_technology_ids": [
+        3
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        36
+      ],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:THEORY OF GRAVITY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174828,
+        "offset_hex": "0x2aaec",
+        "length": 22,
+        "sha256": "d0380e96ba12386c18c8fb8298ddec26a0feda29a45481b6e88698141a428289"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175392,
+        "offset_hex": "0x2ad20",
+        "length": 2,
+        "sha256": "67294d0eff78c6dbf4ae91576d495f81ca8f9967119cff318132f79d41285dfc"
+      }
+    },
+    {
+      "id": 52,
+      "name": "Steel",
+      "kind": "standard",
+      "prerequisites_raw": [
+        48,
+        35
+      ],
+      "requires_all_technology_ids": [
+        48,
+        35
+      ],
+      "leads_to_technology_ids": [
+        58
+      ],
+      "unlocks_unit_ids": [
+        21
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:STEEL:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174850,
+        "offset_hex": "0x2ab02",
+        "length": 22,
+        "sha256": "70a901c2eb67d08c6a832316ff0455a81605b8bae25540f9eb04ce70f226c464"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175394,
+        "offset_hex": "0x2ad22",
+        "length": 2,
+        "sha256": "355f86acb7461b89c1064c72c80ffde3eb6478d3eb0c7f41c954cea2fe7de49a"
+      }
+    },
+    {
+      "id": 53,
+      "name": "Banking",
+      "kind": "standard",
+      "prerequisites_raw": [
+        24,
+        44
+      ],
+      "requires_all_technology_ids": [
+        24,
+        44
+      ],
+      "leads_to_technology_ids": [
+        35,
+        47
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        10
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:BANKING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174872,
+        "offset_hex": "0x2ab18",
+        "length": 22,
+        "sha256": "43b050a1dec2ef01d54273c89704f82b7845a94ed495c0a26961f51da5a24c95"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175396,
+        "offset_hex": "0x2ad24",
+        "length": 2,
+        "sha256": "38b8bc5c86db41a80615b2f4694fc754cccffb95e8933d5b376021feab83cea3"
+      }
+    },
+    {
+      "id": 54,
+      "name": "Electricity",
+      "kind": "standard",
+      "prerequisites_raw": [
+        48,
+        14
+      ],
+      "requires_all_technology_ids": [
+        48,
+        14
+      ],
+      "leads_to_technology_ids": [
+        15,
+        39
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:ELECTRICITY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174894,
+        "offset_hex": "0x2ab2e",
+        "length": 22,
+        "sha256": "32fef7231e32035b5890b2fff6e4451a320c74a19903a7fa6059892fedc934a0"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175398,
+        "offset_hex": "0x2ad26",
+        "length": 2,
+        "sha256": "67294d0eff78c6dbf4ae91576d495f81ca8f9967119cff318132f79d41285dfc"
+      }
+    },
+    {
+      "id": 55,
+      "name": "Refining",
+      "kind": "standard",
+      "prerequisites_raw": [
+        36,
+        47
+      ],
+      "requires_all_technology_ids": [
+        36,
+        47
+      ],
+      "leads_to_technology_ids": [
+        37,
+        60
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        19
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:REFINING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174916,
+        "offset_hex": "0x2ab44",
+        "length": 22,
+        "sha256": "39670f58348270ac1c255296ff71e4c66deafce592e8cd4f9909045b5569f6eb"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175400,
+        "offset_hex": "0x2ad28",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 56,
+      "name": "Explosives",
+      "kind": "standard",
+      "prerequisites_raw": [
+        34,
+        36
+      ],
+      "requires_all_technology_ids": [
+        34,
+        36
+      ],
+      "leads_to_technology_ids": [
+        37,
+        64
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:EXPLOSIVES:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174938,
+        "offset_hex": "0x2ab5a",
+        "length": 22,
+        "sha256": "e7348b9ef24fda020d4978b26c63ec8ebcb1e1857d354dceaf1b3b76a0fef53b"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175402,
+        "offset_hex": "0x2ad2a",
+        "length": 2,
+        "sha256": "4e0ba7465816435344fd7436503d756017511462144238409e3e37af51c2a867"
+      }
+    },
+    {
+      "id": 57,
+      "name": "SuperConductor",
+      "kind": "standard",
+      "prerequisites_raw": [
+        60,
+        41
+      ],
+      "requires_all_technology_ids": [
+        60,
+        41
+      ],
+      "leads_to_technology_ids": [
+        66
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        17
+      ],
+      "ai_value_base": 2,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:SUPERCONDUCTOR:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174960,
+        "offset_hex": "0x2ab70",
+        "length": 22,
+        "sha256": "8fc68a238f0f845a9bb89babf86e507c847d00f798230d5c4db775582727ee10"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175404,
+        "offset_hex": "0x2ad2c",
+        "length": 2,
+        "sha256": "25dfd29c09617dcc9852281c030e5b3037a338a4712a42a21c907f259c6412a0"
+      }
+    },
+    {
+      "id": 58,
+      "name": "Automobile",
+      "kind": "standard",
+      "prerequisites_raw": [
+        37,
+        52
+      ],
+      "requires_all_technology_ids": [
+        37,
+        52
+      ],
+      "leads_to_technology_ids": [
+        41
+      ],
+      "unlocks_unit_ids": [
+        11
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 8,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:AUTOMOBILE:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 174982,
+        "offset_hex": "0x2ab86",
+        "length": 22,
+        "sha256": "0cc50989792ae9d7df4cb2dd42a9dd51960cb5f1e08d977f1a21a6e269092e61"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175406,
+        "offset_hex": "0x2ad2e",
+        "length": 2,
+        "sha256": "1cac7e3cbc3218f8d1840ca529474114da2598738966623d20827511ee796036"
+      }
+    },
+    {
+      "id": 59,
+      "name": "Genetic Engineering",
+      "kind": "standard",
+      "prerequisites_raw": [
+        10,
+        47
+      ],
+      "requires_all_technology_ids": [
+        10,
+        47
+      ],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        45
+      ],
+      "ai_value_base": 2,
+      "ai_value_civilized_multiplier": 2,
+      "text_entry_ids": [
+        "BLURB0:GENETIC ENGINEERING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175004,
+        "offset_hex": "0x2ab9c",
+        "length": 22,
+        "sha256": "0af23f0a7239c906c74869e51931eb6ef01e0fd5575674ee928ea10d28c2da0b"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175408,
+        "offset_hex": "0x2ad30",
+        "length": 2,
+        "sha256": "50cff72c8e550546d661ec235431888fb2f9f7bada40c17020d47f6ccc117aae"
+      }
+    },
+    {
+      "id": 60,
+      "name": "Plastics",
+      "kind": "standard",
+      "prerequisites_raw": [
+        55,
+        40
+      ],
+      "requires_all_technology_ids": [
+        55,
+        40
+      ],
+      "leads_to_technology_ids": [
+        57,
+        63
+      ],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        23
+      ],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:PLASTICS:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175026,
+        "offset_hex": "0x2abb2",
+        "length": 22,
+        "sha256": "ffea8dab9a9cb76364fc93851c3745ca7807f2e1d96a89f868446daa1d5bc698"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175410,
+        "offset_hex": "0x2ad32",
+        "length": 2,
+        "sha256": "38b8bc5c86db41a80615b2f4694fc754cccffb95e8933d5b376021feab83cea3"
+      }
+    },
+    {
+      "id": 61,
+      "name": "Recycling",
+      "kind": "standard",
+      "prerequisites_raw": [
+        41,
+        4
+      ],
+      "requires_all_technology_ids": [
+        41,
+        4
+      ],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [
+        18
+      ],
+      "ai_value_base": 2,
+      "ai_value_civilized_multiplier": 1,
+      "text_entry_ids": [
+        "BLURB0:RECYCLING:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175048,
+        "offset_hex": "0x2abc8",
+        "length": 22,
+        "sha256": "3e5a08d0a4b8a35fa7a9fd49ebaf93b160b37ef5a1e9a41c1b6a85f381e3fcd3"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175412,
+        "offset_hex": "0x2ad34",
+        "length": 2,
+        "sha256": "25dfd29c09617dcc9852281c030e5b3037a338a4712a42a21c907f259c6412a0"
+      }
+    },
+    {
+      "id": 62,
+      "name": "Chivalry",
+      "kind": "standard",
+      "prerequisites_raw": [
+        32,
+        31
+      ],
+      "requires_all_technology_ids": [
+        32,
+        31
+      ],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [
+        7
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": -2,
+      "text_entry_ids": [
+        "BLURB0:CHIVALRY:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175070,
+        "offset_hex": "0x2abde",
+        "length": 22,
+        "sha256": "b49d0760e17919e4152d507fd35e83a0130ffb9a714f09a17e0a4ea9aa47902b"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175414,
+        "offset_hex": "0x2ad36",
+        "length": 2,
+        "sha256": "e98fa8e801f27b1134e03e69929d18f6ef9894c63240e1029113e94caadf1aea"
+      }
+    },
+    {
+      "id": 63,
+      "name": "Robotics",
+      "kind": "standard",
+      "prerequisites_raw": [
+        60,
+        21
+      ],
+      "requires_all_technology_ids": [
+        60,
+        21
+      ],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [
+        13
+      ],
+      "unlocks_building_ids": [
+        16,
+        24
+      ],
+      "ai_value_base": 5,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:ROBOTICS:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175092,
+        "offset_hex": "0x2abf4",
+        "length": 22,
+        "sha256": "bbab4341c8fb028588df5f50e0a0a924bd4dba6bac8a319499e0d4ca5ad7e169"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175416,
+        "offset_hex": "0x2ad38",
+        "length": 2,
+        "sha256": "4e0ba7465816435344fd7436503d756017511462144238409e3e37af51c2a867"
+      }
+    },
+    {
+      "id": 64,
+      "name": "Conscription",
+      "kind": "standard",
+      "prerequisites_raw": [
+        44,
+        56
+      ],
+      "requires_all_technology_ids": [
+        44,
+        56
+      ],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [
+        5
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 6,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:CONSCRIPTION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175114,
+        "offset_hex": "0x2ac0a",
+        "length": 22,
+        "sha256": "c4428d27623f1d4d3a51bbc3aed924a21e387e570bc43a5f19eaa4102294b9b6"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175418,
+        "offset_hex": "0x2ad3a",
+        "length": 2,
+        "sha256": "74682a9acd9930437acf049f4a2507f3047053d5a57a7f4fb2e4c70c25898641"
+      }
+    },
+    {
+      "id": 65,
+      "name": "Labor Union",
+      "kind": "standard",
+      "prerequisites_raw": [
+        41,
+        43
+      ],
+      "requires_all_technology_ids": [
+        41,
+        43
+      ],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [
+        12
+      ],
+      "unlocks_building_ids": [],
+      "ai_value_base": 4,
+      "ai_value_civilized_multiplier": -1,
+      "text_entry_ids": [
+        "BLURB0:LABOR UNION:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175136,
+        "offset_hex": "0x2ac20",
+        "length": 22,
+        "sha256": "3442160cf0adafbafd8dca41c2b6821d1ccc032b509b7790a689898cabdafa72"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175420,
+        "offset_hex": "0x2ad3c",
+        "length": 2,
+        "sha256": "355f86acb7461b89c1064c72c80ffde3eb6478d3eb0c7f41c954cea2fe7de49a"
+      }
+    },
+    {
+      "id": 66,
+      "name": "Fusion Power",
+      "kind": "standard",
+      "prerequisites_raw": [
+        50,
+        57
+      ],
+      "requires_all_technology_ids": [
+        50,
+        57
+      ],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 3,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [
+        "BLURB0:FUSION POWER:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175158,
+        "offset_hex": "0x2ac36",
+        "length": 22,
+        "sha256": "3efacb53a47839006e542e9f1d474ae134c4e1cb45c21b499744aa2408bc6656"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175422,
+        "offset_hex": "0x2ad3e",
+        "length": 2,
+        "sha256": "9b4fb24edd6d1d8830e272398263cdbf026b97392cc35387b991dc0248a628f9"
+      }
+    },
+    {
+      "id": 67,
+      "name": "1",
+      "kind": "unused",
+      "prerequisites_raw": [
+        127,
+        127
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 0,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175180,
+        "offset_hex": "0x2ac4c",
+        "length": 22,
+        "sha256": "28a97a162d1d223a9e35494eee8b41bbfa5be12d51191a12f7bc07f44c737a24"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175424,
+        "offset_hex": "0x2ad40",
+        "length": 2,
+        "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+      }
+    },
+    {
+      "id": 68,
+      "name": "2",
+      "kind": "unused",
+      "prerequisites_raw": [
+        127,
+        127
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 0,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175202,
+        "offset_hex": "0x2ac62",
+        "length": 22,
+        "sha256": "1081986740c4fd022c019222b32b9dca79e49940c4ebb1d83b3c64e34355f927"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175426,
+        "offset_hex": "0x2ad42",
+        "length": 2,
+        "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+      }
+    },
+    {
+      "id": 69,
+      "name": "3",
+      "kind": "unused",
+      "prerequisites_raw": [
+        127,
+        127
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 0,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175224,
+        "offset_hex": "0x2ac78",
+        "length": 22,
+        "sha256": "5d944ca86f3f8a97505264387bb924b3690bb7e7807df148f3fbbcaf8d32a35f"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175428,
+        "offset_hex": "0x2ad44",
+        "length": 2,
+        "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+      }
+    },
+    {
+      "id": 70,
+      "name": "4",
+      "kind": "unused",
+      "prerequisites_raw": [
+        127,
+        127
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 0,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175246,
+        "offset_hex": "0x2ac8e",
+        "length": 22,
+        "sha256": "c771ad3ffa6577c4dbd18094727b72665a6ce57af7c8bb30c7aaa35c228e6c66"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175430,
+        "offset_hex": "0x2ad46",
+        "length": 2,
+        "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+      }
+    },
+    {
+      "id": 71,
+      "name": "Future Tech.",
+      "kind": "future_repeatable",
+      "prerequisites_raw": [
+        127,
+        127
+      ],
+      "requires_all_technology_ids": [],
+      "leads_to_technology_ids": [],
+      "unlocks_unit_ids": [],
+      "unlocks_building_ids": [],
+      "ai_value_base": 0,
+      "ai_value_civilized_multiplier": 0,
+      "text_entry_ids": [],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175268,
+        "offset_hex": "0x2aca4",
+        "length": 22,
+        "sha256": "39fa08ac0cb039fc258943bb1c0d5e9bdd8e3f7c0f7f16c868bbf21d1333b1aa"
+      },
+      "ai_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175432,
+        "offset_hex": "0x2ad48",
+        "length": 2,
+        "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+      }
+    }
+  ]
+}

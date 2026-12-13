@@ -1,0 +1,83 @@
+{
+  "source_file": "STORY.TXT",
+  "sha256": "a94804aaca4c257d8276efcaaa190b2c1110318783f1eaa6365b961e351fa37a",
+  "bytes": 1333,
+  "encoding": "cp437",
+  "entries": [
+    {
+      "id": "STORY:PANEL:1",
+      "panel": 1,
+      "body_offset": 3,
+      "body_end": 62,
+      "raw_body": "In the beginning,\r\nthe Earth was without form,\r\nand void.\r\n",
+      "display_text": "In the beginning,\nthe Earth was without form,\nand void.",
+      "placeholders": []
+    },
+    {
+      "id": "STORY:PANEL:2",
+      "panel": 2,
+      "body_offset": 65,
+      "body_end": 183,
+      "raw_body": "But the Sun shone upon the sleeping Earth\r\nand deep inside the brittle crust\r\nmassive forces waited to be unleashed.\r\n",
+      "display_text": "But the Sun shone upon the sleeping Earth\nand deep inside the brittle crust\nmassive forces waited to be unleashed.",
+      "placeholders": []
+    },
+    {
+      "id": "STORY:PANEL:3",
+      "panel": 3,
+      "body_offset": 186,
+      "body_end": 421,
+      "raw_body": "The seas parted  \r\nand great continents were formed.\r\nThe continents shifted, mountains arose.\r\nEarthquakes spawned massive tidal waves.\r\nVolcanoes erupted\r\nand spewed forth fiery lava\r\nand charged the atmosphere\r\nwith strange gases.\r\n",
+      "display_text": "The seas parted  \nand great continents were formed.\nThe continents shifted, mountains arose.\nEarthquakes spawned massive tidal waves.\nVolcanoes erupted\nand spewed forth fiery lava\nand charged the atmosphere\nwith strange gases.",
+      "placeholders": []
+    },
+    {
+      "id": "STORY:PANEL:4",
+      "panel": 4,
+      "body_offset": 424,
+      "body_end": 594,
+      "raw_body": "Into this swirling maelstrom\r\nof Fire and Air and Water\r\nthe first stirrings of Life appeared:\r\ntiny organisms, cells, and amoeba,\r\nclinging to tiny sheltered habitats.\r\n",
+      "display_text": "Into this swirling maelstrom\nof Fire and Air and Water\nthe first stirrings of Life appeared:\ntiny organisms, cells, and amoeba,\nclinging to tiny sheltered habitats.",
+      "placeholders": []
+    },
+    {
+      "id": "STORY:PANEL:5",
+      "panel": 5,
+      "body_offset": 597,
+      "body_end": 748,
+      "raw_body": "But the seeds of Life grew,\r\nand strengthened, and spread,\r\nand diversified,\r\nand prospered,\r\nand soon every continent and climate\r\nteemed with Life.\r\n",
+      "display_text": "But the seeds of Life grew,\nand strengthened, and spread,\nand diversified,\nand prospered,\nand soon every continent and climate\nteemed with Life.",
+      "placeholders": []
+    },
+    {
+      "id": "STORY:PANEL:6",
+      "panel": 6,
+      "body_offset": 751,
+      "body_end": 970,
+      "raw_body": "And with Life came instinct,\r\nand specialization, natural selection,\r\nReptiles, Dinosaurs, and Mammals\r\nand finally there evolved a species\r\nknown as Man\r\nand there appeared\r\nthe first faint glimmers of\r\nIntelligence.\r\n",
+      "display_text": "And with Life came instinct,\nand specialization, natural selection,\nReptiles, Dinosaurs, and Mammals\nand finally there evolved a species\nknown as Man\nand there appeared\nthe first faint glimmers of\nIntelligence.",
+      "placeholders": []
+    },
+    {
+      "id": "STORY:PANEL:7",
+      "panel": 7,
+      "body_offset": 973,
+      "body_end": 1304,
+      "raw_body": "The fruits of intelligence were many:\r\nfire, tools, and weapons,\r\nthe hunt, farming, and the sharing of food,\r\nthe family, the village, and the tribe.\r\nNow it required but one more ingredient:\r\na great Leader\r\nto unite the quarreling tribes\r\nto harness the power of the land\r\nto build a legacy\r\nthat would stand the test of time:\r\n",
+      "display_text": "The fruits of intelligence were many:\nfire, tools, and weapons,\nthe hunt, farming, and the sharing of food,\nthe family, the village, and the tribe.\nNow it required but one more ingredient:\na great Leader\nto unite the quarreling tribes\nto harness the power of the land\nto build a legacy\nthat would stand the test of time:",
+      "placeholders": []
+    },
+    {
+      "id": "STORY:PANEL:8",
+      "panel": 8,
+      "body_offset": 1307,
+      "body_end": 1332,
+      "raw_body": "a CIVILIZATION!\r\n\r\n\r\n\r\n\r\n",
+      "display_text": "a CIVILIZATION!",
+      "placeholders": []
+    }
+  ],
+  "lookup": {},
+  "sentinels": [],
+  "format": "underscore_separated_intro_panels"
+}

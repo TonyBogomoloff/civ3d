@@ -1,0 +1,8208 @@
+{
+  "status": "unreviewed_candidates",
+  "warning": "May include code false positives, format strings, paths and incomplete message fragments. Not a ready UI catalogue.",
+  "entries": [
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 136348,
+      "bytes": 4,
+      "text": "tf=N"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 136353,
+      "bytes": 4,
+      "text": "tY=h"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 136363,
+      "bytes": 4,
+      "text": "tG=p"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156032,
+      "bytes": 12,
+      "text": "Rome        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156045,
+      "bytes": 12,
+      "text": "Caesarea    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156058,
+      "bytes": 12,
+      "text": "Carthage    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156071,
+      "bytes": 12,
+      "text": "Nicopolis   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156084,
+      "bytes": 12,
+      "text": "Byzantium   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156097,
+      "bytes": 12,
+      "text": "Brundisium  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156110,
+      "bytes": 12,
+      "text": "Syracuse    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156123,
+      "bytes": 12,
+      "text": "Antioch     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156136,
+      "bytes": 12,
+      "text": "Palmyra     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156149,
+      "bytes": 12,
+      "text": "Cyrene      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156162,
+      "bytes": 12,
+      "text": "Gordion     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156175,
+      "bytes": 12,
+      "text": "Tyrus       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156188,
+      "bytes": 12,
+      "text": "Jerusalem   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156201,
+      "bytes": 12,
+      "text": "Seleucia    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156214,
+      "bytes": 12,
+      "text": "Ravenna     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156227,
+      "bytes": 12,
+      "text": "Artaxata    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156240,
+      "bytes": 12,
+      "text": "Babylon     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156253,
+      "bytes": 12,
+      "text": "Sumer       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156266,
+      "bytes": 12,
+      "text": "Uruk        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156279,
+      "bytes": 12,
+      "text": "Nineveh     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156292,
+      "bytes": 12,
+      "text": "Ashur       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156305,
+      "bytes": 12,
+      "text": "Ellipi      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156318,
+      "bytes": 12,
+      "text": "Akkad       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156331,
+      "bytes": 12,
+      "text": "Eridu       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156344,
+      "bytes": 12,
+      "text": "Kish        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156357,
+      "bytes": 12,
+      "text": "Nippur      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156370,
+      "bytes": 12,
+      "text": "Shuruppak   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156383,
+      "bytes": 12,
+      "text": "Zariqum     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156396,
+      "bytes": 12,
+      "text": "Izibia      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156409,
+      "bytes": 12,
+      "text": "Nimrud      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156422,
+      "bytes": 12,
+      "text": "Arbela      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156435,
+      "bytes": 12,
+      "text": "Zamua       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156448,
+      "bytes": 12,
+      "text": "Berlin      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156461,
+      "bytes": 12,
+      "text": "Leipzig     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156474,
+      "bytes": 12,
+      "text": "Hamburg     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156487,
+      "bytes": 12,
+      "text": "Bremen      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156500,
+      "bytes": 12,
+      "text": "Frankfurt   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156513,
+      "bytes": 12,
+      "text": "Bonn        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156526,
+      "bytes": 12,
+      "text": "Nuremberg   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156539,
+      "bytes": 12,
+      "text": "Cologne     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156552,
+      "bytes": 12,
+      "text": "Hannover    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156565,
+      "bytes": 12,
+      "text": "Munich      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156578,
+      "bytes": 12,
+      "text": "Stuttgart   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156591,
+      "bytes": 12,
+      "text": "Heidelburg  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156604,
+      "bytes": 12,
+      "text": "Salzburg    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156617,
+      "bytes": 12,
+      "text": "Konigsberg  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156630,
+      "bytes": 12,
+      "text": "Dortmund    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156643,
+      "bytes": 12,
+      "text": "Brandenburg "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156656,
+      "bytes": 12,
+      "text": "Thebes      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156669,
+      "bytes": 12,
+      "text": "Memphis     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156682,
+      "bytes": 12,
+      "text": "Oryx        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156695,
+      "bytes": 12,
+      "text": "Heliopolis  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156708,
+      "bytes": 12,
+      "text": "Gaza        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156721,
+      "bytes": 12,
+      "text": "Alexandria  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156734,
+      "bytes": 12,
+      "text": "Byblos      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156747,
+      "bytes": 12,
+      "text": "Cairo       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156760,
+      "bytes": 12,
+      "text": "Coptos      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156773,
+      "bytes": 12,
+      "text": "Edfu        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156786,
+      "bytes": 12,
+      "text": "Pithom      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156799,
+      "bytes": 12,
+      "text": "Busiris     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156812,
+      "bytes": 12,
+      "text": "Athribis    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156825,
+      "bytes": 12,
+      "text": "Mendes      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156838,
+      "bytes": 12,
+      "text": "Tanis       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156851,
+      "bytes": 12,
+      "text": "Abydos      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156864,
+      "bytes": 12,
+      "text": "Washington  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156877,
+      "bytes": 12,
+      "text": "New York    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156890,
+      "bytes": 12,
+      "text": "Boston      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156903,
+      "bytes": 12,
+      "text": "Philadelphia"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156916,
+      "bytes": 12,
+      "text": "Atlanta     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156929,
+      "bytes": 12,
+      "text": "Chicago     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156942,
+      "bytes": 12,
+      "text": "Buffalo     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156955,
+      "bytes": 12,
+      "text": "St.Louis    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156968,
+      "bytes": 12,
+      "text": "Detroit     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156981,
+      "bytes": 12,
+      "text": "New Orleans "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 156994,
+      "bytes": 12,
+      "text": "Baltimore   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157007,
+      "bytes": 12,
+      "text": "Denver      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157020,
+      "bytes": 12,
+      "text": "Cincinnati  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157033,
+      "bytes": 12,
+      "text": "Dallas      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157046,
+      "bytes": 12,
+      "text": "Los Angeles "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157059,
+      "bytes": 12,
+      "text": "Las Vegas   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157072,
+      "bytes": 12,
+      "text": "Athens      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157085,
+      "bytes": 12,
+      "text": "Sparta      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157098,
+      "bytes": 12,
+      "text": "Corinth     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157111,
+      "bytes": 12,
+      "text": "Delphi      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157124,
+      "bytes": 12,
+      "text": "Eretria     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157137,
+      "bytes": 12,
+      "text": "Pharsalos   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157150,
+      "bytes": 12,
+      "text": "Argos       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157163,
+      "bytes": 12,
+      "text": "Mycenae     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157176,
+      "bytes": 12,
+      "text": "Herakleia   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157189,
+      "bytes": 12,
+      "text": "Antioch     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157202,
+      "bytes": 12,
+      "text": "Ephesos     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157215,
+      "bytes": 12,
+      "text": "Rhodes      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157228,
+      "bytes": 12,
+      "text": "Knossos     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157241,
+      "bytes": 12,
+      "text": "Troy        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157254,
+      "bytes": 12,
+      "text": "Pergamon    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157267,
+      "bytes": 12,
+      "text": "Miletos     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157280,
+      "bytes": 12,
+      "text": "Delhi       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157293,
+      "bytes": 12,
+      "text": "Bombay      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157306,
+      "bytes": 12,
+      "text": "Madras      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157319,
+      "bytes": 12,
+      "text": "Bangalore   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157332,
+      "bytes": 12,
+      "text": "Calcutta    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157345,
+      "bytes": 12,
+      "text": "Lahore      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157358,
+      "bytes": 12,
+      "text": "Karachi     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157371,
+      "bytes": 12,
+      "text": "Kolhapur    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157384,
+      "bytes": 12,
+      "text": "Jaipur      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157397,
+      "bytes": 12,
+      "text": "Hyderabad   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157410,
+      "bytes": 12,
+      "text": "Bengal      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157423,
+      "bytes": 12,
+      "text": "Chittagong  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157436,
+      "bytes": 12,
+      "text": "Punjab      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157449,
+      "bytes": 12,
+      "text": "Dacca       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157462,
+      "bytes": 12,
+      "text": "Indus       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157475,
+      "bytes": 12,
+      "text": "Ganges      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157488,
+      "bytes": 12,
+      "text": "Moscow      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157501,
+      "bytes": 12,
+      "text": "Leningrad   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157514,
+      "bytes": 12,
+      "text": "Kiev        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157527,
+      "bytes": 12,
+      "text": "Minsk       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157540,
+      "bytes": 12,
+      "text": "Smolensk    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157553,
+      "bytes": 12,
+      "text": "Odessa      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157566,
+      "bytes": 12,
+      "text": "Sevastopol  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157579,
+      "bytes": 12,
+      "text": "Tblisi      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157592,
+      "bytes": 12,
+      "text": "Sverdlovsk  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157605,
+      "bytes": 12,
+      "text": "Yakutsk     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157618,
+      "bytes": 12,
+      "text": "Vladivostok "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157631,
+      "bytes": 12,
+      "text": "Novograd    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157644,
+      "bytes": 12,
+      "text": "Krasnoyarsk "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157657,
+      "bytes": 12,
+      "text": "Riga        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157670,
+      "bytes": 12,
+      "text": "Rostov      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157683,
+      "bytes": 12,
+      "text": "Astrakhan   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157696,
+      "bytes": 12,
+      "text": "Zimbabwe    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157709,
+      "bytes": 12,
+      "text": "Ulundi      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157722,
+      "bytes": 12,
+      "text": "Bapedi      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157735,
+      "bytes": 12,
+      "text": "Hlobane     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157748,
+      "bytes": 12,
+      "text": "Isandhlwana "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157761,
+      "bytes": 12,
+      "text": "Intombe     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157774,
+      "bytes": 12,
+      "text": "Mpondo      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157787,
+      "bytes": 12,
+      "text": "Ngome       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157800,
+      "bytes": 12,
+      "text": "Swazi       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157813,
+      "bytes": 12,
+      "text": "Tugela      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157826,
+      "bytes": 12,
+      "text": "Umtata      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157839,
+      "bytes": 12,
+      "text": "Umfolozi    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157852,
+      "bytes": 12,
+      "text": "Ibabanago   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157865,
+      "bytes": 12,
+      "text": "Isipezi     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157878,
+      "bytes": 12,
+      "text": "Amatikulu   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157891,
+      "bytes": 12,
+      "text": "Zunguin     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157904,
+      "bytes": 12,
+      "text": "Paris       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157917,
+      "bytes": 12,
+      "text": "Orleans     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157930,
+      "bytes": 12,
+      "text": "Lyons       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157943,
+      "bytes": 12,
+      "text": "Tours       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157956,
+      "bytes": 12,
+      "text": "Chartres    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157969,
+      "bytes": 12,
+      "text": "Bordeaux    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157982,
+      "bytes": 12,
+      "text": "Rouen       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 157995,
+      "bytes": 12,
+      "text": "Avignon     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158008,
+      "bytes": 12,
+      "text": "Marseilles  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158021,
+      "bytes": 12,
+      "text": "Grenoble    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158034,
+      "bytes": 12,
+      "text": "Dijon       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158047,
+      "bytes": 12,
+      "text": "Amiens      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158060,
+      "bytes": 12,
+      "text": "Cherbourg   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158073,
+      "bytes": 12,
+      "text": "Poitiers    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158086,
+      "bytes": 12,
+      "text": "Toulouse    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158099,
+      "bytes": 12,
+      "text": "Bayonne     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158112,
+      "bytes": 12,
+      "text": "Tenochtitlan"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158125,
+      "bytes": 12,
+      "text": "Chiauhtia   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158138,
+      "bytes": 12,
+      "text": "Chapultepec "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158151,
+      "bytes": 12,
+      "text": "Coatepec    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158164,
+      "bytes": 12,
+      "text": "Ayotzinco   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158177,
+      "bytes": 12,
+      "text": "Itzapalapa  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158190,
+      "bytes": 12,
+      "text": "Iztapam     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158203,
+      "bytes": 12,
+      "text": "Mitxcoac    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158216,
+      "bytes": 12,
+      "text": "Tacubaya    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158229,
+      "bytes": 12,
+      "text": "Tecamac     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158242,
+      "bytes": 12,
+      "text": "Tepezinco   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158255,
+      "bytes": 12,
+      "text": "Ticoman     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158268,
+      "bytes": 12,
+      "text": "Tlaxcala    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158281,
+      "bytes": 12,
+      "text": "Xaltocan    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158294,
+      "bytes": 12,
+      "text": "Xicalango   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158307,
+      "bytes": 12,
+      "text": "Zumpanco    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158320,
+      "bytes": 12,
+      "text": "Peking      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158333,
+      "bytes": 12,
+      "text": "Shanghai    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158346,
+      "bytes": 12,
+      "text": "Canton      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158359,
+      "bytes": 12,
+      "text": "Nanking     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158372,
+      "bytes": 12,
+      "text": "Tsingtao    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158385,
+      "bytes": 12,
+      "text": "Hangchow    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158398,
+      "bytes": 12,
+      "text": "Tientsin    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158411,
+      "bytes": 12,
+      "text": "Tatung      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158424,
+      "bytes": 12,
+      "text": "Macao       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158437,
+      "bytes": 12,
+      "text": "Anyang      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158450,
+      "bytes": 12,
+      "text": "Shantung    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158463,
+      "bytes": 12,
+      "text": "Chinan      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158476,
+      "bytes": 12,
+      "text": "Kaifeng     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158489,
+      "bytes": 12,
+      "text": "Ningpo      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158502,
+      "bytes": 12,
+      "text": "Paoting     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158515,
+      "bytes": 12,
+      "text": "Yangchow    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158528,
+      "bytes": 12,
+      "text": "London      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158541,
+      "bytes": 12,
+      "text": "Coventry    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158554,
+      "bytes": 12,
+      "text": "Birmingham  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158567,
+      "bytes": 12,
+      "text": "Dover       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158580,
+      "bytes": 12,
+      "text": "Nottingham  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158593,
+      "bytes": 12,
+      "text": "York        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158606,
+      "bytes": 12,
+      "text": "Liverpool   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158619,
+      "bytes": 12,
+      "text": "Brighton    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158632,
+      "bytes": 12,
+      "text": "Oxford      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158645,
+      "bytes": 12,
+      "text": "Reading     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158658,
+      "bytes": 12,
+      "text": "Exeter      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158671,
+      "bytes": 12,
+      "text": "Cambridge   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158684,
+      "bytes": 12,
+      "text": "Hastings    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158697,
+      "bytes": 12,
+      "text": "Canterbury  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158710,
+      "bytes": 12,
+      "text": "Banbury     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158723,
+      "bytes": 12,
+      "text": "Newcastle   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158736,
+      "bytes": 12,
+      "text": "Samarkand   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158749,
+      "bytes": 12,
+      "text": "Bokhara     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158762,
+      "bytes": 12,
+      "text": "Nishapur    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158775,
+      "bytes": 12,
+      "text": "Karakorum   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158788,
+      "bytes": 12,
+      "text": "Kashgar     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158801,
+      "bytes": 12,
+      "text": "Tabriz      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158814,
+      "bytes": 12,
+      "text": "Aleppo      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158827,
+      "bytes": 12,
+      "text": "Kabul       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158840,
+      "bytes": 12,
+      "text": "Ormuz       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158853,
+      "bytes": 12,
+      "text": "Basra       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158866,
+      "bytes": 12,
+      "text": "Khanbalyk   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158879,
+      "bytes": 12,
+      "text": "Khorasan    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158892,
+      "bytes": 12,
+      "text": "Shangtu     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158905,
+      "bytes": 12,
+      "text": "Kazan       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158918,
+      "bytes": 12,
+      "text": "Quinsay     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158931,
+      "bytes": 12,
+      "text": "Kerman      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158944,
+      "bytes": 12,
+      "text": "Mecca       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158957,
+      "bytes": 12,
+      "text": "Naples      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158970,
+      "bytes": 12,
+      "text": "Sidon       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158983,
+      "bytes": 12,
+      "text": "Tyre        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 158996,
+      "bytes": 12,
+      "text": "Tarsus      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159009,
+      "bytes": 12,
+      "text": "Issus       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159022,
+      "bytes": 12,
+      "text": "Cunaxa      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159035,
+      "bytes": 12,
+      "text": "Cremona     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159048,
+      "bytes": 12,
+      "text": "Cannae      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159061,
+      "bytes": 12,
+      "text": "Capua       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159074,
+      "bytes": 12,
+      "text": "Turin       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159087,
+      "bytes": 12,
+      "text": "Genoa       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159100,
+      "bytes": 12,
+      "text": "Utica       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159113,
+      "bytes": 12,
+      "text": "Crete       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159126,
+      "bytes": 12,
+      "text": "Damascus    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159139,
+      "bytes": 12,
+      "text": "Verona      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159152,
+      "bytes": 12,
+      "text": "Salamis     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159165,
+      "bytes": 12,
+      "text": "Lisbon      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159178,
+      "bytes": 12,
+      "text": "Hamburg     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159191,
+      "bytes": 12,
+      "text": "Prague      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159204,
+      "bytes": 12,
+      "text": "Salzburg    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159217,
+      "bytes": 12,
+      "text": "Bergen      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159230,
+      "bytes": 12,
+      "text": "Venice      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159243,
+      "bytes": 12,
+      "text": "Milan       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159256,
+      "bytes": 12,
+      "text": "Ghent       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159269,
+      "bytes": 12,
+      "text": "Pisa        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159282,
+      "bytes": 12,
+      "text": "Cordoba     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159295,
+      "bytes": 12,
+      "text": "Seville     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159308,
+      "bytes": 12,
+      "text": "Dublin      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159321,
+      "bytes": 12,
+      "text": "Toronto     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159334,
+      "bytes": 12,
+      "text": "Melbourne   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159347,
+      "bytes": 12,
+      "text": "Sydney      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159360,
+      "bytes": 16,
+      "text": "Solomon the Wise"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159385,
+      "bytes": 16,
+      "text": "Emperor Augustus"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159410,
+      "bytes": 16,
+      "text": "King Charlemagne"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159435,
+      "bytes": 16,
+      "text": "Thomas Jefferson"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159460,
+      "bytes": 15,
+      "text": "Shogun Tokugawa"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159485,
+      "bytes": 18,
+      "text": "Franklin Roosevelt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159510,
+      "bytes": 24,
+      "text": "Sulayman the Magnificent"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159535,
+      "bytes": 17,
+      "text": "Winston Churchill"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159560,
+      "bytes": 9,
+      "text": "Cleopatra"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159585,
+      "bytes": 17,
+      "text": "Charles De Gaulle"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159610,
+      "bytes": 14,
+      "text": "Vladimir Lenin"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159635,
+      "bytes": 13,
+      "text": "Simon Bolivar"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159660,
+      "bytes": 17,
+      "text": "Otto von Bismarck"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159685,
+      "bytes": 12,
+      "text": "Eric the Red"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159710,
+      "bytes": 14,
+      "text": "Kaiser Wilhelm"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159735,
+      "bytes": 13,
+      "text": "Louis the XVI"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159760,
+      "bytes": 19,
+      "text": "Neville Chamberlain"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159785,
+      "bytes": 16,
+      "text": "Ferdinand Marcos"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159810,
+      "bytes": 12,
+      "text": "Emperor Nero"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159835,
+      "bytes": 10,
+      "text": "Dan Quayle"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159860,
+      "bytes": 19,
+      "text": "Sire, your fame now"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159885,
+      "bytes": 20,
+      "text": "exceeds even that of"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159910,
+      "bytes": 23,
+      "text": "Sire, your Civilization"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 159935,
+      "bytes": 10,
+      "text": "Rating of "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172636,
+      "bytes": 7,
+      "text": "Anarchy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172644,
+      "bytes": 9,
+      "text": "Despotism"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172654,
+      "bytes": 8,
+      "text": "Monarchy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172663,
+      "bytes": 9,
+      "text": "Communist"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172673,
+      "bytes": 8,
+      "text": "Republic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172682,
+      "bytes": 10,
+      "text": "Democratic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172693,
+      "bytes": 4,
+      "text": "Silk"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172698,
+      "bytes": 6,
+      "text": "Silver"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172705,
+      "bytes": 4,
+      "text": "Wine"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172710,
+      "bytes": 6,
+      "text": "Copper"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172717,
+      "bytes": 4,
+      "text": "Gems"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172726,
+      "bytes": 4,
+      "text": "Salt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172731,
+      "bytes": 5,
+      "text": "Spice"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172737,
+      "bytes": 10,
+      "text": "Barbarian "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172748,
+      "bytes": 10,
+      "text": "Roman     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172759,
+      "bytes": 10,
+      "text": "Zulu      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172770,
+      "bytes": 10,
+      "text": "Mongol    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172781,
+      "bytes": 10,
+      "text": "Aztec     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172792,
+      "bytes": 10,
+      "text": "Persian   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172803,
+      "bytes": 10,
+      "text": "Muslim    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172814,
+      "bytes": 10,
+      "text": "Hittite   "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172825,
+      "bytes": 11,
+      "text": "Barbarians "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172837,
+      "bytes": 11,
+      "text": "Romans     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172849,
+      "bytes": 11,
+      "text": "Babylonians"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172861,
+      "bytes": 11,
+      "text": "Germans    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172873,
+      "bytes": 11,
+      "text": "Egyptians  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172885,
+      "bytes": 11,
+      "text": "Americans  "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172897,
+      "bytes": 11,
+      "text": "Greeks     "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172909,
+      "bytes": 11,
+      "text": "Mongols    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172921,
+      "bytes": 13,
+      "text": "Attila       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172935,
+      "bytes": 13,
+      "text": "Caesar       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172949,
+      "bytes": 13,
+      "text": "Shaka        "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172963,
+      "bytes": 13,
+      "text": "Genghis Khan "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172977,
+      "bytes": 13,
+      "text": "Montezuma    "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 172991,
+      "bytes": 13,
+      "text": "Xerxes       "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173005,
+      "bytes": 13,
+      "text": "Saladin      "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173019,
+      "bytes": 13,
+      "text": "Suppiluliumas"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173037,
+      "bytes": 7,
+      "text": "Emperor"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173045,
+      "bytes": 5,
+      "text": "King "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173051,
+      "bytes": 7,
+      "text": "Comrade"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173059,
+      "bytes": 9,
+      "text": "President"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173069,
+      "bytes": 9,
+      "text": "President"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173079,
+      "bytes": 8,
+      "text": "misc.exe"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173088,
+      "bytes": 6,
+      "text": "*LOMEM"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173095,
+      "bytes": 9,
+      "text": "torch.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173106,
+      "bytes": 6,
+      "text": "Desert"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173125,
+      "bytes": 6,
+      "text": "Plains"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173144,
+      "bytes": 9,
+      "text": "Grassland"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173162,
+      "bytes": 7,
+      "text": "\nForest"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173182,
+      "bytes": 5,
+      "text": "Hills"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173201,
+      "bytes": 9,
+      "text": "Mountains"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173219,
+      "bytes": 7,
+      "text": "\rTundra"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173239,
+      "bytes": 6,
+      "text": "Arctic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173258,
+      "bytes": 5,
+      "text": "Swamp"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173277,
+      "bytes": 6,
+      "text": "Jungle"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173296,
+      "bytes": 5,
+      "text": "Ocean"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173315,
+      "bytes": 5,
+      "text": "River"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173333,
+      "bytes": 6,
+      "text": "\tOasis"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173353,
+      "bytes": 6,
+      "text": "Horses"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173372,
+      "bytes": 9,
+      "text": "Grassland"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173390,
+      "bytes": 5,
+      "text": "\nGame"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173410,
+      "bytes": 4,
+      "text": "Coal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173429,
+      "bytes": 4,
+      "text": "Gold"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173447,
+      "bytes": 5,
+      "text": "\rGame"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173467,
+      "bytes": 5,
+      "text": "Seals"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173505,
+      "bytes": 4,
+      "text": "Gems"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173524,
+      "bytes": 4,
+      "text": "Fish"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173543,
+      "bytes": 5,
+      "text": "River"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173706,
+      "bytes": 8,
+      "text": "Alphabet"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173728,
+      "bytes": 12,
+      "text": "Code of Laws"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173750,
+      "bytes": 8,
+      "text": "Currency"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173772,
+      "bytes": 13,
+      "text": "Atomic Theory"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173794,
+      "bytes": 9,
+      "text": "Democracy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173816,
+      "bytes": 8,
+      "text": "Monarchy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173838,
+      "bytes": 9,
+      "text": "Astronomy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173859,
+      "bytes": 10,
+      "text": "\tMapMaking"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173882,
+      "bytes": 10,
+      "text": "Navigation"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173904,
+      "bytes": 11,
+      "text": "Mathematics"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173926,
+      "bytes": 8,
+      "text": "Medicine"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173948,
+      "bytes": 7,
+      "text": "Physics"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173970,
+      "bytes": 11,
+      "text": "Engineering"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 173990,
+      "bytes": 12,
+      "text": "!-University"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174014,
+      "bytes": 9,
+      "text": "Magnetism"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174036,
+      "bytes": 11,
+      "text": "Electronics"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174057,
+      "bytes": 8,
+      "text": "6Masonry"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174080,
+      "bytes": 14,
+      "text": "Bronze Working"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174102,
+      "bytes": 12,
+      "text": "Iron Working"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174124,
+      "bytes": 15,
+      "text": "Bridge Building"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174145,
+      "bytes": 10,
+      "text": "-Invention"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174168,
+      "bytes": 9,
+      "text": "Computers"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174190,
+      "bytes": 7,
+      "text": "Writing"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174212,
+      "bytes": 12,
+      "text": "Steam Engine"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174234,
+      "bytes": 5,
+      "text": "Trade"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174256,
+      "bytes": 17,
+      "text": "Ceremonial Burial"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174278,
+      "bytes": 9,
+      "text": "Mysticism"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174300,
+      "bytes": 15,
+      "text": "Nuclear Fission"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174322,
+      "bytes": 10,
+      "text": "Philosophy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174344,
+      "bytes": 8,
+      "text": "Religion"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174366,
+      "bytes": 8,
+      "text": "Literacy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174388,
+      "bytes": 16,
+      "text": "Horseback Riding"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174410,
+      "bytes": 9,
+      "text": "Feudalism"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174432,
+      "bytes": 9,
+      "text": "The Wheel"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174454,
+      "bytes": 9,
+      "text": "Gunpowder"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174476,
+      "bytes": 17,
+      "text": "Industrialization"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174496,
+      "bytes": 11,
+      "text": "15Chemistry"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174518,
+      "bytes": 12,
+      "text": "\r\nCombustion"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174540,
+      "bytes": 8,
+      "text": "78Flight"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174564,
+      "bytes": 15,
+      "text": "Advanced Flight"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174584,
+      "bytes": 14,
+      "text": "&6Space Flight"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174607,
+      "bytes": 16,
+      "text": ".Mass Production"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174628,
+      "bytes": 9,
+      "text": ":/Pottery"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174652,
+      "bytes": 9,
+      "text": "Communism"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174673,
+      "bytes": 13,
+      "text": "#The Republic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174696,
+      "bytes": 12,
+      "text": "Construction"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174718,
+      "bytes": 8,
+      "text": "Rocketry"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174740,
+      "bytes": 15,
+      "text": "The Corporation"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174760,
+      "bytes": 12,
+      "text": "5#Metallurgy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174782,
+      "bytes": 10,
+      "text": "\"\rRailRoad"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174806,
+      "bytes": 13,
+      "text": "Nuclear Power"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174828,
+      "bytes": 17,
+      "text": "Theory of Gravity"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174849,
+      "bytes": 6,
+      "text": "\rSteel"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174870,
+      "bytes": 9,
+      "text": "0#Banking"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174893,
+      "bytes": 12,
+      "text": ",Electricity"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174916,
+      "bytes": 8,
+      "text": "Refining"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174936,
+      "bytes": 12,
+      "text": "$/Explosives"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174958,
+      "bytes": 16,
+      "text": "\"$SuperConductor"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 174980,
+      "bytes": 12,
+      "text": "<)Automobile"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175002,
+      "bytes": 21,
+      "text": "%4Genetic Engineering"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175024,
+      "bytes": 10,
+      "text": "\n/Plastics"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175046,
+      "bytes": 11,
+      "text": "7(Recycling"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175070,
+      "bytes": 8,
+      "text": "Chivalry"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175092,
+      "bytes": 8,
+      "text": "Robotics"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175114,
+      "bytes": 12,
+      "text": "Conscription"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175134,
+      "bytes": 13,
+      "text": ",8Labor Union"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175156,
+      "bytes": 14,
+      "text": ")+Fusion Power"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175268,
+      "bytes": 12,
+      "text": "Future Tech."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175434,
+      "bytes": 4,
+      "text": "NONE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175464,
+      "bytes": 6,
+      "text": "Palace"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175494,
+      "bytes": 8,
+      "text": "Barracks"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175524,
+      "bytes": 7,
+      "text": "Granary"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175554,
+      "bytes": 6,
+      "text": "Temple"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175584,
+      "bytes": 11,
+      "text": "MarketPlace"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175614,
+      "bytes": 7,
+      "text": "Library"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175644,
+      "bytes": 10,
+      "text": "Courthouse"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175674,
+      "bytes": 10,
+      "text": "City Walls"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175704,
+      "bytes": 8,
+      "text": "Aqueduct"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175734,
+      "bytes": 4,
+      "text": "Bank"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175764,
+      "bytes": 9,
+      "text": "Cathedral"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175794,
+      "bytes": 10,
+      "text": "University"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175824,
+      "bytes": 12,
+      "text": "Mass Transit"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175854,
+      "bytes": 9,
+      "text": "Colosseum"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175884,
+      "bytes": 7,
+      "text": "Factory"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175914,
+      "bytes": 10,
+      "text": "Mfg. Plant"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175944,
+      "bytes": 11,
+      "text": "SDI Defense"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 175974,
+      "bytes": 15,
+      "text": "Recycling Cntr."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176004,
+      "bytes": 11,
+      "text": "Power Plant"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176034,
+      "bytes": 11,
+      "text": "Hydro Plant"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176064,
+      "bytes": 13,
+      "text": "Nuclear Plant"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176094,
+      "bytes": 13,
+      "text": "SS Structural"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176124,
+      "bytes": 12,
+      "text": "SS Component"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176154,
+      "bytes": 9,
+      "text": "SS Module"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176184,
+      "bytes": 8,
+      "text": "Pyramids"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176214,
+      "bytes": 15,
+      "text": "Hanging Gardens"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176244,
+      "bytes": 8,
+      "text": "Colossus"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176274,
+      "bytes": 10,
+      "text": "Lighthouse"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176304,
+      "bytes": 13,
+      "text": "Great Library"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176334,
+      "bytes": 6,
+      "text": "Oracle"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176364,
+      "bytes": 10,
+      "text": "Great Wall"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176394,
+      "bytes": 21,
+      "text": "Magellan's Expedition"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176424,
+      "bytes": 21,
+      "text": "Michelangelo's Chapel"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176454,
+      "bytes": 23,
+      "text": "Copernicus' Observatory"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176484,
+      "bytes": 21,
+      "text": "Shakespeare's Theatre"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176514,
+      "bytes": 22,
+      "text": "Isaac Newton's College"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176544,
+      "bytes": 20,
+      "text": "J.S.Bach's Cathedral"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176574,
+      "bytes": 15,
+      "text": "Darwin's Voyage"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176604,
+      "bytes": 10,
+      "text": "Hoover Dam"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176634,
+      "bytes": 16,
+      "text": "Women's Suffrage"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176664,
+      "bytes": 17,
+      "text": "Manhattan Project"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176694,
+      "bytes": 14,
+      "text": "United Nations"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176724,
+      "bytes": 14,
+      "text": "Apollo Program"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176754,
+      "bytes": 12,
+      "text": "SETI Program"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176784,
+      "bytes": 15,
+      "text": "Cure for Cancer"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176858,
+      "bytes": 8,
+      "text": "Settlers"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176892,
+      "bytes": 7,
+      "text": "Militia"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176926,
+      "bytes": 7,
+      "text": "Phalanx"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176960,
+      "bytes": 6,
+      "text": "Legion"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 176994,
+      "bytes": 10,
+      "text": "Musketeers"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177028,
+      "bytes": 8,
+      "text": "Riflemen"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177062,
+      "bytes": 7,
+      "text": "Cavalry"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177096,
+      "bytes": 7,
+      "text": "Knights"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177130,
+      "bytes": 8,
+      "text": "Catapult"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177164,
+      "bytes": 6,
+      "text": "Cannon"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177198,
+      "bytes": 7,
+      "text": "Chariot"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177232,
+      "bytes": 5,
+      "text": "Armor"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177266,
+      "bytes": 10,
+      "text": "Mech. Inf."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177300,
+      "bytes": 9,
+      "text": "Artillery"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177334,
+      "bytes": 7,
+      "text": "Fighter"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177368,
+      "bytes": 6,
+      "text": "Bomber"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177402,
+      "bytes": 7,
+      "text": "Trireme"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177436,
+      "bytes": 4,
+      "text": "Sail"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177470,
+      "bytes": 7,
+      "text": "Frigate"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177504,
+      "bytes": 8,
+      "text": "Ironclad"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177538,
+      "bytes": 7,
+      "text": "Cruiser"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177572,
+      "bytes": 10,
+      "text": "Battleship"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177606,
+      "bytes": 9,
+      "text": "Submarine"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177640,
+      "bytes": 7,
+      "text": "Carrier"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177674,
+      "bytes": 9,
+      "text": "Transport"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177708,
+      "bytes": 7,
+      "text": "Nuclear"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177742,
+      "bytes": 8,
+      "text": "Diplomat"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177776,
+      "bytes": 7,
+      "text": "Caravan"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177868,
+      "bytes": 6,
+      "text": "Caesar"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177900,
+      "bytes": 5,
+      "text": "Roman"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177926,
+      "bytes": 9,
+      "text": "Hammurabi"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177958,
+      "bytes": 10,
+      "text": "Babylonian"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 177984,
+      "bytes": 9,
+      "text": "Frederick"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178000,
+      "bytes": 7,
+      "text": "Germans"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178016,
+      "bytes": 6,
+      "text": "German"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178042,
+      "bytes": 8,
+      "text": "Ramesses"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178074,
+      "bytes": 8,
+      "text": "Egyptian"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178100,
+      "bytes": 11,
+      "text": "Abe Lincoln"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178132,
+      "bytes": 8,
+      "text": "American"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178158,
+      "bytes": 9,
+      "text": "Alexander"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178190,
+      "bytes": 5,
+      "text": "Greek"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178216,
+      "bytes": 8,
+      "text": "M.Gandhi"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178248,
+      "bytes": 6,
+      "text": "Indian"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178332,
+      "bytes": 6,
+      "text": "Stalin"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178364,
+      "bytes": 7,
+      "text": "Russian"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178390,
+      "bytes": 5,
+      "text": "Shaka"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178422,
+      "bytes": 4,
+      "text": "Zulu"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178448,
+      "bytes": 8,
+      "text": "Napoleon"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178464,
+      "bytes": 6,
+      "text": "French"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178480,
+      "bytes": 6,
+      "text": "French"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178506,
+      "bytes": 9,
+      "text": "Montezuma"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178538,
+      "bytes": 5,
+      "text": "Aztec"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178564,
+      "bytes": 12,
+      "text": "Mao Tse Tung"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178580,
+      "bytes": 7,
+      "text": "Chinese"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178596,
+      "bytes": 7,
+      "text": "Chinese"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178622,
+      "bytes": 11,
+      "text": "Elizabeth I"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178638,
+      "bytes": 7,
+      "text": "English"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178654,
+      "bytes": 7,
+      "text": "English"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178680,
+      "bytes": 12,
+      "text": "Genghis Khan"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 178712,
+      "bytes": 6,
+      "text": "Mongol"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179154,
+      "bytes": 12,
+      "text": "mgraphic.exe"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179168,
+      "bytes": 10,
+      "text": "nsound.cvl"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179184,
+      "bytes": 7,
+      "text": "civ.exe"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179192,
+      "bytes": 10,
+      "text": "docker.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179203,
+      "bytes": 10,
+      "text": "govt0a.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179214,
+      "bytes": 10,
+      "text": "blurb0.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179225,
+      "bytes": 10,
+      "text": "king00.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179236,
+      "bytes": 10,
+      "text": "king08.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179247,
+      "bytes": 8,
+      "text": "fonts.cv"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179256,
+      "bytes": 10,
+      "text": "birth2.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179267,
+      "bytes": 19,
+      "text": "Please insert Disk "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179287,
+      "bytes": 38,
+      "text": ".\n \n    Press Return\n    to continue.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179346,
+      "bytes": 80,
+      "text": " Start a New Game\n Load a Saved Game\n EARTH\n Customize World\n View Hall of Fame\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179427,
+      "bytes": 9,
+      "text": "sp299.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179437,
+      "bytes": 10,
+      "text": "custom.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179448,
+      "bytes": 33,
+      "text": "LAND MASS:\n Small\n Normal\n Large\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179482,
+      "bytes": 4,
+      "text": "Land"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179487,
+      "bytes": 36,
+      "text": "TEMPERATURE:\n Cool\n Temperate\n Warm\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179524,
+      "bytes": 11,
+      "text": "Temperature"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179536,
+      "bytes": 28,
+      "text": "CLIMATE:\n Arid\n Normal\n Wet\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179565,
+      "bytes": 7,
+      "text": "Climate"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179573,
+      "bytes": 56,
+      "text": "AGE:\n 3 billion years\n 4 billion years\n 5 billion years\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179634,
+      "bytes": 9,
+      "text": "sp299.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179644,
+      "bytes": 9,
+      "text": "sp257.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179654,
+      "bytes": 9,
+      "text": "diffs.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179674,
+      "bytes": 6,
+      "text": "*TAXES"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179683,
+      "bytes": 31,
+      "text": "\nplans retirement\nin 20 years.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179715,
+      "bytes": 18,
+      "text": "*** GAME OVER ***\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179734,
+      "bytes": 51,
+      "text": "Your civilization\nhas conquered\nthe entire planet!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179786,
+      "bytes": 38,
+      "text": " spaceship\narrives at Alpha Centauri.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179825,
+      "bytes": 46,
+      "text": " dynasty\nends after glorious\n6000 year reign!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179872,
+      "bytes": 5,
+      "text": "*FAME"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179880,
+      "bytes": 12,
+      "text": "adscreen.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179893,
+      "bytes": 12,
+      "text": "adscreen.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179906,
+      "bytes": 19,
+      "text": "Travellers report:\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179926,
+      "bytes": 24,
+      "text": "Guerrilla uprising\nnear "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179951,
+      "bytes": 19,
+      "text": "Native unrest\nnear "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 179971,
+      "bytes": 24,
+      "text": "Barbarian uprising\nnear "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180007,
+      "bytes": 5,
+      "text": "RDERS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180015,
+      "bytes": 7,
+      "text": "DVISORS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180025,
+      "bytes": 4,
+      "text": "ORLD"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180032,
+      "bytes": 10,
+      "text": "IVILOPEDIA"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180053,
+      "bytes": 30,
+      "text": "The population of the\nfertile "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180084,
+      "bytes": 20,
+      "text": " empire now\nexceeds "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180108,
+      "bytes": 17,
+      "text": "00,000 citizens.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180136,
+      "bytes": 66,
+      "text": "Scientists alarmed by\nrising temperatures.\nGlobal Warming feared!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180206,
+      "bytes": 9,
+      "text": ")\nbuilds "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180219,
+      "bytes": 10,
+      "text": "back0a.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180230,
+      "bytes": 9,
+      "text": "sp256.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180240,
+      "bytes": 6,
+      "text": "*HELP1"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180247,
+      "bytes": 6,
+      "text": "*HELP2"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180254,
+      "bytes": 10,
+      "text": "*FIRSTMOVE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180265,
+      "bytes": 9,
+      "text": "cback.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180275,
+      "bytes": 8,
+      "text": "*PILLAGE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180284,
+      "bytes": 9,
+      "text": "*SETTLERS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180294,
+      "bytes": 9,
+      "text": "*SETTLERS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180304,
+      "bytes": 9,
+      "text": "*SETTLERS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180314,
+      "bytes": 6,
+      "text": "*NOIRR"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180321,
+      "bytes": 8,
+      "text": "*NOWATER"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180330,
+      "bytes": 9,
+      "text": "*SETTLERS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180340,
+      "bytes": 7,
+      "text": "*NOMINE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180348,
+      "bytes": 9,
+      "text": "*SETTLERS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180358,
+      "bytes": 8,
+      "text": "*ADDCITY"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180367,
+      "bytes": 4,
+      "text": "*ZOC"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180372,
+      "bytes": 46,
+      "text": "Will you?\n Keep moving\n Establish trade route\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180419,
+      "bytes": 20,
+      "text": " Help build WONDER.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180440,
+      "bytes": 7,
+      "text": "*AMPHIB"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180448,
+      "bytes": 8,
+      "text": "*FIGHTER"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180457,
+      "bytes": 10,
+      "text": "Attack at\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180468,
+      "bytes": 29,
+      "text": "/3 strength?\n Cancel\n Attack\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180498,
+      "bytes": 7,
+      "text": "*OCCUPY"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180506,
+      "bytes": 4,
+      "text": "*REV"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180511,
+      "bytes": 4,
+      "text": "The "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180516,
+      "bytes": 42,
+      "text": " are\nrevolting! Citizens\ndemand new govt.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180559,
+      "bytes": 22,
+      "text": "Select new Tax rate:\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180582,
+      "bytes": 8,
+      "text": "% Tax, ("
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180591,
+      "bytes": 12,
+      "text": "% Science)\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180604,
+      "bytes": 27,
+      "text": "Select new Luxuries rate:\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180632,
+      "bytes": 13,
+      "text": "% Luxuries, ("
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180646,
+      "bytes": 12,
+      "text": "% Science)\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180659,
+      "bytes": 20,
+      "text": "Leaders randomized.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180680,
+      "bytes": 7,
+      "text": "Sounds "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180692,
+      "bytes": 4,
+      "text": "OFF\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180697,
+      "bytes": 6,
+      "text": "*HELP1"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180704,
+      "bytes": 6,
+      "text": "*HELP2"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180711,
+      "bytes": 56,
+      "text": "Are you sure you\nwant to Quit?\n Keep Playing\n Yes, Quit\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180768,
+      "bytes": 5,
+      "text": "*FUEL"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180774,
+      "bytes": 8,
+      "text": "*TRIREME"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180783,
+      "bytes": 11,
+      "text": "End of Turn"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180795,
+      "bytes": 11,
+      "text": "Press Enter"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180807,
+      "bytes": 11,
+      "text": "to continue"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180819,
+      "bytes": 7,
+      "text": "Veteran"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180827,
+      "bytes": 7,
+      "text": "Moves: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180845,
+      "bytes": 10,
+      "text": "(RailRoad)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180856,
+      "bytes": 6,
+      "text": "(Road)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180863,
+      "bytes": 12,
+      "text": "(Irrigation)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180876,
+      "bytes": 8,
+      "text": "(Mining)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180885,
+      "bytes": 11,
+      "text": "(Pollution)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180902,
+      "bytes": 11,
+      "text": "End of Turn"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180914,
+      "bytes": 11,
+      "text": "End of Turn"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180926,
+      "bytes": 11,
+      "text": "*FIRSTUNIT1"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180938,
+      "bytes": 11,
+      "text": "*FIRSTUNIT2"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180950,
+      "bytes": 5,
+      "text": "*UMAX"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180956,
+      "bytes": 39,
+      "text": "You have discovered\nan advanced tribe.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 180996,
+      "bytes": 47,
+      "text": "You have discovered\nscrolls of ancient wisdom.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181044,
+      "bytes": 54,
+      "text": "You have discovered\nvaluable metal deposits\nworth 50$\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181099,
+      "bytes": 42,
+      "text": "You have unleashed\na horde of barbarians!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181142,
+      "bytes": 61,
+      "text": "You have discovered\na friendly tribe of\nskilled mercenaries.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181210,
+      "bytes": 23,
+      "text": "What shall we build in "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181238,
+      "bytes": 6,
+      "text": ", ADM:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181263,
+      "bytes": 8,
+      "text": "more...\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181272,
+      "bytes": 8,
+      "text": "more...\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181281,
+      "bytes": 18,
+      "text": "Military Advisor:\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181300,
+      "bytes": 11,
+      "text": "produce.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181312,
+      "bytes": 18,
+      "text": "Domestic Advisor:\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181331,
+      "bytes": 11,
+      "text": "produce.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181346,
+      "bytes": 6,
+      "text": " turns"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181353,
+      "bytes": 5,
+      "text": " turn"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181359,
+      "bytes": 12,
+      "text": "discovr1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181372,
+      "bytes": 11,
+      "text": " scientists"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181384,
+      "bytes": 9,
+      "text": " wise men"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181394,
+      "bytes": 24,
+      "text": "\ndiscover the secret\nof "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181424,
+      "bytes": 11,
+      "text": "iconpg1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181436,
+      "bytes": 4,
+      "text": ".pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181441,
+      "bytes": 11,
+      "text": "iconpg1.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181453,
+      "bytes": 9,
+      "text": "*FIRSTCIV"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181463,
+      "bytes": 40,
+      "text": "Science Advisor:\nI recommend we\ndevelop "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181507,
+      "bytes": 18,
+      "text": "So we can build:\n-"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181532,
+      "bytes": 27,
+      "text": "Which discovery should our\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181560,
+      "bytes": 10,
+      "text": "scientists"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181571,
+      "bytes": 8,
+      "text": "wise men"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181580,
+      "bytes": 33,
+      "text": " be pursuing, sire?\nPick one...\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181617,
+      "bytes": 19,
+      "text": " Future Technology "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181639,
+      "bytes": 9,
+      "text": " develop\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181649,
+      "bytes": 9,
+      "text": " acquire\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181659,
+      "bytes": 10,
+      "text": " from\nthe "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181670,
+      "bytes": 13,
+      "text": "Great Library"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181694,
+      "bytes": 5,
+      "text": "*GAPE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181700,
+      "bytes": 9,
+      "text": "*MONARCHY"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181710,
+      "bytes": 38,
+      "text": " agree to\nan exchange of ambassadors.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181749,
+      "bytes": 15,
+      "text": "Development of "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181765,
+      "bytes": 35,
+      "text": "\nmakes existing Barracks\nobsolete.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181801,
+      "bytes": 23,
+      "text": " cancels\nthe effect of\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181916,
+      "bytes": 6,
+      "text": " (Pop:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181925,
+      "bytes": 26,
+      "text": "Food storage exhausted\nin "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181952,
+      "bytes": 17,
+      "text": "!\nSettlers lost.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181970,
+      "bytes": 17,
+      "text": "!\nFamine feared.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 181988,
+      "bytes": 42,
+      "text": " requires an AQUEDUCT\nfor further growth.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182031,
+      "bytes": 23,
+      "text": "Population decrease\nin "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182058,
+      "bytes": 8,
+      "text": " builds "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182070,
+      "bytes": 43,
+      "text": "Sensors report a\nNUCLEAR WEAPONS test\nnear "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182117,
+      "bytes": 8,
+      "text": " builds\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182129,
+      "bytes": 18,
+      "text": "Diplomats report:\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182148,
+      "bytes": 18,
+      "text": " capital\nmoved to "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182170,
+      "bytes": 4,
+      "text": "INFO"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182175,
+      "bytes": 5,
+      "text": "HAPPY"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182185,
+      "bytes": 4,
+      "text": "VIEW"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182190,
+      "bytes": 7,
+      "text": "WONDERS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182198,
+      "bytes": 15,
+      "text": " can't support\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182214,
+      "bytes": 19,
+      "text": ".\n Unit Disbanded.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182234,
+      "bytes": 4,
+      "text": "MORE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182239,
+      "bytes": 5,
+      "text": "AUTO."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182245,
+      "bytes": 6,
+      "text": "CHANGE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182256,
+      "bytes": 12,
+      "text": "Food Storage"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182269,
+      "bytes": 14,
+      "text": "City Resources"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182290,
+      "bytes": 4,
+      "text": "EXIT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182295,
+      "bytes": 17,
+      "text": "Cost to complete\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182317,
+      "bytes": 12,
+      "text": "\nTreasury: $"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182332,
+      "bytes": 15,
+      "text": "CIVIL DISORDER\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182348,
+      "bytes": 9,
+      "text": " Yes\n No\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182358,
+      "bytes": 25,
+      "text": "Do you want to sell\nyour "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182384,
+      "bytes": 5,
+      "text": " for "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182390,
+      "bytes": 14,
+      "text": "$?\n No.\n Yes.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182405,
+      "bytes": 18,
+      "text": "Civil Disorder in\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182424,
+      "bytes": 24,
+      "text": "! Mayor\nflees in panic.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182449,
+      "bytes": 9,
+      "text": "*DISORDER"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182459,
+      "bytes": 25,
+      "text": "Discontented citizens of\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182485,
+      "bytes": 31,
+      "text": " revolt:\nGovernment Collapses!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182517,
+      "bytes": 18,
+      "text": "Order restored\nin "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182539,
+      "bytes": 13,
+      "text": "'We love the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182553,
+      "bytes": 20,
+      "text": "'\nday celebrated in\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182577,
+      "bytes": 13,
+      "text": "'We love the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182591,
+      "bytes": 26,
+      "text": "'\ncelebration canceled\nin "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182621,
+      "bytes": 15,
+      "text": "Pollution near "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182640,
+      "bytes": 23,
+      "text": "Nuclear Catastrophe\nin "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182664,
+      "bytes": 24,
+      "text": "!\nContamination feared!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182689,
+      "bytes": 16,
+      "text": "\ncan't maintain\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182718,
+      "bytes": 11,
+      "text": " spaceship\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182730,
+      "bytes": 18,
+      "text": "returns to Earth.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182749,
+      "bytes": 24,
+      "text": "construction cancelled.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182774,
+      "bytes": 9,
+      "text": " capture\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182787,
+      "bytes": 24,
+      "text": " gold\npieces plundered.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182812,
+      "bytes": 14,
+      "text": "Spies report:\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182827,
+      "bytes": 13,
+      "text": " capture\nthe "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182841,
+      "bytes": 13,
+      "text": " destroy\nthe "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182855,
+      "bytes": 9,
+      "text": " city\nof "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182870,
+      "bytes": 15,
+      "text": "Select one...\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182889,
+      "bytes": 6,
+      "text": " take\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182899,
+      "bytes": 4,
+      "text": "NONE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182904,
+      "bytes": 14,
+      "text": " caravan from "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182919,
+      "bytes": 12,
+      "text": "\narrives in "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182932,
+      "bytes": 35,
+      "text": "\nTrade route established\nRevenue: $"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182972,
+      "bytes": 20,
+      "text": "The war between\nthe "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 182993,
+      "bytes": 9,
+      "text": " and the\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183003,
+      "bytes": 12,
+      "text": " has ended.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183016,
+      "bytes": 7,
+      "text": "*HELPME"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183024,
+      "bytes": 10,
+      "text": "extend our"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183035,
+      "bytes": 10,
+      "text": "agree to a"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183046,
+      "bytes": 8,
+      "text": "*CRUSADE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183055,
+      "bytes": 30,
+      "text": "Select type of\nGovernment...\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183089,
+      "bytes": 23,
+      "text": " government\nchanged to "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183116,
+      "bytes": 4,
+      "text": "The "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183121,
+      "bytes": 33,
+      "text": " government\nhas been overthrown!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183155,
+      "bytes": 5,
+      "text": " and\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183161,
+      "bytes": 22,
+      "text": " sign\na peace treaty.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183184,
+      "bytes": 5,
+      "text": " and\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183190,
+      "bytes": 22,
+      "text": " cancel\npeace treaty.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183213,
+      "bytes": 28,
+      "text": " declare\nwar on each other.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183248,
+      "bytes": 35,
+      "text": "Barbarian raiding party\nlands near "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183284,
+      "bytes": 24,
+      "text": "!\nCitizens are alarmed.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183310,
+      "bytes": 16,
+      "text": "Sneak attack by\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183327,
+      "bytes": 9,
+      "text": " forces!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183337,
+      "bytes": 26,
+      "text": " cancel\npeace treaty\nwith "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183367,
+      "bytes": 7,
+      "text": "*LEADER"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183375,
+      "bytes": 18,
+      "text": " units destroyed.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183394,
+      "bytes": 39,
+      "text": "We have signed a\npeace treaty with\nthe "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183434,
+      "bytes": 33,
+      "text": "!\n Cancel action.\n Break treaty.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183468,
+      "bytes": 42,
+      "text": "Overruled by\nthe Senate.\nAction canceled.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183511,
+      "bytes": 22,
+      "text": " use\nnuclear weapons!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183534,
+      "bytes": 13,
+      "text": "SDI protects "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183590,
+      "bytes": 13,
+      "text": "CityAt Error\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183604,
+      "bytes": 91,
+      "text": " Tax Rate\n Luxuries Rate\n FindCity\n Options\n Save Game\n REVOLUTION!\n \n Retire\n QUIT to DOS\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183696,
+      "bytes": 13,
+      "text": " View Replay\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183710,
+      "bytes": 106,
+      "text": "Options:\n Instant Advice\n AutoSave\n End of Turn\n Animations\n Sound\n Enemy Moves\n Civilopedia Text\n Palace\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183829,
+      "bytes": 6,
+      "text": "space\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183909,
+      "bytes": 17,
+      "text": " Build Irrigation"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183927,
+      "bytes": 11,
+      "text": " Change to "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183944,
+      "bytes": 12,
+      "text": " Build Mines"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 183957,
+      "bytes": 11,
+      "text": " Change to "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184049,
+      "bytes": 8,
+      "text": "s\n GoTo\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184118,
+      "bytes": 91,
+      "text": " City Status (F1)\n Military Advisor (F2)\n Intelligence Advisor (F3)\n Attitude Advisor (F4)\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184210,
+      "bytes": 42,
+      "text": " Trade Advisor (F5)\n Science Advisor (F6)\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184253,
+      "bytes": 71,
+      "text": " Wonders of the World (F7)\n Top 5 Cities (F8)\n Civilization Score (F9)\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184325,
+      "bytes": 43,
+      "text": " World Map (F10)\n Demographics\n SpaceShips\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184369,
+      "bytes": 83,
+      "text": " Complete\n Civilization Advances\n City Improvements\n Military Units\n Terrain Types\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184453,
+      "bytes": 15,
+      "text": " Miscellaneous\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184470,
+      "bytes": 5,
+      "text": "Spies"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184476,
+      "bytes": 9,
+      "text": "Diplomats"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184486,
+      "bytes": 9,
+      "text": "Travelers"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184496,
+      "bytes": 17,
+      "text": "Defense Minister:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184514,
+      "bytes": 17,
+      "text": "Domestic Advisor:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184532,
+      "bytes": 17,
+      "text": "Foreign Minister:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184550,
+      "bytes": 16,
+      "text": "Science Advisor:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184591,
+      "bytes": 13,
+      "text": "/$/6/ report:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184605,
+      "bytes": 16,
+      "text": "(HELP AVAILABLE)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184636,
+      "bytes": 8,
+      "text": "MEM.ERR:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184647,
+      "bytes": 4,
+      "text": "Mem:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184700,
+      "bytes": 5,
+      "text": "$THEM"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184706,
+      "bytes": 6,
+      "text": "$BUCKS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184713,
+      "bytes": 6,
+      "text": "$RPLC1"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184720,
+      "bytes": 6,
+      "text": "$RPLC2"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184837,
+      "bytes": 8,
+      "text": "king.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184861,
+      "bytes": 22,
+      "text": "0)0?0) VGA (256 color)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184884,
+      "bytes": 18,
+      "text": ") MCGA (256 color)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184903,
+      "bytes": 16,
+      "text": ") EGA (16 color)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184920,
+      "bytes": 23,
+      "text": ") Tandy 1000 (16 color)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184944,
+      "bytes": 18,
+      "text": ") No sounds please"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184963,
+      "bytes": 12,
+      "text": ") IBM sounds"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184976,
+      "bytes": 14,
+      "text": ") Tandy sounds"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 184991,
+      "bytes": 21,
+      "text": ") AdLib/Sound Blaster"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185013,
+      "bytes": 25,
+      "text": ") Roland MT-32 MIDI board"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185039,
+      "bytes": 21,
+      "text": ") Custom sound driver"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185150,
+      "bytes": 9,
+      "text": "intro.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185187,
+      "bytes": 21,
+      "text": "1. Mouse and Keyboard"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185209,
+      "bytes": 16,
+      "text": "2. Keyboard only"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185245,
+      "bytes": 21,
+      "text": "1NITARXMMET51fonts.cv"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185270,
+      "bytes": 20,
+      "text": "One Moment Please..."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185291,
+      "bytes": 21,
+      "text": "Please insert Disk 1."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185313,
+      "bytes": 8,
+      "text": "fonts.cv"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185322,
+      "bytes": 8,
+      "text": "logo.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185331,
+      "bytes": 10,
+      "text": "birth0.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185342,
+      "bytes": 10,
+      "text": "birth1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185353,
+      "bytes": 8,
+      "text": "logo.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185365,
+      "bytes": 11,
+      "text": "credits.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185400,
+      "bytes": 11,
+      "text": "planet2.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185412,
+      "bytes": 11,
+      "text": "planet1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185426,
+      "bytes": 6,
+      "text": "*SPACE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185433,
+      "bytes": 7,
+      "text": "*SPACE2"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185441,
+      "bytes": 8,
+      "text": "king.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185450,
+      "bytes": 11,
+      "text": "spacest.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185462,
+      "bytes": 11,
+      "text": "spacest.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185474,
+      "bytes": 11,
+      "text": "sprites.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185486,
+      "bytes": 8,
+      "text": "arch.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185495,
+      "bytes": 10,
+      "text": "Irrigation"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185506,
+      "bytes": 5,
+      "text": "*ARCH"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185512,
+      "bytes": 8,
+      "text": "king.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185521,
+      "bytes": 7,
+      "text": "Village"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185529,
+      "bytes": 8,
+      "text": "Menu Bar"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185538,
+      "bytes": 10,
+      "text": "Map Window"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185549,
+      "bytes": 11,
+      "text": "Active Unit"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185570,
+      "bytes": 5,
+      "text": "Chief"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185576,
+      "bytes": 4,
+      "text": "Lord"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185581,
+      "bytes": 6,
+      "text": "Prince"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185588,
+      "bytes": 4,
+      "text": "King"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185593,
+      "bytes": 7,
+      "text": "Emperor"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185602,
+      "bytes": 18,
+      "text": "2383=3D3I3fame.dta"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185621,
+      "bytes": 8,
+      "text": "fame.dta"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185630,
+      "bytes": 12,
+      "text": "CIVILIZATION"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185643,
+      "bytes": 12,
+      "text": "HALL OF FAME"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185667,
+      "bytes": 8,
+      "text": " of the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185691,
+      "bytes": 12,
+      "text": "Population: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185704,
+      "bytes": 9,
+      "text": ", Score: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185714,
+      "bytes": 11,
+      "text": " (Chieftan)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185726,
+      "bytes": 10,
+      "text": " (Warlord)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185737,
+      "bytes": 9,
+      "text": " (Prince)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185747,
+      "bytes": 7,
+      "text": " (King)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185755,
+      "bytes": 10,
+      "text": " (Emperor)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185766,
+      "bytes": 29,
+      "text": "    --- CIVILIZATION RATING: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185804,
+      "bytes": 4,
+      "text": "lear"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185811,
+      "bytes": 14,
+      "text": "% exceeds even"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185830,
+      "bytes": 32,
+      "text": "The Top Five Cities in the World"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185874,
+      "bytes": 8,
+      "text": "help.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185883,
+      "bytes": 10,
+      "text": "*BUILDCITY"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185894,
+      "bytes": 7,
+      "text": "*MINING"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185902,
+      "bytes": 9,
+      "text": "*IRRIGATE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185912,
+      "bytes": 5,
+      "text": "*ROAD"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185918,
+      "bytes": 8,
+      "text": "help.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185927,
+      "bytes": 25,
+      "text": "--- Civilization Note ---"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185953,
+      "bytes": 9,
+      "text": "error.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185963,
+      "bytes": 25,
+      "text": "--- Civilization Note ---"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 185990,
+      "bytes": 84,
+      "text": "Difficulty Level...\n Chieftain (easiest)\n Warlord\n Prince\n King\n Emperor (toughest)\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186075,
+      "bytes": 25,
+      "text": "Level of Competition...\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186101,
+      "bytes": 16,
+      "text": " Civilizations\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186118,
+      "bytes": 20,
+      "text": "Pick your tribe...\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186147,
+      "bytes": 5,
+      "text": "*INIT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186158,
+      "bytes": 11,
+      "text": "and Roads.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186204,
+      "bytes": 27,
+      "text": "\ncivilization\ndestroyed\nby "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186235,
+      "bytes": 22,
+      "text": "Nearest civilization: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186258,
+      "bytes": 5,
+      "text": "close"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186264,
+      "bytes": 8,
+      "text": "moderate"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186273,
+      "bytes": 8,
+      "text": "far away"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186282,
+      "bytes": 8,
+      "text": "isolated"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186291,
+      "bytes": 8,
+      "text": "Coastal "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186300,
+      "bytes": 7,
+      "text": "Inland "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186308,
+      "bytes": 18,
+      "text": "river valley on a "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186327,
+      "bytes": 16,
+      "text": "grasslands on a "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186344,
+      "bytes": 12,
+      "text": "plains on a "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186357,
+      "bytes": 13,
+      "text": "small island."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186371,
+      "bytes": 13,
+      "text": "large island."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186385,
+      "bytes": 16,
+      "text": "small continent."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186402,
+      "bytes": 17,
+      "text": "medium continent."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186420,
+      "bytes": 16,
+      "text": "large continent."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186437,
+      "bytes": 8,
+      "text": "Skills: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186446,
+      "bytes": 9,
+      "text": "Settlers+"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186458,
+      "bytes": 4,
+      "text": "NONE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186463,
+      "bytes": 9,
+      "text": "sp299.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186473,
+      "bytes": 10,
+      "text": "ter257.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186484,
+      "bytes": 11,
+      "text": "sprites.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186496,
+      "bytes": 9,
+      "text": "sp257.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186506,
+      "bytes": 9,
+      "text": "sp256.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186516,
+      "bytes": 10,
+      "text": "govt0a.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186527,
+      "bytes": 23,
+      "text": " government\nchanged to "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186554,
+      "bytes": 12,
+      "text": "New Cabinet:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186568,
+      "bytes": 7,
+      "text": "Empress"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186576,
+      "bytes": 5,
+      "text": "Queen"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186582,
+      "bytes": 9,
+      "text": "*EXCHANGE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186592,
+      "bytes": 6,
+      "text": "demand"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186599,
+      "bytes": 7,
+      "text": "request"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186607,
+      "bytes": 7,
+      "text": "*CANCEL"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186615,
+      "bytes": 8,
+      "text": "*TRIBUTE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186624,
+      "bytes": 8,
+      "text": "*TAKECIV"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186633,
+      "bytes": 8,
+      "text": "*PROVOKE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186642,
+      "bytes": 8,
+      "text": "*PROVOKE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186651,
+      "bytes": 7,
+      "text": "*REJECT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186659,
+      "bytes": 4,
+      "text": "*RID"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186664,
+      "bytes": 4,
+      "text": "*RID"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186669,
+      "bytes": 6,
+      "text": "*PEACE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186676,
+      "bytes": 48,
+      "text": "You are overruled by the Senate.\nTreaty signed.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186725,
+      "bytes": 8,
+      "text": "*GIVECIV"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186734,
+      "bytes": 9,
+      "text": "*GIVECASH"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186744,
+      "bytes": 7,
+      "text": "*GROVEL"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186752,
+      "bytes": 9,
+      "text": "*MOBILIZE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186762,
+      "bytes": 9,
+      "text": "*ATTITUDE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186772,
+      "bytes": 33,
+      "text": "We welcome the friendship of the\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186806,
+      "bytes": 51,
+      "text": " people and their most\nwise and munificent leader:\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186863,
+      "bytes": 7,
+      "text": "*THREAT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186871,
+      "bytes": 9,
+      "text": "*GIVEMORE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186881,
+      "bytes": 8,
+      "text": "*PROVOKE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186890,
+      "bytes": 31,
+      "text": "We ignore your feeble threats.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186922,
+      "bytes": 27,
+      "text": "You must attack the evil:\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186953,
+      "bytes": 10,
+      "text": "*NOCONTACT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186964,
+      "bytes": 6,
+      "text": "*ATWAR"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186971,
+      "bytes": 10,
+      "text": "*MERCENARY"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 186982,
+      "bytes": 20,
+      "text": " declare war\non the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187006,
+      "bytes": 12,
+      "text": "*UNFORTUNATE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187019,
+      "bytes": 7,
+      "text": "*SCHISM"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187048,
+      "bytes": 21,
+      "text": "An emissary from the\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187070,
+      "bytes": 27,
+      "text": " wishes to\nspeak with you.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187098,
+      "bytes": 33,
+      "text": "Will you receive him?\n Yes.\n No.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187132,
+      "bytes": 20,
+      "text": " Check Intelligence\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187153,
+      "bytes": 54,
+      "text": "O most untrustworthy leader of the\ninfidels, hear now "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187208,
+      "bytes": 15,
+      "text": "Greetings from "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187224,
+      "bytes": 17,
+      "text": "the most exalted\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187247,
+      "bytes": 12,
+      "text": ", ruler\nand "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187262,
+      "bytes": 14,
+      "text": "our most wise\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187282,
+      "bytes": 30,
+      "text": "he who makes mortals\ntremble: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187315,
+      "bytes": 7,
+      "text": "of the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187328,
+      "bytes": 43,
+      "text": "Our words are backed\nwith NUCLEAR WEAPONS!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187372,
+      "bytes": 7,
+      "text": "*TREATY"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187437,
+      "bytes": 8,
+      "text": " of the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187448,
+      "bytes": 10,
+      "text": "govt0a.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187459,
+      "bytes": 10,
+      "text": "king00.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187470,
+      "bytes": 4,
+      "text": "king"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187475,
+      "bytes": 10,
+      "text": "govt0a.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187494,
+      "bytes": 10,
+      "text": "back0a.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187509,
+      "bytes": 10,
+      "text": "king00.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187520,
+      "bytes": 7,
+      "text": "map.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187528,
+      "bytes": 21,
+      "text": "BUILDING NEW WORLD..."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187553,
+      "bytes": 9,
+      "text": "story.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187571,
+      "bytes": 10,
+      "text": "birth0.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187594,
+      "bytes": 56,
+      "text": "Global temperature\nrises! Icecaps melt.\nSevere Drought.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187652,
+      "bytes": 13,
+      "text": "Veteran Units"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187666,
+      "bytes": 7,
+      "text": "Fortify"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187674,
+      "bytes": 10,
+      "text": "Irrigation"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187685,
+      "bytes": 6,
+      "text": "Mining"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187692,
+      "bytes": 5,
+      "text": "Roads"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187698,
+      "bytes": 9,
+      "text": "RailRoads"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187708,
+      "bytes": 7,
+      "text": "Anarchy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187716,
+      "bytes": 9,
+      "text": "Despotism"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187726,
+      "bytes": 8,
+      "text": "Monarchy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187735,
+      "bytes": 9,
+      "text": "Communism"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187745,
+      "bytes": 8,
+      "text": "Republic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187754,
+      "bytes": 9,
+      "text": "Democracy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187764,
+      "bytes": 8,
+      "text": "Fortress"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187773,
+      "bytes": 7,
+      "text": "Pillage"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187781,
+      "bytes": 7,
+      "text": "Disband"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187789,
+      "bytes": 9,
+      "text": "Pollution"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187799,
+      "bytes": 6,
+      "text": "Sentry"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187806,
+      "bytes": 8,
+      "text": "Luxuries"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187815,
+      "bytes": 5,
+      "text": "Taxes"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187821,
+      "bytes": 7,
+      "text": "Science"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187829,
+      "bytes": 12,
+      "text": "Trade Routes"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187888,
+      "bytes": 29,
+      "text": "ENCYCLOPAEDIA of CIVILIZATION"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187918,
+      "bytes": 29,
+      "text": "ENCYCLOPAEDIA of CIVILIZATION"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187948,
+      "bytes": 4,
+      "text": "EXIT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187953,
+      "bytes": 4,
+      "text": "MORE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187962,
+      "bytes": 11,
+      "text": "iconpg1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187974,
+      "bytes": 11,
+      "text": "iconpg1.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 187986,
+      "bytes": 20,
+      "text": "Civilization Advance"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188007,
+      "bytes": 12,
+      "text": "citypix2.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188020,
+      "bytes": 8,
+      "text": "hill.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188029,
+      "bytes": 16,
+      "text": "City Improvement"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188046,
+      "bytes": 19,
+      "text": "Wonder of the World"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188066,
+      "bytes": 11,
+      "text": "iconpga.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188078,
+      "bytes": 11,
+      "text": "iconpga.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188090,
+      "bytes": 13,
+      "text": "Military Unit"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188104,
+      "bytes": 12,
+      "text": "iconpgt1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188117,
+      "bytes": 9,
+      "text": "sp256.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188127,
+      "bytes": 12,
+      "text": "Terrain Type"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188140,
+      "bytes": 12,
+      "text": "Game Concept"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188157,
+      "bytes": 9,
+      "text": "Requires "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188167,
+      "bytes": 5,
+      "text": " and "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188173,
+      "bytes": 8,
+      "text": "Allows: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188182,
+      "bytes": 7,
+      "text": " (with "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188192,
+      "bytes": 7,
+      "text": " (with "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188202,
+      "bytes": 5,
+      "text": " unit"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188208,
+      "bytes": 12,
+      "text": " improvement"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188221,
+      "bytes": 7,
+      "text": " Wonder"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188229,
+      "bytes": 8,
+      "text": "Allows: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188238,
+      "bytes": 20,
+      "text": "(from Great Library)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188259,
+      "bytes": 12,
+      "text": "(Discovered)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188272,
+      "bytes": 12,
+      "text": "(Taken from "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188287,
+      "bytes": 9,
+      "text": "Requires "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188297,
+      "bytes": 6,
+      "text": "Cost: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188304,
+      "bytes": 9,
+      "text": " shields."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188314,
+      "bytes": 14,
+      "text": "Maintenance: $"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188329,
+      "bytes": 9,
+      "text": "Requires "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188339,
+      "bytes": 20,
+      "text": " and Nuclear Fission"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188360,
+      "bytes": 6,
+      "text": "Cost: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188367,
+      "bytes": 11,
+      "text": " resources."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188379,
+      "bytes": 17,
+      "text": "Attack Strength: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188397,
+      "bytes": 18,
+      "text": "Defense Strength: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188416,
+      "bytes": 15,
+      "text": "Movement Rate: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188432,
+      "bytes": 6,
+      "text": "Food: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188446,
+      "bytes": 17,
+      "text": " with Irrigation)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188464,
+      "bytes": 7,
+      "text": " units."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188472,
+      "bytes": 12,
+      "text": "Production: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188493,
+      "bytes": 13,
+      "text": " with Mining)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188507,
+      "bytes": 7,
+      "text": " units."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188515,
+      "bytes": 7,
+      "text": "Trade: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188530,
+      "bytes": 13,
+      "text": "% with Roads)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188544,
+      "bytes": 7,
+      "text": "nothing"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188552,
+      "bytes": 41,
+      "text": "*  -1 if government is Despotism/Anarchy."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188594,
+      "bytes": 42,
+      "text": "%  +1 if government is Republic/Democracy."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188637,
+      "bytes": 15,
+      "text": "Movement cost: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188657,
+      "bytes": 16,
+      "text": "Defense bonus: +"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188676,
+      "bytes": 10,
+      "text": "blurb0.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188688,
+      "bytes": 76,
+      "text": "See Replay?\n No replay\n Quick Replay\n Complete Replay\n Write Replay to Disk\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188765,
+      "bytes": 10,
+      "text": "replay.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188776,
+      "bytes": 11,
+      "text": "File Error\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188799,
+      "bytes": 19,
+      "text": " found the city of "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188819,
+      "bytes": 9,
+      "text": " capture "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188829,
+      "bytes": 10,
+      "text": " destroyed"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188840,
+      "bytes": 16,
+      "text": " declare war on "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188857,
+      "bytes": 17,
+      "text": " make peace with "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188875,
+      "bytes": 10,
+      "text": " discover "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188886,
+      "bytes": 15,
+      "text": " produce first "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188902,
+      "bytes": 6,
+      "text": " form "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188909,
+      "bytes": 7,
+      "text": " build "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188917,
+      "bytes": 4,
+      "text": "the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188925,
+      "bytes": 9,
+      "text": " cities; "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188935,
+      "bytes": 11,
+      "text": " population"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188960,
+      "bytes": 27,
+      "text": " civilization destroyed by "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 188992,
+      "bytes": 22,
+      "text": "The entire world hails"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189015,
+      "bytes": 15,
+      "text": " the CONQUEROR!"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189031,
+      "bytes": 10,
+      "text": "king00.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189042,
+      "bytes": 9,
+      "text": "slam1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189052,
+      "bytes": 9,
+      "text": "slam2.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189066,
+      "bytes": 9,
+      "text": "slam1.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189076,
+      "bytes": 9,
+      "text": "slam1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189097,
+      "bytes": 8,
+      "text": " destroy"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189106,
+      "bytes": 4,
+      "text": "the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189111,
+      "bytes": 14,
+      "text": " civilization!"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189126,
+      "bytes": 13,
+      "text": "Which army?\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189177,
+      "bytes": 4,
+      "text": "Loc:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189201,
+      "bytes": 20,
+      "text": "Select Load File...\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189222,
+      "bytes": 12,
+      "text": "a:CIVIL0.SVE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189258,
+      "bytes": 9,
+      "text": " (EMPTY)\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189269,
+      "bytes": 20,
+      "text": "Select Save File...\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189290,
+      "bytes": 22,
+      "text": " Game has been saved.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189313,
+      "bytes": 17,
+      "text": " Game NOT saved.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189331,
+      "bytes": 22,
+      "text": " Write access denied.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189354,
+      "bytes": 12,
+      "text": " Disk Full.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189367,
+      "bytes": 24,
+      "text": " Press key to continue.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189404,
+      "bytes": 24,
+      "text": "\n ... save in progress.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189429,
+      "bytes": 63,
+      "text": "  Which drive contains your\n    saved game files?\n\n            "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189493,
+      "bytes": 62,
+      "text": "  Which drive contains your\n     Save Game disk?\n\n            "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189556,
+      "bytes": 60,
+      "text": ":\n\n    Press drive letter and\nReturn when disk is inserted.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189617,
+      "bytes": 28,
+      "text": "    Press Escape to cancel.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189646,
+      "bytes": 20,
+      "text": "No Disk in Drive A.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189674,
+      "bytes": 12,
+      "text": "File Error: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189697,
+      "bytes": 24,
+      "text": "Error writing map file.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189726,
+      "bytes": 12,
+      "text": "File Error: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189752,
+      "bytes": 23,
+      "text": "CIVILIZATION POWERGraph"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189776,
+      "bytes": 24,
+      "text": "The Wonders of the World"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189801,
+      "bytes": 4,
+      "text": "The "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189822,
+      "bytes": 12,
+      "text": " (Destroyed)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189835,
+      "bytes": 9,
+      "text": "Herodotus"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189845,
+      "bytes": 5,
+      "text": "Pliny"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189851,
+      "bytes": 7,
+      "text": "Toynbee"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189859,
+      "bytes": 6,
+      "text": "Gibbon"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189866,
+      "bytes": 8,
+      "text": "Glorious"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189875,
+      "bytes": 5,
+      "text": "Great"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189881,
+      "bytes": 4,
+      "text": "Fine"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189886,
+      "bytes": 8,
+      "text": "Mediocre"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189895,
+      "bytes": 4,
+      "text": "Puny"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189900,
+      "bytes": 8,
+      "text": "Pathetic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189909,
+      "bytes": 8,
+      "text": "Hopeless"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189918,
+      "bytes": 10,
+      "text": "WEALTHIEST"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189929,
+      "bytes": 13,
+      "text": "MOST POWERFUL"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189943,
+      "bytes": 13,
+      "text": "MOST ADVANCED"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189957,
+      "bytes": 8,
+      "text": "HAPPIEST"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189966,
+      "bytes": 7,
+      "text": "LARGEST"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 189974,
+      "bytes": 28,
+      "text": " completes his epic history:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190003,
+      "bytes": 5,
+      "text": "'The "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190009,
+      "bytes": 28,
+      "text": " Civilizations in the World'"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190038,
+      "bytes": 6,
+      "text": ". The "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190045,
+      "bytes": 21,
+      "text": " Civilization of the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190089,
+      "bytes": 26,
+      "text": "D%D.D9DGDUD^D Demographics"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190116,
+      "bytes": 16,
+      "text": "Approval Rating:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190137,
+      "bytes": 11,
+      "text": "Population:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190154,
+      "bytes": 4,
+      "text": "GNP:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190159,
+      "bytes": 10,
+      "text": " million $"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190173,
+      "bytes": 11,
+      "text": "Mfg. Goods:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190185,
+      "bytes": 6,
+      "text": " Mtons"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190192,
+      "bytes": 6,
+      "text": " Mtons"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190199,
+      "bytes": 10,
+      "text": "Land Area:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190210,
+      "bytes": 13,
+      "text": ",000 sq.miles"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190229,
+      "bytes": 9,
+      "text": "Literacy:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190243,
+      "bytes": 8,
+      "text": "Disease:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190256,
+      "bytes": 10,
+      "text": "Pollution:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190267,
+      "bytes": 11,
+      "text": "0 tons/year"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190279,
+      "bytes": 6,
+      "text": "0 tons"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190286,
+      "bytes": 16,
+      "text": "Life Expectancy:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190303,
+      "bytes": 6,
+      "text": " years"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190310,
+      "bytes": 4,
+      "text": " yrs"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190315,
+      "bytes": 12,
+      "text": "Family Size:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190330,
+      "bytes": 9,
+      "text": " children"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190341,
+      "bytes": 17,
+      "text": "Military Service:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190359,
+      "bytes": 6,
+      "text": " years"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190366,
+      "bytes": 4,
+      "text": " yrs"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190371,
+      "bytes": 14,
+      "text": "Annual Income:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190386,
+      "bytes": 12,
+      "text": "$ per capita"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190401,
+      "bytes": 13,
+      "text": "Productivity:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190436,
+      "bytes": 12,
+      "text": "Government: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190449,
+      "bytes": 12,
+      "text": "Population: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190462,
+      "bytes": 11,
+      "text": "Treasury: $"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190474,
+      "bytes": 17,
+      "text": ", Taxes/Science: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190494,
+      "bytes": 27,
+      "text": "/Units/Cities/Settlers/Land"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190530,
+      "bytes": 6,
+      "text": "Settle"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190537,
+      "bytes": 6,
+      "text": "Defend"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190544,
+      "bytes": 6,
+      "text": "Attack"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190551,
+      "bytes": 9,
+      "text": "Transport"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190563,
+      "bytes": 9,
+      "text": ": Contact"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190573,
+      "bytes": 8,
+      "text": ": Allied"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190582,
+      "bytes": 7,
+      "text": ": Peace"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190590,
+      "bytes": 10,
+      "text": ": Vendetta"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190601,
+      "bytes": 13,
+      "text": "Civilization:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190620,
+      "bytes": 6,
+      "text": "Empire"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190627,
+      "bytes": 7,
+      "text": "Kingdom"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190635,
+      "bytes": 8,
+      "text": "Republic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190644,
+      "bytes": 8,
+      "text": " of the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190658,
+      "bytes": 14,
+      "text": "SCIENCE REPORT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190673,
+      "bytes": 12,
+      "text": "Researching "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190686,
+      "bytes": 15,
+      "text": "MILITARY STATUS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190710,
+      "bytes": 7,
+      "text": " active"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190718,
+      "bytes": 14,
+      "text": " in production"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190733,
+      "bytes": 15,
+      "text": "MILITARY LOSSES"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190749,
+      "bytes": 12,
+      "text": "TRADE REPORT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190762,
+      "bytes": 10,
+      "text": "City Trade"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190773,
+      "bytes": 12,
+      "text": "TRADE REPORT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190788,
+      "bytes": 10,
+      "text": "(Disorder)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190809,
+      "bytes": 14,
+      "text": "Total Income: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190826,
+      "bytes": 13,
+      "text": "Discoveries: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190840,
+      "bytes": 6,
+      "text": " turns"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190847,
+      "bytes": 17,
+      "text": "Maintenance Costs"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190872,
+      "bytes": 12,
+      "text": "Total Cost: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190887,
+      "bytes": 19,
+      "text": "INTELLIGENCE REPORT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190907,
+      "bytes": 23,
+      "text": "No embassy established."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190942,
+      "bytes": 7,
+      "text": " Units."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190952,
+      "bytes": 7,
+      "text": " ALLIED"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190962,
+      "bytes": 6,
+      "text": " PEACE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190971,
+      "bytes": 4,
+      "text": " WAR"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190976,
+      "bytes": 4,
+      "text": "INFO"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 190981,
+      "bytes": 19,
+      "text": "INTELLIGENCE REPORT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191001,
+      "bytes": 13,
+      "text": "Subject: the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191027,
+      "bytes": 10,
+      "text": "Aggressive"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191038,
+      "bytes": 8,
+      "text": "Friendly"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191047,
+      "bytes": 14,
+      "text": "Expansionistic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191062,
+      "bytes": 13,
+      "text": "Perfectionist"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191076,
+      "bytes": 9,
+      "text": "Civilized"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191086,
+      "bytes": 12,
+      "text": "Militaristic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191150,
+      "bytes": 7,
+      "text": " Units."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191158,
+      "bytes": 16,
+      "text": "Foreign Affairs:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191178,
+      "bytes": 6,
+      "text": " PEACE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191188,
+      "bytes": 4,
+      "text": " WAR"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191194,
+      "bytes": 10,
+      "text": " with the "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191207,
+      "bytes": 13,
+      "text": "Technologies:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191221,
+      "bytes": 15,
+      "text": "ATTITUDE SURVEY"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191237,
+      "bytes": 15,
+      "text": "ATTITUDE SURVEY"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191255,
+      "bytes": 12,
+      "text": "Population: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191268,
+      "bytes": 7,
+      "text": " Happy:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191276,
+      "bytes": 10,
+      "text": "% Content:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191287,
+      "bytes": 10,
+      "text": "% Unhappy:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191300,
+      "bytes": 11,
+      "text": "CITY STATUS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191312,
+      "bytes": 11,
+      "text": "CITY STATUS"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191352,
+      "bytes": 7,
+      "text": "*SCHISM"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191360,
+      "bytes": 8,
+      "text": "*ESCHISM"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191370,
+      "bytes": 11,
+      "text": "iconpg1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191382,
+      "bytes": 11,
+      "text": "iconpg1.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191394,
+      "bytes": 17,
+      "text": "CIVILIZATION QUIZ"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191412,
+      "bytes": 5,
+      "text": "*QUIZ"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191418,
+      "bytes": 6,
+      "text": "*QUIZ2"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191425,
+      "bytes": 49,
+      "text": "Which civilization advances are required to learn"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191475,
+      "bytes": 27,
+      "text": "the advance pictured below."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191503,
+      "bytes": 6,
+      "text": "Pages "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191520,
+      "bytes": 5,
+      "text": " and "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191529,
+      "bytes": 8,
+      "text": "*CORRECT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191538,
+      "bytes": 10,
+      "text": "*INCORRECT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191550,
+      "bytes": 7,
+      "text": "*PALACE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191558,
+      "bytes": 9,
+      "text": "cback.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191568,
+      "bytes": 32,
+      "text": "Which section shall we improve?\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191603,
+      "bytes": 19,
+      "text": "Select new section."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191623,
+      "bytes": 4,
+      "text": "pal1"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191713,
+      "bytes": 7,
+      "text": "sad.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191721,
+      "bytes": 9,
+      "text": "cback.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191731,
+      "bytes": 11,
+      "text": "cbacks0.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191743,
+      "bytes": 4,
+      "text": "pal2"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191748,
+      "bytes": 11,
+      "text": "cbrush0.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191760,
+      "bytes": 7,
+      "text": "sad.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191768,
+      "bytes": 11,
+      "text": "castle0.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191780,
+      "bytes": 10,
+      "text": "docker.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191792,
+      "bytes": 10,
+      "text": "Structure1"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191818,
+      "bytes": 10,
+      "text": "Structure2"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191844,
+      "bytes": 10,
+      "text": "Structure3"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191870,
+      "bytes": 10,
+      "text": "Propulsion"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191896,
+      "bytes": 4,
+      "text": "Fuel"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191922,
+      "bytes": 4,
+      "text": "NONE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191948,
+      "bytes": 10,
+      "text": "Habitation"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 191974,
+      "bytes": 12,
+      "text": "Life Support"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192000,
+      "bytes": 11,
+      "text": "Solar Panel"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192026,
+      "bytes": 7,
+      "text": "Support"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192058,
+      "bytes": 4,
+      "text": "dock"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192063,
+      "bytes": 10,
+      "text": "back0a.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192074,
+      "bytes": 9,
+      "text": "sp256.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192084,
+      "bytes": 19,
+      "text": " SpaceShip: X.S.S. "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192104,
+      "bytes": 11,
+      "text": "Population:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192122,
+      "bytes": 9,
+      "text": "Support: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192134,
+      "bytes": 8,
+      "text": "Energy: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192145,
+      "bytes": 5,
+      "text": "Mass:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192153,
+      "bytes": 7,
+      "text": "00 tons"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192161,
+      "bytes": 6,
+      "text": "Fuel: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192170,
+      "bytes": 12,
+      "text": "Flight Time:"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192185,
+      "bytes": 6,
+      "text": " Years"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192192,
+      "bytes": 16,
+      "text": "Prob. of Success"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192220,
+      "bytes": 7,
+      "text": "Landed!"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192228,
+      "bytes": 9,
+      "text": "Launched!"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192238,
+      "bytes": 6,
+      "text": "LAUNCH"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192245,
+      "bytes": 27,
+      "text": "Confirm spaceship launch.\n("
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192273,
+      "bytes": 51,
+      "text": "% chance of success)\n No Launch\n Launch CONFIRMED!\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192325,
+      "bytes": 19,
+      "text": " build space ship.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192345,
+      "bytes": 24,
+      "text": "Type?\n Propulsion\n Fuel\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192370,
+      "bytes": 45,
+      "text": "Type?\n Habitation\n Life Support\n Solar Panel\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192416,
+      "bytes": 11,
+      "text": "No further "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192428,
+      "bytes": 11,
+      "text": " required.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192440,
+      "bytes": 15,
+      "text": "Which nation?\n "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192459,
+      "bytes": 19,
+      "text": " LAUNCH space ship!"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192479,
+      "bytes": 20,
+      "text": "Estimate arrival in "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192504,
+      "bytes": 8,
+      "text": "hill.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192513,
+      "bytes": 8,
+      "text": "hill.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192522,
+      "bytes": 8,
+      "text": "hill.pal"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192531,
+      "bytes": 4,
+      "text": "city"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192540,
+      "bytes": 7,
+      "text": "pop.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192552,
+      "bytes": 12,
+      "text": "citypix1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192565,
+      "bytes": 12,
+      "text": "citypix3.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192578,
+      "bytes": 12,
+      "text": "citypix2.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192591,
+      "bytes": 11,
+      "text": "wonders.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192603,
+      "bytes": 12,
+      "text": "wonders2.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192616,
+      "bytes": 12,
+      "text": "invaders.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192629,
+      "bytes": 12,
+      "text": "invader2.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192642,
+      "bytes": 12,
+      "text": "invader3.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192655,
+      "bytes": 8,
+      "text": "riot.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192664,
+      "bytes": 9,
+      "text": "riot2.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192690,
+      "bytes": 9,
+      "text": "love1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192700,
+      "bytes": 9,
+      "text": "love2.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192710,
+      "bytes": 13,
+      "text": "*FIRSTPRODUCT"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192724,
+      "bytes": 5,
+      "text": "*PMAX"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192730,
+      "bytes": 14,
+      "text": "Earthquake in "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192748,
+      "bytes": 12,
+      "text": " destroyed.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192777,
+      "bytes": 25,
+      "text": "Citizens demand GRANARY.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192811,
+      "bytes": 11,
+      "text": "Rioting in "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192823,
+      "bytes": 14,
+      "text": "Corruption in "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192838,
+      "bytes": 11,
+      "text": "Scandal in "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192850,
+      "bytes": 18,
+      "text": "!\nCitizens demand "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192869,
+      "bytes": 7,
+      "text": "TEMPLE\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192877,
+      "bytes": 11,
+      "text": "COURTHOUSE\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192889,
+      "bytes": 12,
+      "text": "MARKETPLACE\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192902,
+      "bytes": 10,
+      "text": "CATHEDRAL\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192913,
+      "bytes": 13,
+      "text": "lower taxes.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192927,
+      "bytes": 13,
+      "text": "Residents of "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192941,
+      "bytes": 26,
+      "text": " admire\nthe prosperity of "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192971,
+      "bytes": 18,
+      "text": "CIVILIZATION SCORE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 192990,
+      "bytes": 17,
+      "text": "SCORING COMPLETED"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193008,
+      "bytes": 11,
+      "text": " Citizens ("
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193022,
+      "bytes": 15,
+      "text": " Achievements ("
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193040,
+      "bytes": 12,
+      "text": "SpaceShip: ("
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193053,
+      "bytes": 9,
+      "text": " possible"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193065,
+      "bytes": 12,
+      "text": "Pollution: ("
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193083,
+      "bytes": 9,
+      "text": "Peace: (+"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193096,
+      "bytes": 15,
+      "text": "Future Tech: (+"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193114,
+      "bytes": 13,
+      "text": "Total Score: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193130,
+      "bytes": 7,
+      "text": " Weekly"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193138,
+      "bytes": 6,
+      "text": " Today"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193145,
+      "bytes": 4,
+      "text": "The "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193150,
+      "bytes": 6,
+      "text": " Times"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193157,
+      "bytes": 4,
+      "text": "The "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193162,
+      "bytes": 8,
+      "text": " Tribune"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193171,
+      "bytes": 5,
+      "text": " News"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193185,
+      "bytes": 6,
+      "text": "EXTRA!"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193192,
+      "bytes": 5,
+      "text": "FLASH"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193198,
+      "bytes": 8,
+      "text": "10 cents"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193207,
+      "bytes": 11,
+      "text": "January 1, "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193219,
+      "bytes": 6,
+      "text": "*NEWSA"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193226,
+      "bytes": 8,
+      "text": "king.txt"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193235,
+      "bytes": 27,
+      "text": "Press any key to continue.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193264,
+      "bytes": 21,
+      "text": " diplomat arrives\nin "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193286,
+      "bytes": 113,
+      "text": "...\n Establish Embassy\n Investigate City\n Steal Technology\n Industrial Sabotage\n Incite a Revolt\n Meet with King\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193400,
+      "bytes": 7,
+      "text": " steal\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193411,
+      "bytes": 25,
+      "text": "No new technology found.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193437,
+      "bytes": 11,
+      "text": " destroyed\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193449,
+      "bytes": 22,
+      "text": " production sabotaged\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193479,
+      "bytes": 14,
+      "text": "Dissidents in "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193494,
+      "bytes": 18,
+      "text": "\nwill revolt for $"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193516,
+      "bytes": 27,
+      "text": " Forget it.\n Incite revolt\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193544,
+      "bytes": 20,
+      "text": " Subvert city ($x2)\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193567,
+      "bytes": 17,
+      "text": "\nwill desert for "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193585,
+      "bytes": 13,
+      "text": "$.\nTreasury: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193602,
+      "bytes": 17,
+      "text": " Forget it.\n Pay\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193622,
+      "bytes": 16,
+      "text": " unit\nbribed by "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193642,
+      "bytes": 9,
+      "text": "nuke1.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193652,
+      "bytes": 25,
+      "text": " declare\nindependence in\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193678,
+      "bytes": 21,
+      "text": " rebel!\nCivil War in\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193703,
+      "bytes": 22,
+      "text": " influence\nsuspected.\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193728,
+      "bytes": 12,
+      "text": "settlers.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193741,
+      "bytes": 8,
+      "text": "hill.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193750,
+      "bytes": 8,
+      "text": "hill.pic"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193759,
+      "bytes": 10,
+      "text": " founded: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193776,
+      "bytes": 12,
+      "text": "City Name..."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193789,
+      "bytes": 12,
+      "text": "Your Name..."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193802,
+      "bytes": 21,
+      "text": "Name of your Tribe..."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193824,
+      "bytes": 36,
+      "text": "Where in the heck is ... (city name)"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 193861,
+      "bytes": 13,
+      "text": "Unknown city."
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 195122,
+      "bytes": 14,
+      "text": "2X;C_FILE_INFO"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 195917,
+      "bytes": 22,
+      "text": "[SunMonTueWedThuFriSat"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 195940,
+      "bytes": 36,
+      "text": "JanFebMarAprMayJunJulAugSepOctNovDec"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 195982,
+      "bytes": 7,
+      "text": "Error 0"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 195991,
+      "bytes": 25,
+      "text": "No such file or directory"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196021,
+      "bytes": 17,
+      "text": "Arg list too long"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196039,
+      "bytes": 17,
+      "text": "Exec format error"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196057,
+      "bytes": 15,
+      "text": "Bad file number"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196075,
+      "bytes": 15,
+      "text": "Not enough core"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196091,
+      "bytes": 17,
+      "text": "Permission denied"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196112,
+      "bytes": 11,
+      "text": "File exists"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196124,
+      "bytes": 17,
+      "text": "Cross-device link"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196145,
+      "bytes": 16,
+      "text": "Invalid argument"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196163,
+      "bytes": 19,
+      "text": "Too many open files"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196186,
+      "bytes": 23,
+      "text": "No space left on device"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196214,
+      "bytes": 13,
+      "text": "Math argument"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196228,
+      "bytes": 16,
+      "text": "Result too large"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196246,
+      "bytes": 29,
+      "text": "Resource deadlock would occur"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 196276,
+      "bytes": 13,
+      "text": "Unknown error"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197368,
+      "bytes": 23,
+      "text": "Incorrect DOS version\r\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197392,
+      "bytes": 36,
+      "text": "\r\nPlease insert diskette containing "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197429,
+      "bytes": 11,
+      "text": "\r\nin drive "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197441,
+      "bytes": 34,
+      "text": ": and strike any key when ready.\r\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197476,
+      "bytes": 65,
+      "text": "\r\nPlease restore original diskette.\r\nStrike any key when ready.\r\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197542,
+      "bytes": 21,
+      "text": "\r\nOverlay not found\r\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197564,
+      "bytes": 12,
+      "text": "Cannot find "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197577,
+      "bytes": 34,
+      "text": "\r\nOverlay Manager stack overflow\r\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197612,
+      "bytes": 33,
+      "text": "\r\nPlease enter new program spec: "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197646,
+      "bytes": 45,
+      "text": "\r\nCannot load overlay:  too many open files\r\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197696,
+      "bytes": 5,
+      "text": "PATH="
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197702,
+      "bytes": 7,
+      "text": "CVDEBUG"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 197916,
+      "bytes": 7,
+      "text": "CIV.EXE"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 198023,
+      "bytes": 9,
+      "text": "&<<NMSG>>"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 198034,
+      "bytes": 25,
+      "text": "R6000\r\n- stack overflow\r\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 198062,
+      "bytes": 30,
+      "text": "R6003\r\n- integer divide by 0\r\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 198095,
+      "bytes": 43,
+      "text": "R6009\r\n- not enough space for environment\r\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 198146,
+      "bytes": 15,
+      "text": "run-time error "
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 198164,
+      "bytes": 36,
+      "text": "R6002\r\n- floating point not loaded\r\n"
+    },
+    {
+      "address_space": "unpacked_load_module",
+      "offset": 198203,
+      "bytes": 34,
+      "text": "R6001\r\n- null pointer assignment\r\n"
+    },
+    {
+      "address_space": "original_exe_overlay",
+      "offset": 224004,
+      "bytes": 4,
+      "text": "Ktx="
+    }
+  ]
+}

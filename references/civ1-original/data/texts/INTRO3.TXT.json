@@ -1,0 +1,19 @@
+{
+  "source_file": "INTRO3.TXT",
+  "sha256": "43a6c8e1253082b7dbf6fbf2e97d857ecc3ff8ffbd5f7b7b6fd27c2047e664a7",
+  "bytes": 965,
+  "encoding": "cp437",
+  "entries": [
+    {
+      "id": "INTRO3:TEXT:1",
+      "body_offset": 0,
+      "body_end": 964,
+      "raw_body": "╔════════════════════════════════════════════════════════════════════════════╗\r\n║                                                                            ║\r\n║                    CIVILIZATION (TM) - Version 474.01                      ║\r\n║                                                                            ║\r\n║                  From those civilized guys at MPS Labs.                    ║\r\n║                                                                            ║\r\n║    Program & Audio-visual Copyright (C) 1991 by MicroProse Software,Inc.,  ║\r\n║                            All Rights Reserved.                            ║\r\n║                                                                            ║\r\n╚════════════════════════════════════════════════════════════════════════════╝\r\n.                          Select graphics mode:                             . \r\n.                             Select sound mode:                             .\r\n_\r\n",
+      "display_text": "╔════════════════════════════════════════════════════════════════════════════╗\n║                                                                            ║\n║                    CIVILIZATION (TM) - Version 474.01                      ║\n║                                                                            ║\n║                  From those civilized guys at MPS Labs.                    ║\n║                                                                            ║\n║    Program & Audio-visual Copyright (C) 1991 by MicroProse Software,Inc.,  ║\n║                            All Rights Reserved.                            ║\n║                                                                            ║\n╚════════════════════════════════════════════════════════════════════════════╝\n.                          Select graphics mode:                             . \n.                             Select sound mode:                             .\n_",
+      "placeholders": []
+    }
+  ],
+  "lookup": {},
+  "sentinels": [],
+  "format": "plain_text"
+}

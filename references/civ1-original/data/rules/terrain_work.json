@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "records": [
+    {
+      "terrain_id": 0,
+      "name": "Desert",
+      "raw": [
+        -2,
+        5,
+        -2,
+        5,
+        0,
+        0
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "yield_bonus",
+          "resource": "food",
+          "amount": 1
+        },
+        "turn_threshold": 5
+      },
+      "mining": {
+        "effect": {
+          "kind": "yield_bonus",
+          "resource": "shields",
+          "amount": 1
+        },
+        "turn_threshold": 5
+      },
+      "ai_road_flags_raw": [
+        0,
+        0
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173562,
+        "offset_hex": "0x2a5fa",
+        "length": 12,
+        "sha256": "8fe0b32f3b27d406e7ecefee70c42fb48d2f168610bdb76582cdfb624023d755"
+      }
+    },
+    {
+      "terrain_id": 1,
+      "name": "Plains",
+      "raw": [
+        -2,
+        5,
+        2,
+        15,
+        1,
+        1
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "yield_bonus",
+          "resource": "food",
+          "amount": 1
+        },
+        "turn_threshold": 5
+      },
+      "mining": {
+        "effect": {
+          "kind": "transform_terrain",
+          "map_tile_code": 2,
+          "terrain_id": 3
+        },
+        "turn_threshold": 15
+      },
+      "ai_road_flags_raw": [
+        1,
+        1
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173574,
+        "offset_hex": "0x2a606",
+        "length": 12,
+        "sha256": "86dffa4a978c504490fbe08ce2935a5ba39c9a05860545c8d6eb3ce944dcea36"
+      }
+    },
+    {
+      "terrain_id": 2,
+      "name": "Grassland",
+      "raw": [
+        -2,
+        5,
+        2,
+        10,
+        0,
+        1
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "yield_bonus",
+          "resource": "food",
+          "amount": 1
+        },
+        "turn_threshold": 5
+      },
+      "mining": {
+        "effect": {
+          "kind": "transform_terrain",
+          "map_tile_code": 2,
+          "terrain_id": 3
+        },
+        "turn_threshold": 10
+      },
+      "ai_road_flags_raw": [
+        0,
+        1
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173586,
+        "offset_hex": "0x2a612",
+        "length": 12,
+        "sha256": "add0f11c03e45b9ad71cb988c56fcd72dbb67a66a6873d730baf8fc6db35df00"
+      }
+    },
+    {
+      "terrain_id": 3,
+      "name": "Forest",
+      "raw": [
+        6,
+        5,
+        -1,
+        5,
+        0,
+        0
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "transform_terrain",
+          "map_tile_code": 6,
+          "terrain_id": 1
+        },
+        "turn_threshold": 5
+      },
+      "mining": {
+        "effect": {
+          "kind": "unavailable"
+        },
+        "turn_threshold": 5
+      },
+      "ai_road_flags_raw": [
+        0,
+        0
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173598,
+        "offset_hex": "0x2a61e",
+        "length": 12,
+        "sha256": "7d313d6252a4edcec279c703affa1fbd71826fac1aeebba7f45aa665dbcfc4c0"
+      }
+    },
+    {
+      "terrain_id": 4,
+      "name": "Hills",
+      "raw": [
+        -2,
+        10,
+        -4,
+        10,
+        1,
+        1
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "yield_bonus",
+          "resource": "food",
+          "amount": 1
+        },
+        "turn_threshold": 10
+      },
+      "mining": {
+        "effect": {
+          "kind": "yield_bonus",
+          "resource": "shields",
+          "amount": 3
+        },
+        "turn_threshold": 10
+      },
+      "ai_road_flags_raw": [
+        1,
+        1
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173610,
+        "offset_hex": "0x2a62a",
+        "length": 12,
+        "sha256": "8cf1994ef1025ac196d702c30d4806928d2cec02b57ff08a02ad0560e558af26"
+      }
+    },
+    {
+      "terrain_id": 5,
+      "name": "Mountains",
+      "raw": [
+        -1,
+        0,
+        -2,
+        10,
+        0,
+        0
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "unavailable"
+        },
+        "turn_threshold": 0
+      },
+      "mining": {
+        "effect": {
+          "kind": "yield_bonus",
+          "resource": "shields",
+          "amount": 1
+        },
+        "turn_threshold": 10
+      },
+      "ai_road_flags_raw": [
+        0,
+        0
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173622,
+        "offset_hex": "0x2a636",
+        "length": 12,
+        "sha256": "596c03dd1d031dac9398d050693cd449eeb32693be80f012227220b7ae662cfb"
+      }
+    },
+    {
+      "terrain_id": 6,
+      "name": "Tundra",
+      "raw": [
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "unavailable"
+        },
+        "turn_threshold": 0
+      },
+      "mining": {
+        "effect": {
+          "kind": "unavailable"
+        },
+        "turn_threshold": 0
+      },
+      "ai_road_flags_raw": [
+        0,
+        0
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173634,
+        "offset_hex": "0x2a642",
+        "length": 12,
+        "sha256": "84e50d2988794692a236de81624fa213235be0479e4a86e64979fa27193c2e56"
+      }
+    },
+    {
+      "terrain_id": 7,
+      "name": "Arctic",
+      "raw": [
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "unavailable"
+        },
+        "turn_threshold": 0
+      },
+      "mining": {
+        "effect": {
+          "kind": "unavailable"
+        },
+        "turn_threshold": 0
+      },
+      "ai_road_flags_raw": [
+        0,
+        0
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173646,
+        "offset_hex": "0x2a64e",
+        "length": 12,
+        "sha256": "84e50d2988794692a236de81624fa213235be0479e4a86e64979fa27193c2e56"
+      }
+    },
+    {
+      "terrain_id": 8,
+      "name": "Swamp",
+      "raw": [
+        10,
+        15,
+        2,
+        15,
+        0,
+        0
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "transform_terrain",
+          "map_tile_code": 10,
+          "terrain_id": 2
+        },
+        "turn_threshold": 15
+      },
+      "mining": {
+        "effect": {
+          "kind": "transform_terrain",
+          "map_tile_code": 2,
+          "terrain_id": 3
+        },
+        "turn_threshold": 15
+      },
+      "ai_road_flags_raw": [
+        0,
+        0
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173658,
+        "offset_hex": "0x2a65a",
+        "length": 12,
+        "sha256": "574993c1c51a622820308992b630e36ce2e25a94a8c6e9824e13dfba17e692e6"
+      }
+    },
+    {
+      "terrain_id": 9,
+      "name": "Jungle",
+      "raw": [
+        10,
+        15,
+        2,
+        15,
+        0,
+        0
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "transform_terrain",
+          "map_tile_code": 10,
+          "terrain_id": 2
+        },
+        "turn_threshold": 15
+      },
+      "mining": {
+        "effect": {
+          "kind": "transform_terrain",
+          "map_tile_code": 2,
+          "terrain_id": 3
+        },
+        "turn_threshold": 15
+      },
+      "ai_road_flags_raw": [
+        0,
+        0
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173670,
+        "offset_hex": "0x2a666",
+        "length": 12,
+        "sha256": "574993c1c51a622820308992b630e36ce2e25a94a8c6e9824e13dfba17e692e6"
+      }
+    },
+    {
+      "terrain_id": 10,
+      "name": "Ocean",
+      "raw": [
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "unavailable"
+        },
+        "turn_threshold": 0
+      },
+      "mining": {
+        "effect": {
+          "kind": "unavailable"
+        },
+        "turn_threshold": 0
+      },
+      "ai_road_flags_raw": [
+        0,
+        0
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173682,
+        "offset_hex": "0x2a672",
+        "length": 12,
+        "sha256": "84e50d2988794692a236de81624fa213235be0479e4a86e64979fa27193c2e56"
+      }
+    },
+    {
+      "terrain_id": 11,
+      "name": "River",
+      "raw": [
+        -2,
+        5,
+        -1,
+        0,
+        0,
+        1
+      ],
+      "irrigation": {
+        "effect": {
+          "kind": "yield_bonus",
+          "resource": "food",
+          "amount": 1
+        },
+        "turn_threshold": 5
+      },
+      "mining": {
+        "effect": {
+          "kind": "unavailable"
+        },
+        "turn_threshold": 0
+      },
+      "ai_road_flags_raw": [
+        0,
+        1
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173694,
+        "offset_hex": "0x2a67e",
+        "length": 12,
+        "sha256": "5621620dcced473a6e35f60e5e12dc03dee766807009faa61f1a8ad07b9c605d"
+      }
+    }
+  ]
+}

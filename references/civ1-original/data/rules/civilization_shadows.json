@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "records": [
+    {
+      "id": 0,
+      "value": 4,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178950,
+        "offset_hex": "0x2bb06",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 1,
+      "value": 7,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178952,
+        "offset_hex": "0x2bb08",
+        "length": 2,
+        "sha256": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd"
+      }
+    },
+    {
+      "id": 2,
+      "value": 2,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178954,
+        "offset_hex": "0x2bb0a",
+        "length": 2,
+        "sha256": "99be5efb88ca2013bd8e4eb035fd42d5245468fe9afa70d8ba9c1c419a48c4e8"
+      }
+    },
+    {
+      "id": 3,
+      "value": 1,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178956,
+        "offset_hex": "0x2bb0c",
+        "length": 2,
+        "sha256": "47dc540c94ceb704a23875c11273e16bb0b8a87aed84de911f2133568115f254"
+      }
+    },
+    {
+      "id": 4,
+      "value": 10,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178958,
+        "offset_hex": "0x2bb0e",
+        "length": 2,
+        "sha256": "102b51b9765a56a3e899f7cf0ee38e5251f9c503b357b330a49183eb7b155604"
+      }
+    },
+    {
+      "id": 5,
+      "value": 3,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178960,
+        "offset_hex": "0x2bb10",
+        "length": 2,
+        "sha256": "9b4fb24edd6d1d8830e272398263cdbf026b97392cc35387b991dc0248a628f9"
+      }
+    },
+    {
+      "id": 6,
+      "value": 4,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178962,
+        "offset_hex": "0x2bb12",
+        "length": 2,
+        "sha256": "c0ba8a33ac67f44abff5984dfbb6f56c46b880ac2b86e1f23e7fa9c402c53ae7"
+      }
+    },
+    {
+      "id": 7,
+      "value": 8,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178964,
+        "offset_hex": "0x2bb14",
+        "length": 2,
+        "sha256": "e545d395bb3fd971f91bf9a2b6722831df704efae6c1aa9da0989ed0970b77bb"
+      }
+    }
+  ]
+}

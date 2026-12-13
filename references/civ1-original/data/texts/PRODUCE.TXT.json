@@ -1,0 +1,973 @@
+{
+  "source_file": "PRODUCE.TXT",
+  "sha256": "e6eb517776e04f361802e3310417cca7de52dbede0b26cb1f5a88c46d55c3202",
+  "bytes": 2199,
+  "encoding": "cp437",
+  "entries": [
+    {
+      "id": "PRODUCE:TEMPLE:1",
+      "key": "Temple",
+      "occurrence": 1,
+      "header_offset": 530,
+      "body_offset": 539,
+      "body_end": 539,
+      "raw_body": "",
+      "alias_of": "PRODUCE:COLOSSEUM:1",
+      "template": "The people are unhappy.^ We should build a $RPLC1.",
+      "display_text": "The people are unhappy.\nWe should build a $RPLC1.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:CATHEDRAL:1",
+      "key": "Cathedral",
+      "occurrence": 1,
+      "header_offset": 539,
+      "body_offset": 551,
+      "body_end": 551,
+      "raw_body": "",
+      "alias_of": "PRODUCE:COLOSSEUM:1",
+      "template": "The people are unhappy.^ We should build a $RPLC1.",
+      "display_text": "The people are unhappy.\nWe should build a $RPLC1.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:COLOSSEUM:1",
+      "key": "Colosseum",
+      "occurrence": 1,
+      "header_offset": 551,
+      "body_offset": 563,
+      "body_end": 618,
+      "raw_body": "The people are unhappy.^\r\nWe should build a $RPLC1.\r\n\r\n",
+      "template": "The people are unhappy.^ We should build a $RPLC1.",
+      "display_text": "The people are unhappy.\nWe should build a $RPLC1.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:BARRACKS:1",
+      "key": "Barracks",
+      "occurrence": 1,
+      "header_offset": 618,
+      "body_offset": 629,
+      "body_end": 685,
+      "raw_body": "We should build a $RPLC1^\r\nto produce veteran units.\r\n\r\n",
+      "template": "We should build a $RPLC1^ to produce veteran units.",
+      "display_text": "We should build a $RPLC1\nto produce veteran units.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:GRANARY:1",
+      "key": "Granary",
+      "occurrence": 1,
+      "header_offset": 685,
+      "body_offset": 695,
+      "body_end": 752,
+      "raw_body": "We should build a $RPLC1^\r\nto encourage city growth.^\r\n\r\n",
+      "template": "We should build a $RPLC1^ to encourage city growth.^",
+      "display_text": "We should build a $RPLC1\nto encourage city growth.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:MARKETPLACE:1",
+      "key": "MarketPlace",
+      "occurrence": 1,
+      "header_offset": 752,
+      "body_offset": 766,
+      "body_end": 766,
+      "raw_body": "",
+      "alias_of": "PRODUCE:BANK:1",
+      "template": "We should build a $RPLC1^ to improve the economy.^",
+      "display_text": "We should build a $RPLC1\nto improve the economy.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:BANK:1",
+      "key": "Bank",
+      "occurrence": 1,
+      "header_offset": 766,
+      "body_offset": 773,
+      "body_end": 828,
+      "raw_body": "We should build a $RPLC1^\r\nto improve the economy.^\r\n\r\n",
+      "template": "We should build a $RPLC1^ to improve the economy.^",
+      "display_text": "We should build a $RPLC1\nto improve the economy.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:LIBRARY:1",
+      "key": "Library",
+      "occurrence": 1,
+      "header_offset": 828,
+      "body_offset": 838,
+      "body_end": 838,
+      "raw_body": "",
+      "alias_of": "PRODUCE:UNIVERSITY:1",
+      "template": "We should build a $RPLC1^ to increase our knowledge.^",
+      "display_text": "We should build a $RPLC1\nto increase our knowledge.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:UNIVERSITY:1",
+      "key": "University",
+      "occurrence": 1,
+      "header_offset": 838,
+      "body_offset": 851,
+      "body_end": 909,
+      "raw_body": "We should build a $RPLC1^\r\nto increase our knowledge.^\r\n\r\n",
+      "template": "We should build a $RPLC1^ to increase our knowledge.^",
+      "display_text": "We should build a $RPLC1\nto increase our knowledge.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:COURTHOUSE:1",
+      "key": "Courthouse",
+      "occurrence": 1,
+      "header_offset": 909,
+      "body_offset": 922,
+      "body_end": 974,
+      "raw_body": "We should build a $RPLC1^\r\nto reduce corruption.\r\n\r\n",
+      "template": "We should build a $RPLC1^ to reduce corruption.",
+      "display_text": "We should build a $RPLC1\nto reduce corruption.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:CITY WALLS:1",
+      "key": "City Walls",
+      "occurrence": 1,
+      "header_offset": 974,
+      "body_offset": 987,
+      "body_end": 1038,
+      "raw_body": "We should build a $RPLC1^\r\nto protect our city.\r\n\r\n",
+      "template": "We should build a $RPLC1^ to protect our city.",
+      "display_text": "We should build a $RPLC1\nto protect our city.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:AQUEDUCT:1",
+      "key": "Aqueduct",
+      "occurrence": 1,
+      "header_offset": 1038,
+      "body_offset": 1049,
+      "body_end": 1101,
+      "raw_body": "We should build a $RPLC1^\r\nto let our city grow.\r\n\r\n",
+      "template": "We should build a $RPLC1^ to let our city grow.",
+      "display_text": "We should build a $RPLC1\nto let our city grow.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:MASS TRANSIT:1",
+      "key": "Mass Transit",
+      "occurrence": 1,
+      "header_offset": 1101,
+      "body_offset": 1116,
+      "body_end": 1116,
+      "raw_body": "",
+      "alias_of": "PRODUCE:RECYCLING CNTR.:1",
+      "template": "We should build a $RPLC1^ to help reduce pollution.",
+      "display_text": "We should build a $RPLC1\nto help reduce pollution.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:RECYCLING CNTR.:1",
+      "key": "Recycling Cntr.",
+      "occurrence": 1,
+      "header_offset": 1116,
+      "body_offset": 1134,
+      "body_end": 1190,
+      "raw_body": "We should build a $RPLC1^\r\nto help reduce pollution.\r\n\r\n",
+      "template": "We should build a $RPLC1^ to help reduce pollution.",
+      "display_text": "We should build a $RPLC1\nto help reduce pollution.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:FACTORY:1",
+      "key": "Factory",
+      "occurrence": 1,
+      "header_offset": 1190,
+      "body_offset": 1200,
+      "body_end": 1200,
+      "raw_body": "",
+      "alias_of": "PRODUCE:NUCLEAR PLANT:1",
+      "template": "We should build a $RPLC1^ to increase productivity.",
+      "display_text": "We should build a $RPLC1\nto increase productivity.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:MFG. PLANT:1",
+      "key": "Mfg. Plant",
+      "occurrence": 1,
+      "header_offset": 1200,
+      "body_offset": 1213,
+      "body_end": 1213,
+      "raw_body": "",
+      "alias_of": "PRODUCE:NUCLEAR PLANT:1",
+      "template": "We should build a $RPLC1^ to increase productivity.",
+      "display_text": "We should build a $RPLC1\nto increase productivity.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:POWER PLANT:1",
+      "key": "Power Plant",
+      "occurrence": 1,
+      "header_offset": 1213,
+      "body_offset": 1227,
+      "body_end": 1227,
+      "raw_body": "",
+      "alias_of": "PRODUCE:NUCLEAR PLANT:1",
+      "template": "We should build a $RPLC1^ to increase productivity.",
+      "display_text": "We should build a $RPLC1\nto increase productivity.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:HYDRO PLANT:1",
+      "key": "Hydro Plant",
+      "occurrence": 1,
+      "header_offset": 1227,
+      "body_offset": 1241,
+      "body_end": 1241,
+      "raw_body": "",
+      "alias_of": "PRODUCE:NUCLEAR PLANT:1",
+      "template": "We should build a $RPLC1^ to increase productivity.",
+      "display_text": "We should build a $RPLC1\nto increase productivity.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:NUCLEAR PLANT:1",
+      "key": "Nuclear Plant",
+      "occurrence": 1,
+      "header_offset": 1241,
+      "body_offset": 1257,
+      "body_end": 1313,
+      "raw_body": "We should build a $RPLC1^\r\nto increase productivity.\r\n\r\n",
+      "template": "We should build a $RPLC1^ to increase productivity.",
+      "display_text": "We should build a $RPLC1\nto increase productivity.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:SDI DEFENSE:1",
+      "key": "SDI Defense",
+      "occurrence": 1,
+      "header_offset": 1313,
+      "body_offset": 1327,
+      "body_end": 1356,
+      "raw_body": "We should build a $RPLC1.\r\n\r\n",
+      "template": "We should build a $RPLC1.",
+      "display_text": "We should build a $RPLC1.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:SS STRUCTURAL:1",
+      "key": "SS Structural",
+      "occurrence": 1,
+      "header_offset": 1356,
+      "body_offset": 1372,
+      "body_end": 1372,
+      "raw_body": "",
+      "alias_of": "PRODUCE:SS MODULE:1",
+      "template": "We should build a $RPLC1^ to colonize other worlds.",
+      "display_text": "We should build a $RPLC1\nto colonize other worlds.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:SS COMPONENT:1",
+      "key": "SS Component",
+      "occurrence": 1,
+      "header_offset": 1372,
+      "body_offset": 1387,
+      "body_end": 1387,
+      "raw_body": "",
+      "alias_of": "PRODUCE:SS MODULE:1",
+      "template": "We should build a $RPLC1^ to colonize other worlds.",
+      "display_text": "We should build a $RPLC1\nto colonize other worlds.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:SS MODULE:1",
+      "key": "SS Module",
+      "occurrence": 1,
+      "header_offset": 1387,
+      "body_offset": 1399,
+      "body_end": 1455,
+      "raw_body": "We should build a $RPLC1^\r\nto colonize other worlds.\r\n\r\n",
+      "template": "We should build a $RPLC1^ to colonize other worlds.",
+      "display_text": "We should build a $RPLC1\nto colonize other worlds.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:SETTLERS:1",
+      "key": "Settlers",
+      "occurrence": 1,
+      "header_offset": 1455,
+      "body_offset": 1466,
+      "body_end": 1522,
+      "raw_body": "We should build $RPLC1^\r\nto colonize this continent.\r\n\r\n",
+      "template": "We should build $RPLC1^ to colonize this continent.",
+      "display_text": "We should build $RPLC1\nto colonize this continent.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:MILITIA:1",
+      "key": "Militia",
+      "occurrence": 1,
+      "header_offset": 1522,
+      "body_offset": 1532,
+      "body_end": 1532,
+      "raw_body": "",
+      "alias_of": "PRODUCE:MECH. INF.:1",
+      "template": "We should build $RPLC1^ to defend our cities.",
+      "display_text": "We should build $RPLC1\nto defend our cities.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:PHALANX:1",
+      "key": "Phalanx",
+      "occurrence": 1,
+      "header_offset": 1532,
+      "body_offset": 1542,
+      "body_end": 1542,
+      "raw_body": "",
+      "alias_of": "PRODUCE:MECH. INF.:1",
+      "template": "We should build $RPLC1^ to defend our cities.",
+      "display_text": "We should build $RPLC1\nto defend our cities.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:MUSKETEERS:1",
+      "key": "Musketeers",
+      "occurrence": 1,
+      "header_offset": 1542,
+      "body_offset": 1555,
+      "body_end": 1555,
+      "raw_body": "",
+      "alias_of": "PRODUCE:MECH. INF.:1",
+      "template": "We should build $RPLC1^ to defend our cities.",
+      "display_text": "We should build $RPLC1\nto defend our cities.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:RIFLEMEN:1",
+      "key": "Riflemen",
+      "occurrence": 1,
+      "header_offset": 1555,
+      "body_offset": 1566,
+      "body_end": 1566,
+      "raw_body": "",
+      "alias_of": "PRODUCE:MECH. INF.:1",
+      "template": "We should build $RPLC1^ to defend our cities.",
+      "display_text": "We should build $RPLC1\nto defend our cities.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:MECH. INF.:1",
+      "key": "Mech. Inf.",
+      "occurrence": 1,
+      "header_offset": 1566,
+      "body_offset": 1579,
+      "body_end": 1629,
+      "raw_body": "We should build $RPLC1^\r\nto defend our cities.\r\n\r\n",
+      "template": "We should build $RPLC1^ to defend our cities.",
+      "display_text": "We should build $RPLC1\nto defend our cities.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:LEGION:1",
+      "key": "Legion",
+      "occurrence": 1,
+      "header_offset": 1629,
+      "body_offset": 1638,
+      "body_end": 1638,
+      "raw_body": "",
+      "alias_of": "PRODUCE:BOMBER:1",
+      "template": "We should build a $RPLC1^ to attack our enemies.",
+      "display_text": "We should build a $RPLC1\nto attack our enemies.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:CAVALRY:1",
+      "key": "Cavalry",
+      "occurrence": 1,
+      "header_offset": 1638,
+      "body_offset": 1648,
+      "body_end": 1648,
+      "raw_body": "",
+      "alias_of": "PRODUCE:BOMBER:1",
+      "template": "We should build a $RPLC1^ to attack our enemies.",
+      "display_text": "We should build a $RPLC1\nto attack our enemies.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:KNIGHTS:1",
+      "key": "Knights",
+      "occurrence": 1,
+      "header_offset": 1648,
+      "body_offset": 1658,
+      "body_end": 1658,
+      "raw_body": "",
+      "alias_of": "PRODUCE:BOMBER:1",
+      "template": "We should build a $RPLC1^ to attack our enemies.",
+      "display_text": "We should build a $RPLC1\nto attack our enemies.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:CATAPULT:1",
+      "key": "Catapult",
+      "occurrence": 1,
+      "header_offset": 1658,
+      "body_offset": 1669,
+      "body_end": 1669,
+      "raw_body": "",
+      "alias_of": "PRODUCE:BOMBER:1",
+      "template": "We should build a $RPLC1^ to attack our enemies.",
+      "display_text": "We should build a $RPLC1\nto attack our enemies.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:CANNON:1",
+      "key": "Cannon",
+      "occurrence": 1,
+      "header_offset": 1669,
+      "body_offset": 1678,
+      "body_end": 1678,
+      "raw_body": "",
+      "alias_of": "PRODUCE:BOMBER:1",
+      "template": "We should build a $RPLC1^ to attack our enemies.",
+      "display_text": "We should build a $RPLC1\nto attack our enemies.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:CHARIOT:1",
+      "key": "Chariot",
+      "occurrence": 1,
+      "header_offset": 1678,
+      "body_offset": 1688,
+      "body_end": 1688,
+      "raw_body": "",
+      "alias_of": "PRODUCE:BOMBER:1",
+      "template": "We should build a $RPLC1^ to attack our enemies.",
+      "display_text": "We should build a $RPLC1\nto attack our enemies.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:ARMOR:1",
+      "key": "Armor",
+      "occurrence": 1,
+      "header_offset": 1688,
+      "body_offset": 1696,
+      "body_end": 1696,
+      "raw_body": "",
+      "alias_of": "PRODUCE:BOMBER:1",
+      "template": "We should build a $RPLC1^ to attack our enemies.",
+      "display_text": "We should build a $RPLC1\nto attack our enemies.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:ARTILLERY:1",
+      "key": "Artillery",
+      "occurrence": 1,
+      "header_offset": 1696,
+      "body_offset": 1708,
+      "body_end": 1708,
+      "raw_body": "",
+      "alias_of": "PRODUCE:BOMBER:1",
+      "template": "We should build a $RPLC1^ to attack our enemies.",
+      "display_text": "We should build a $RPLC1\nto attack our enemies.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:FIGHTER:1",
+      "key": "Fighter",
+      "occurrence": 1,
+      "header_offset": 1708,
+      "body_offset": 1718,
+      "body_end": 1718,
+      "raw_body": "",
+      "alias_of": "PRODUCE:BOMBER:1",
+      "template": "We should build a $RPLC1^ to attack our enemies.",
+      "display_text": "We should build a $RPLC1\nto attack our enemies.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:BOMBER:1",
+      "key": "Bomber",
+      "occurrence": 1,
+      "header_offset": 1718,
+      "body_offset": 1727,
+      "body_end": 1780,
+      "raw_body": "We should build a $RPLC1^\r\nto attack our enemies.\r\n\r\n",
+      "template": "We should build a $RPLC1^ to attack our enemies.",
+      "display_text": "We should build a $RPLC1\nto attack our enemies.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:TRIREME:1",
+      "key": "Trireme",
+      "occurrence": 1,
+      "header_offset": 1780,
+      "body_offset": 1790,
+      "body_end": 1790,
+      "raw_body": "",
+      "alias_of": "PRODUCE:SAIL:1",
+      "template": "We should build $RPLC1s^ to explore the world.",
+      "display_text": "We should build $RPLC1s\nto explore the world.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:SAIL:1",
+      "key": "Sail",
+      "occurrence": 1,
+      "header_offset": 1790,
+      "body_offset": 1797,
+      "body_end": 1848,
+      "raw_body": "We should build $RPLC1s^\r\nto explore the world.\r\n\r\n",
+      "template": "We should build $RPLC1s^ to explore the world.",
+      "display_text": "We should build $RPLC1s\nto explore the world.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:FRIGATE:1",
+      "key": "Frigate",
+      "occurrence": 1,
+      "header_offset": 1848,
+      "body_offset": 1858,
+      "body_end": 1858,
+      "raw_body": "",
+      "alias_of": "PRODUCE:SUBMARINE:1",
+      "template": "We should build $RPLC1s^ to rule the seas.",
+      "display_text": "We should build $RPLC1s\nto rule the seas.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:IRONCLAD:1",
+      "key": "Ironclad",
+      "occurrence": 1,
+      "header_offset": 1858,
+      "body_offset": 1869,
+      "body_end": 1869,
+      "raw_body": "",
+      "alias_of": "PRODUCE:SUBMARINE:1",
+      "template": "We should build $RPLC1s^ to rule the seas.",
+      "display_text": "We should build $RPLC1s\nto rule the seas.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:CRUISER:1",
+      "key": "Cruiser",
+      "occurrence": 1,
+      "header_offset": 1869,
+      "body_offset": 1879,
+      "body_end": 1879,
+      "raw_body": "",
+      "alias_of": "PRODUCE:SUBMARINE:1",
+      "template": "We should build $RPLC1s^ to rule the seas.",
+      "display_text": "We should build $RPLC1s\nto rule the seas.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:BATTLESHIP:1",
+      "key": "Battleship",
+      "occurrence": 1,
+      "header_offset": 1879,
+      "body_offset": 1892,
+      "body_end": 1892,
+      "raw_body": "",
+      "alias_of": "PRODUCE:SUBMARINE:1",
+      "template": "We should build $RPLC1s^ to rule the seas.",
+      "display_text": "We should build $RPLC1s\nto rule the seas.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:SUBMARINE:1",
+      "key": "Submarine",
+      "occurrence": 1,
+      "header_offset": 1892,
+      "body_offset": 1904,
+      "body_end": 1951,
+      "raw_body": "We should build $RPLC1s^\r\nto rule the seas.\r\n\r\n",
+      "template": "We should build $RPLC1s^ to rule the seas.",
+      "display_text": "We should build $RPLC1s\nto rule the seas.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:CARRIER:1",
+      "key": "Carrier",
+      "occurrence": 1,
+      "header_offset": 1951,
+      "body_offset": 1961,
+      "body_end": 1961,
+      "raw_body": "",
+      "alias_of": "PRODUCE:NUCLEAR:1",
+      "template": "We should build a $RPLC1.^",
+      "display_text": "We should build a $RPLC1.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:TRANSPORT:1",
+      "key": "Transport",
+      "occurrence": 1,
+      "header_offset": 1961,
+      "body_offset": 1973,
+      "body_end": 1973,
+      "raw_body": "",
+      "alias_of": "PRODUCE:NUCLEAR:1",
+      "template": "We should build a $RPLC1.^",
+      "display_text": "We should build a $RPLC1.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:NUCLEAR:1",
+      "key": "Nuclear",
+      "occurrence": 1,
+      "header_offset": 1973,
+      "body_offset": 1983,
+      "body_end": 2013,
+      "raw_body": "We should build a $RPLC1.^\r\n\r\n",
+      "template": "We should build a $RPLC1.^",
+      "display_text": "We should build a $RPLC1.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:DIPLOMAT:1",
+      "key": "Diplomat",
+      "occurrence": 1,
+      "header_offset": 2013,
+      "body_offset": 2024,
+      "body_end": 2098,
+      "raw_body": "We should build a $RPLC1^\r\nto make contact with other^\r\ncivilizations.\r\n\r\n",
+      "template": "We should build a $RPLC1^ to make contact with other^ civilizations.",
+      "display_text": "We should build a $RPLC1\nto make contact with other\ncivilizations.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "PRODUCE:CARAVAN:1",
+      "key": "Caravan",
+      "occurrence": 1,
+      "header_offset": 2098,
+      "body_offset": 2108,
+      "body_end": 2192,
+      "raw_body": "We should build a $RPLC1^\r\nto establish trade routes^\r\nwith other civilizations.\r\n\r\n",
+      "template": "We should build a $RPLC1^ to establish trade routes^ with other civilizations.",
+      "display_text": "We should build a $RPLC1\nto establish trade routes\nwith other civilizations.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    }
+  ],
+  "lookup": {
+    "TEMPLE": {
+      "entry_id": "PRODUCE:TEMPLE:1",
+      "method": "first_section_scan"
+    },
+    "CATHEDRAL": {
+      "entry_id": "PRODUCE:CATHEDRAL:1",
+      "method": "first_section_scan"
+    },
+    "COLOSSEUM": {
+      "entry_id": "PRODUCE:COLOSSEUM:1",
+      "method": "first_section_scan"
+    },
+    "BARRACKS": {
+      "entry_id": "PRODUCE:BARRACKS:1",
+      "method": "first_section_scan"
+    },
+    "GRANARY": {
+      "entry_id": "PRODUCE:GRANARY:1",
+      "method": "first_section_scan"
+    },
+    "MARKETPLACE": {
+      "entry_id": "PRODUCE:MARKETPLACE:1",
+      "method": "first_section_scan"
+    },
+    "BANK": {
+      "entry_id": "PRODUCE:BANK:1",
+      "method": "first_section_scan"
+    },
+    "LIBRARY": {
+      "entry_id": "PRODUCE:LIBRARY:1",
+      "method": "first_section_scan"
+    },
+    "UNIVERSITY": {
+      "entry_id": "PRODUCE:UNIVERSITY:1",
+      "method": "first_section_scan"
+    },
+    "COURTHOUSE": {
+      "entry_id": "PRODUCE:COURTHOUSE:1",
+      "method": "first_section_scan"
+    },
+    "CITY WALLS": {
+      "entry_id": "PRODUCE:CITY WALLS:1",
+      "method": "first_section_scan"
+    },
+    "AQUEDUCT": {
+      "entry_id": "PRODUCE:AQUEDUCT:1",
+      "method": "first_section_scan"
+    },
+    "MASS TRANSIT": {
+      "entry_id": "PRODUCE:MASS TRANSIT:1",
+      "method": "first_section_scan"
+    },
+    "RECYCLING CNTR.": {
+      "entry_id": "PRODUCE:RECYCLING CNTR.:1",
+      "method": "first_section_scan"
+    },
+    "FACTORY": {
+      "entry_id": "PRODUCE:FACTORY:1",
+      "method": "first_section_scan"
+    },
+    "MFG. PLANT": {
+      "entry_id": "PRODUCE:MFG. PLANT:1",
+      "method": "first_section_scan"
+    },
+    "POWER PLANT": {
+      "entry_id": "PRODUCE:POWER PLANT:1",
+      "method": "first_section_scan"
+    },
+    "HYDRO PLANT": {
+      "entry_id": "PRODUCE:HYDRO PLANT:1",
+      "method": "first_section_scan"
+    },
+    "NUCLEAR PLANT": {
+      "entry_id": "PRODUCE:NUCLEAR PLANT:1",
+      "method": "first_section_scan"
+    },
+    "SDI DEFENSE": {
+      "entry_id": "PRODUCE:SDI DEFENSE:1",
+      "method": "first_section_scan"
+    },
+    "SS STRUCTURAL": {
+      "entry_id": "PRODUCE:SS STRUCTURAL:1",
+      "method": "first_section_scan"
+    },
+    "SS COMPONENT": {
+      "entry_id": "PRODUCE:SS COMPONENT:1",
+      "method": "first_section_scan"
+    },
+    "SS MODULE": {
+      "entry_id": "PRODUCE:SS MODULE:1",
+      "method": "first_section_scan"
+    },
+    "SETTLERS": {
+      "entry_id": "PRODUCE:SETTLERS:1",
+      "method": "first_section_scan"
+    },
+    "MILITIA": {
+      "entry_id": "PRODUCE:MILITIA:1",
+      "method": "first_section_scan"
+    },
+    "PHALANX": {
+      "entry_id": "PRODUCE:PHALANX:1",
+      "method": "first_section_scan"
+    },
+    "MUSKETEERS": {
+      "entry_id": "PRODUCE:MUSKETEERS:1",
+      "method": "first_section_scan"
+    },
+    "RIFLEMEN": {
+      "entry_id": "PRODUCE:RIFLEMEN:1",
+      "method": "first_section_scan"
+    },
+    "MECH. INF.": {
+      "entry_id": "PRODUCE:MECH. INF.:1",
+      "method": "first_section_scan"
+    },
+    "LEGION": {
+      "entry_id": "PRODUCE:LEGION:1",
+      "method": "first_section_scan"
+    },
+    "CAVALRY": {
+      "entry_id": "PRODUCE:CAVALRY:1",
+      "method": "first_section_scan"
+    },
+    "KNIGHTS": {
+      "entry_id": "PRODUCE:KNIGHTS:1",
+      "method": "first_section_scan"
+    },
+    "CATAPULT": {
+      "entry_id": "PRODUCE:CATAPULT:1",
+      "method": "first_section_scan"
+    },
+    "CANNON": {
+      "entry_id": "PRODUCE:CANNON:1",
+      "method": "first_section_scan"
+    },
+    "CHARIOT": {
+      "entry_id": "PRODUCE:CHARIOT:1",
+      "method": "first_section_scan"
+    },
+    "ARMOR": {
+      "entry_id": "PRODUCE:ARMOR:1",
+      "method": "first_section_scan"
+    },
+    "ARTILLERY": {
+      "entry_id": "PRODUCE:ARTILLERY:1",
+      "method": "first_section_scan"
+    },
+    "FIGHTER": {
+      "entry_id": "PRODUCE:FIGHTER:1",
+      "method": "first_section_scan"
+    },
+    "BOMBER": {
+      "entry_id": "PRODUCE:BOMBER:1",
+      "method": "first_section_scan"
+    },
+    "TRIREME": {
+      "entry_id": "PRODUCE:TRIREME:1",
+      "method": "first_section_scan"
+    },
+    "SAIL": {
+      "entry_id": "PRODUCE:SAIL:1",
+      "method": "first_section_scan"
+    },
+    "FRIGATE": {
+      "entry_id": "PRODUCE:FRIGATE:1",
+      "method": "first_section_scan"
+    },
+    "IRONCLAD": {
+      "entry_id": "PRODUCE:IRONCLAD:1",
+      "method": "first_section_scan"
+    },
+    "CRUISER": {
+      "entry_id": "PRODUCE:CRUISER:1",
+      "method": "first_section_scan"
+    },
+    "BATTLESHIP": {
+      "entry_id": "PRODUCE:BATTLESHIP:1",
+      "method": "first_section_scan"
+    },
+    "SUBMARINE": {
+      "entry_id": "PRODUCE:SUBMARINE:1",
+      "method": "first_section_scan"
+    },
+    "CARRIER": {
+      "entry_id": "PRODUCE:CARRIER:1",
+      "method": "first_section_scan"
+    },
+    "TRANSPORT": {
+      "entry_id": "PRODUCE:TRANSPORT:1",
+      "method": "first_section_scan"
+    },
+    "NUCLEAR": {
+      "entry_id": "PRODUCE:NUCLEAR:1",
+      "method": "first_section_scan"
+    },
+    "DIPLOMAT": {
+      "entry_id": "PRODUCE:DIPLOMAT:1",
+      "method": "first_section_scan"
+    },
+    "CARAVAN": {
+      "entry_id": "PRODUCE:CARAVAN:1",
+      "method": "first_section_scan"
+    }
+  },
+  "sentinels": [
+    {
+      "id": "PRODUCE:END:1",
+      "key": "END",
+      "occurrence": 1,
+      "header_offset": 2192,
+      "body_offset": 2198,
+      "body_end": 2199,
+      "raw_body": "\u001a"
+    }
+  ],
+  "format": "indexed_named_sections",
+  "excluded_binary_prefix_bytes": 530,
+  "excluded_prefix_sha256": "975b058e2900f91003df3252b8661ce9fc21abf4a0a9452c79e8061f19e7e216"
+}

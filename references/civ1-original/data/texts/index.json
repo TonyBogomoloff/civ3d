@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "encoding": "UTF-8",
+  "placeholder_tokens": [
+    "$US",
+    "$THEM",
+    "$BUCKS",
+    "$RPLC1",
+    "$RPLC2"
+  ],
+  "sources": [
+    {
+      "file": "BLURB0.TXT",
+      "json": "texts/BLURB0.TXT.json",
+      "utf8": "texts/BLURB0.TXT.utf8.txt",
+      "entries": 68,
+      "format": "indexed_named_sections"
+    },
+    {
+      "file": "BLURB1.TXT",
+      "json": "texts/BLURB1.TXT.json",
+      "utf8": "texts/BLURB1.TXT.utf8.txt",
+      "entries": 90,
+      "format": "indexed_named_sections"
+    },
+    {
+      "file": "BLURB2.TXT",
+      "json": "texts/BLURB2.TXT.json",
+      "utf8": "texts/BLURB2.TXT.utf8.txt",
+      "entries": 56,
+      "format": "indexed_named_sections"
+    },
+    {
+      "file": "BLURB3.TXT",
+      "json": "texts/BLURB3.TXT.json",
+      "utf8": "texts/BLURB3.TXT.utf8.txt",
+      "entries": 0,
+      "format": "indexed_named_sections"
+    },
+    {
+      "file": "BLURB4.TXT",
+      "json": "texts/BLURB4.TXT.json",
+      "utf8": "texts/BLURB4.TXT.utf8.txt",
+      "entries": 42,
+      "format": "indexed_named_sections"
+    },
+    {
+      "file": "CREDITS.TXT",
+      "json": "texts/CREDITS.TXT.json",
+      "utf8": "texts/CREDITS.TXT.utf8.txt",
+      "entries": 1,
+      "format": "plain_text"
+    },
+    {
+      "file": "ERROR.TXT",
+      "json": "texts/ERROR.TXT.json",
+      "utf8": "texts/ERROR.TXT.utf8.txt",
+      "entries": 12,
+      "format": "indexed_named_sections"
+    },
+    {
+      "file": "HELP.TXT",
+      "json": "texts/HELP.TXT.json",
+      "utf8": "texts/HELP.TXT.utf8.txt",
+      "entries": 18,
+      "format": "indexed_named_sections"
+    },
+    {
+      "file": "INTRO.TXT",
+      "json": "texts/INTRO.TXT.json",
+      "utf8": "texts/INTRO.TXT.utf8.txt",
+      "entries": 1,
+      "format": "plain_text"
+    },
+    {
+      "file": "INTRO3.TXT",
+      "json": "texts/INTRO3.TXT.json",
+      "utf8": "texts/INTRO3.TXT.utf8.txt",
+      "entries": 1,
+      "format": "plain_text"
+    },
+    {
+      "file": "KING.TXT",
+      "json": "texts/KING.TXT.json",
+      "utf8": "texts/KING.TXT.utf8.txt",
+      "entries": 60,
+      "format": "indexed_named_sections"
+    },
+    {
+      "file": "PRODUCE.TXT",
+      "json": "texts/PRODUCE.TXT.json",
+      "utf8": "texts/PRODUCE.TXT.utf8.txt",
+      "entries": 51,
+      "format": "indexed_named_sections"
+    },
+    {
+      "file": "READ.ME",
+      "json": "texts/READ.ME.json",
+      "utf8": "texts/READ.ME.utf8.txt",
+      "entries": 1,
+      "format": "plain_text"
+    },
+    {
+      "file": "STORY.TXT",
+      "json": "texts/STORY.TXT.json",
+      "utf8": "texts/STORY.TXT.utf8.txt",
+      "entries": 8,
+      "format": "underscore_separated_intro_panels"
+    }
+  ],
+  "welcome_template_entry_id": "KING:INIT:1",
+  "intro_panel_entry_ids": [
+    "STORY:PANEL:1",
+    "STORY:PANEL:2",
+    "STORY:PANEL:3",
+    "STORY:PANEL:4",
+    "STORY:PANEL:5",
+    "STORY:PANEL:6",
+    "STORY:PANEL:7",
+    "STORY:PANEL:8"
+  ]
+}

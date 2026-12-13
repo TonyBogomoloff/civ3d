@@ -1,0 +1,320 @@
+{
+  "source_file": "HELP.TXT",
+  "sha256": "f7cbec0e8d5f12f1ba9ba92a6d1af313e757d634b3547ff1ea37682c726765cb",
+  "bytes": 5255,
+  "encoding": "cp437",
+  "entries": [
+    {
+      "id": "HELP:FIRSTMOVE:1",
+      "key": "FIRSTMOVE",
+      "occurrence": 1,
+      "header_offset": 530,
+      "body_offset": 542,
+      "body_end": 723,
+      "raw_body": "Your first task is to find a suitable^\r\nsite and found your capital city.^\r\nThe best city sites are near rivers,^\r\ngrasslands, coastal areas, or areas^\r\nnear special resources.^\r\n\r\n",
+      "template": "Your first task is to find a suitable^ site and found your capital city.^ The best city sites are near rivers,^ grasslands, coastal areas, or areas^ near special resources.^",
+      "display_text": "Your first task is to find a suitable\nsite and found your capital city.\nThe best city sites are near rivers,\ngrasslands, coastal areas, or areas\nnear special resources.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:BUILDCITY:1",
+      "key": "BUILDCITY",
+      "occurrence": 1,
+      "header_offset": 723,
+      "body_offset": 735,
+      "body_end": 876,
+      "raw_body": "This spot looks like a good site for a^\r\ncity. Select 'Found New City' from the^\r\nORDERS menu or use the 'b' key to found^\r\na city here.^\r\n\r\n",
+      "template": "This spot looks like a good site for a^ city. Select 'Found New City' from the^ ORDERS menu or use the 'b' key to found^ a city here.^",
+      "display_text": "This spot looks like a good site for a\ncity. Select 'Found New City' from the\nORDERS menu or use the 'b' key to found\na city here.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:FIRSTPRODUCT:1",
+      "key": "FIRSTPRODUCT",
+      "occurrence": 1,
+      "header_offset": 876,
+      "body_offset": 891,
+      "body_end": 1248,
+      "raw_body": "Each of your cities can build additional^\r\nSettlers, military units, or city improve-^\r\nments to further the growth of your civil-^\r\nization. Only one item can be in production^\r\nper city. Production orders can be changed^\r\nat any time. Select the item you wish to^\r\nbuild by clicking the 'CHANGE' button in^\r\nthe city information screen which follows.^\r\n\r\n",
+      "template": "Each of your cities can build additional^ Settlers, military units, or city improve-^ ments to further the growth of your civil-^ ization. Only one item can be in production^ per city. Production orders can be changed^ at any time. Select the item you wish to^ build by clicking the 'CHANGE' button in^ the city information screen which follows.^",
+      "display_text": "Each of your cities can build additional\nSettlers, military units, or city improve-\nments to further the growth of your civil-\nization. Only one item can be in production\nper city. Production orders can be changed\nat any time. Select the item you wish to\nbuild by clicking the 'CHANGE' button in\nthe city information screen which follows.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:FIRSTCIV:1",
+      "key": "FIRSTCIV",
+      "occurrence": 1,
+      "header_offset": 1248,
+      "body_offset": 1259,
+      "body_end": 1514,
+      "raw_body": "Cities also act as centers for trade and^\r\nthe flow of information. Your wise men^\r\nand scientists can collect this information^\r\nto acquire important new abilities and^\r\nskills for your civilization. Use the^\r\nfollowing menu to direct their studies:^\r\n\r\n",
+      "template": "Cities also act as centers for trade and^ the flow of information. Your wise men^ and scientists can collect this information^ to acquire important new abilities and^ skills for your civilization. Use the^ following menu to direct their studies:^",
+      "display_text": "Cities also act as centers for trade and\nthe flow of information. Your wise men\nand scientists can collect this information\nto acquire important new abilities and\nskills for your civilization. Use the\nfollowing menu to direct their studies:",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:FIRSTUNIT1:1",
+      "key": "FIRSTUNIT1",
+      "occurrence": 1,
+      "header_offset": 1514,
+      "body_offset": 1527,
+      "body_end": 1758,
+      "raw_body": "You have just built your first military^\r\nunit. Use the keyboard arrows to move^\r\nthis unit and the Orders menu to give^\r\nspecial commands. Military units allow^\r\nyou to explore, expand, attack, and^\r\ndefend your civilization. \r\n\r\n",
+      "template": "You have just built your first military^ unit. Use the keyboard arrows to move^ this unit and the Orders menu to give^ special commands. Military units allow^ you to explore, expand, attack, and^ defend your civilization.",
+      "display_text": "You have just built your first military\nunit. Use the keyboard arrows to move\nthis unit and the Orders menu to give\nspecial commands. Military units allow\nyou to explore, expand, attack, and\ndefend your civilization.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:FIRSTUNIT2:1",
+      "key": "FIRSTUNIT2",
+      "occurrence": 1,
+      "header_offset": 1758,
+      "body_offset": 1771,
+      "body_end": 2005,
+      "raw_body": "Fortify units in your cities to defend^\r\nthem against barbarians or enemy armies.^\r\nSettler units can found new cities as well^\r\nas build roads, irrigation, and mines.^\r\nAttack your enemies with Legions, Chariots,^\r\nand Catapults.\r\n\r\n",
+      "template": "Fortify units in your cities to defend^ them against barbarians or enemy armies.^ Settler units can found new cities as well^ as build roads, irrigation, and mines.^ Attack your enemies with Legions, Chariots,^ and Catapults.",
+      "display_text": "Fortify units in your cities to defend\nthem against barbarians or enemy armies.\nSettler units can found new cities as well\nas build roads, irrigation, and mines.\nAttack your enemies with Legions, Chariots,\nand Catapults.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:MINING:1",
+      "key": "MINING",
+      "occurrence": 1,
+      "header_offset": 2005,
+      "body_offset": 2014,
+      "body_end": 2131,
+      "raw_body": "This area could produce more resources.^\r\nMining ('m') these hills will add to the^\r\nproduction capacity of $US.^\r\n\r\n",
+      "template": "This area could produce more resources.^ Mining ('m') these hills will add to the^ production capacity of $US.^",
+      "display_text": "This area could produce more resources.\nMining ('m') these hills will add to the\nproduction capacity of $US.",
+      "placeholders": [
+        "$US"
+      ]
+    },
+    {
+      "id": "HELP:IRRIGATE:1",
+      "key": "IRRIGATE",
+      "occurrence": 1,
+      "header_offset": 2131,
+      "body_offset": 2142,
+      "body_end": 2265,
+      "raw_body": "This would be a suitable area to build^\r\nirrigation ('i'). More food will help the^\r\ncity of $US to grow more rapidly.^\r\n\r\n",
+      "template": "This would be a suitable area to build^ irrigation ('i'). More food will help the^ city of $US to grow more rapidly.^",
+      "display_text": "This would be a suitable area to build\nirrigation ('i'). More food will help the\ncity of $US to grow more rapidly.",
+      "placeholders": [
+        "$US"
+      ]
+    },
+    {
+      "id": "HELP:ROAD:1",
+      "key": "ROAD",
+      "occurrence": 1,
+      "header_offset": 2265,
+      "body_offset": 2272,
+      "body_end": 2418,
+      "raw_body": "This would be a good place to build a^\r\nroad. Your units will be able to move^\r\nfaster and more trade will be generated^\r\nin the city of $US.^\r\n\r\n",
+      "template": "This would be a good place to build a^ road. Your units will be able to move^ faster and more trade will be generated^ in the city of $US.^",
+      "display_text": "This would be a good place to build a\nroad. Your units will be able to move\nfaster and more trade will be generated\nin the city of $US.",
+      "placeholders": [
+        "$US"
+      ]
+    },
+    {
+      "id": "HELP:MONARCHY:1",
+      "key": "MONARCHY",
+      "occurrence": 1,
+      "header_offset": 2418,
+      "body_offset": 2429,
+      "body_end": 2706,
+      "raw_body": "You have just acquired knowledge of^\r\nMONARCHY. Under a MONARCHY your citizens^\r\nare more productive but the maintenance^\r\ncosts of military units are higher. To^\r\nchange your government to a MONARCHY,^\r\nyou must first have a Revolution!^\r\n(Revolution: see the GAME Menu).^\r\n\r\n",
+      "template": "You have just acquired knowledge of^ MONARCHY. Under a MONARCHY your citizens^ are more productive but the maintenance^ costs of military units are higher. To^ change your government to a MONARCHY,^ you must first have a Revolution!^ (Revolution: see the GAME Menu).^",
+      "display_text": "You have just acquired knowledge of\nMONARCHY. Under a MONARCHY your citizens\nare more productive but the maintenance\ncosts of military units are higher. To\nchange your government to a MONARCHY,\nyou must first have a Revolution!\n(Revolution: see the GAME Menu).",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:LAND:1",
+      "key": "LAND",
+      "occurrence": 1,
+      "header_offset": 2706,
+      "body_offset": 2713,
+      "body_end": 3074,
+      "raw_body": "LAND MASS:^\r\n^\r\n- A planet with a normal land mass will favor a mixture of islands and continents.^\r\n- A planet with a small land mass will tend to have more islands, encouraging\r\nisolated and undisturbed civilization development.^\r\n- A planet with a large land mass will tend to have more continents, encouraging\r\nmore trade and war between civilizations.^\r\n\r\n",
+      "template": "LAND MASS:^ ^ - A planet with a normal land mass will favor a mixture of islands and continents.^ - A planet with a small land mass will tend to have more islands, encouraging isolated and undisturbed civilization development.^ - A planet with a large land mass will tend to have more continents, encouraging more trade and war between civilizations.^",
+      "display_text": "LAND MASS:\n\n- A planet with a normal land mass will favor a mixture of islands and continents.\n- A planet with a small land mass will tend to have more islands, encouraging isolated and undisturbed civilization development.\n- A planet with a large land mass will tend to have more continents, encouraging more trade and war between civilizations.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:TEMPERATURE:1",
+      "key": "TEMPERATURE",
+      "occurrence": 1,
+      "header_offset": 3074,
+      "body_offset": 3088,
+      "body_end": 3426,
+      "raw_body": "TEMPERATURE:^\r\n^\r\n- A planet with TEMPERATE temperatures will favor a mixture of all terrain types.^\r\n- A planet with COOL temperatures will favor the formation of Arctic and\r\nTundra terrain at the expense of Desert.^\r\n- A planet with WARM temperatures will favor the formation of Desert\r\nterrain at the expense of Tundra and Arctic.^\r\n\r\n",
+      "template": "TEMPERATURE:^ ^ - A planet with TEMPERATE temperatures will favor a mixture of all terrain types.^ - A planet with COOL temperatures will favor the formation of Arctic and Tundra terrain at the expense of Desert.^ - A planet with WARM temperatures will favor the formation of Desert terrain at the expense of Tundra and Arctic.^",
+      "display_text": "TEMPERATURE:\n\n- A planet with TEMPERATE temperatures will favor a mixture of all terrain types.\n- A planet with COOL temperatures will favor the formation of Arctic and Tundra terrain at the expense of Desert.\n- A planet with WARM temperatures will favor the formation of Desert terrain at the expense of Tundra and Arctic.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:CLIMATE:1",
+      "key": "CLIMATE",
+      "occurrence": 1,
+      "header_offset": 3426,
+      "body_offset": 3436,
+      "body_end": 3679,
+      "raw_body": "CLIMATE:^\r\n^\r\n- A planet with a NORMAL climate will favor a mixture of all terrain types.^\r\n- A planet with an ARID climate will have more Desert and Plains.^\r\n- A planet with with a WET climate will have more Jungles, Swamps, and Rivers.^\r\n\r\n",
+      "template": "CLIMATE:^ ^ - A planet with a NORMAL climate will favor a mixture of all terrain types.^ - A planet with an ARID climate will have more Desert and Plains.^ - A planet with with a WET climate will have more Jungles, Swamps, and Rivers.^",
+      "display_text": "CLIMATE:\n\n- A planet with a NORMAL climate will favor a mixture of all terrain types.\n- A planet with an ARID climate will have more Desert and Plains.\n- A planet with with a WET climate will have more Jungles, Swamps, and Rivers.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:AGE:1",
+      "key": "AGE",
+      "occurrence": 1,
+      "header_offset": 3679,
+      "body_offset": 3685,
+      "body_end": 3835,
+      "raw_body": "AGE:\r\n^\r\n- A younger planet has large areas of similar terrain (forests, mountains, etc.)\r\n- An older planet has smaller, more broken up features.\r\n\r\n",
+      "template": "AGE: ^ - A younger planet has large areas of similar terrain (forests, mountains, etc.) - An older planet has smaller, more broken up features.",
+      "display_text": "AGE: \n- A younger planet has large areas of similar terrain (forests, mountains, etc.) - An older planet has smaller, more broken up features.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:HELP1:1",
+      "key": "HELP1",
+      "occurrence": 1,
+      "header_offset": 3835,
+      "body_offset": 3843,
+      "body_end": 4177,
+      "raw_body": "GENERAL PRINCIPLES: (1)^\r\n^\r\nDefend your cities with at least one^\r\n(preferably two) good defensive units.^\r\n^\r\nStrike a balance between improving your^\r\nexisting cities and striking out to found^\r\nnew cities.^\r\n^\r\nDon't expand beyond your ability to defend^\r\nyourself; barbarians and hostile armies^\r\nmay appear without warning.^\r\n\r\n",
+      "template": "GENERAL PRINCIPLES: (1)^ ^ Defend your cities with at least one^ (preferably two) good defensive units.^ ^ Strike a balance between improving your^ existing cities and striking out to found^ new cities.^ ^ Don't expand beyond your ability to defend^ yourself; barbarians and hostile armies^ may appear without warning.^",
+      "display_text": "GENERAL PRINCIPLES: (1)\n\nDefend your cities with at least one\n(preferably two) good defensive units.\n\nStrike a balance between improving your\nexisting cities and striking out to found\nnew cities.\n\nDon't expand beyond your ability to defend\nyourself; barbarians and hostile armies\nmay appear without warning.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:HELP2:1",
+      "key": "HELP2",
+      "occurrence": 1,
+      "header_offset": 4177,
+      "body_offset": 4185,
+      "body_end": 4591,
+      "raw_body": "GENERAL PRINCIPLES: (2)^\r\n^\r\nMake peace with your stronger neighbors.^\r\nIsolate and conquer your weaker neighbors.^\r\n^\r\nThink about changing your government to^\r\nMonarchy once your cities reach sizes of^\r\nsix or seven.^\r\n^\r\nAs your civilization grows don't forget to^\r\nuse your Diplomats to learn what your^\r\nopponents are up to. Use Caravans to^\r\nestablish trade routes and strengthen^\r\nyour economy.^\r\n\r\n",
+      "template": "GENERAL PRINCIPLES: (2)^ ^ Make peace with your stronger neighbors.^ Isolate and conquer your weaker neighbors.^ ^ Think about changing your government to^ Monarchy once your cities reach sizes of^ six or seven.^ ^ As your civilization grows don't forget to^ use your Diplomats to learn what your^ opponents are up to. Use Caravans to^ establish trade routes and strengthen^ your economy.^",
+      "display_text": "GENERAL PRINCIPLES: (2)\n\nMake peace with your stronger neighbors.\nIsolate and conquer your weaker neighbors.\n\nThink about changing your government to\nMonarchy once your cities reach sizes of\nsix or seven.\n\nAs your civilization grows don't forget to\nuse your Diplomats to learn what your\nopponents are up to. Use Caravans to\nestablish trade routes and strengthen\nyour economy.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:DISORDER:1",
+      "key": "DISORDER",
+      "occurrence": 1,
+      "header_offset": 4591,
+      "body_offset": 4602,
+      "body_end": 5033,
+      "raw_body": "A city falls into Civil Disorder when^\r\nthe number of unhappy citizens exceeds^\r\nthe number of happy citizens. Growth^\r\nand production cease while a city is^\r\nin disorder. Remedies for disorder^\r\ninclude: turning citizens into enter-^\r\ntainers, moving military units into^\r\nthe city, building a Temple, Cathedral,^\r\nor Colosseum, increasing the amount of^\r\ntrade used for Luxuries. See pp. 66 in^\r\nthe manual for more details.^\r\n\r\n",
+      "template": "A city falls into Civil Disorder when^ the number of unhappy citizens exceeds^ the number of happy citizens. Growth^ and production cease while a city is^ in disorder. Remedies for disorder^ include: turning citizens into enter-^ tainers, moving military units into^ the city, building a Temple, Cathedral,^ or Colosseum, increasing the amount of^ trade used for Luxuries. See pp. 66 in^ the manual for more details.^",
+      "display_text": "A city falls into Civil Disorder when\nthe number of unhappy citizens exceeds\nthe number of happy citizens. Growth\nand production cease while a city is\nin disorder. Remedies for disorder\ninclude: turning citizens into enter-\ntainers, moving military units into\nthe city, building a Temple, Cathedral,\nor Colosseum, increasing the amount of\ntrade used for Luxuries. See pp. 66 in\nthe manual for more details.",
+      "placeholders": []
+    },
+    {
+      "id": "HELP:SCHISM:1",
+      "key": "SCHISM",
+      "occurrence": 1,
+      "header_offset": 5033,
+      "body_offset": 5042,
+      "body_end": 5248,
+      "raw_body": "The $THEM are a large and powerful^\r\ncivilization. However, rebel factions^ \r\nthreaten to start a civil war. If your^\r\narmies can capture their capital city,^\r\nthe shock could split the country in two!^\r\n\r\n",
+      "template": "The $THEM are a large and powerful^ civilization. However, rebel factions^ threaten to start a civil war. If your^ armies can capture their capital city,^ the shock could split the country in two!^",
+      "display_text": "The $THEM are a large and powerful\ncivilization. However, rebel factions\nthreaten to start a civil war. If your\narmies can capture their capital city,\nthe shock could split the country in two!",
+      "placeholders": [
+        "$THEM"
+      ]
+    }
+  ],
+  "lookup": {
+    "FIRSTMOVE": {
+      "entry_id": "HELP:FIRSTMOVE:1",
+      "method": "original_cached_offset"
+    },
+    "BUILDCITY": {
+      "entry_id": "HELP:BUILDCITY:1",
+      "method": "original_cached_offset"
+    },
+    "FIRSTPRODUCT": {
+      "entry_id": "HELP:FIRSTPRODUCT:1",
+      "method": "original_cached_offset"
+    },
+    "FIRSTCIV": {
+      "entry_id": "HELP:FIRSTCIV:1",
+      "method": "original_cached_offset"
+    },
+    "FIRSTUNIT1": {
+      "entry_id": "HELP:FIRSTUNIT1:1",
+      "method": "original_cached_offset"
+    },
+    "FIRSTUNIT2": {
+      "entry_id": "HELP:FIRSTUNIT2:1",
+      "method": "original_cached_offset"
+    },
+    "MINING": {
+      "entry_id": "HELP:MINING:1",
+      "method": "original_cached_offset"
+    },
+    "IRRIGATE": {
+      "entry_id": "HELP:IRRIGATE:1",
+      "method": "original_cached_offset"
+    },
+    "ROAD": {
+      "entry_id": "HELP:ROAD:1",
+      "method": "original_cached_offset"
+    },
+    "MONARCHY": {
+      "entry_id": "HELP:MONARCHY:1",
+      "method": "original_cached_offset"
+    },
+    "LAND": {
+      "entry_id": "HELP:LAND:1",
+      "method": "original_cached_offset"
+    },
+    "TEMPERATURE": {
+      "entry_id": "HELP:TEMPERATURE:1",
+      "method": "original_cached_offset"
+    },
+    "CLIMATE": {
+      "entry_id": "HELP:CLIMATE:1",
+      "method": "original_cached_offset"
+    },
+    "AGE": {
+      "entry_id": "HELP:AGE:1",
+      "method": "original_cached_offset"
+    },
+    "HELP1": {
+      "entry_id": "HELP:HELP1:1",
+      "method": "original_cached_offset"
+    },
+    "HELP2": {
+      "entry_id": "HELP:HELP2:1",
+      "method": "original_cached_offset"
+    },
+    "DISORDER": {
+      "entry_id": "HELP:DISORDER:1",
+      "method": "original_cached_offset"
+    },
+    "SCHISM": {
+      "entry_id": "HELP:SCHISM:1",
+      "method": "original_cached_offset"
+    }
+  },
+  "sentinels": [
+    {
+      "id": "HELP:END:1",
+      "key": "END",
+      "occurrence": 1,
+      "header_offset": 5248,
+      "body_offset": 5254,
+      "body_end": 5255,
+      "raw_body": "\u001a"
+    }
+  ],
+  "format": "indexed_named_sections",
+  "excluded_binary_prefix_bytes": 530,
+  "excluded_prefix_sha256": "22f93492032e679d6e284428b8d890e532b2715254f076840263ed2f666b92fd"
+}

@@ -1,0 +1,558 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "records": [
+    {
+      "id": 0,
+      "name": "Desert",
+      "base_terrain_id": 0,
+      "is_resource_variant": false,
+      "movement_cost": 1,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 0,
+        "shields": 1,
+        "trade": 0
+      },
+      "field5_raw": 1,
+      "map_tile_code": 14,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173106,
+        "offset_hex": "0x2a432",
+        "length": 19,
+        "sha256": "fb29638a745efbeb29330b8d3ba70b6cd88f00a47577e05956bf149d3796faf1"
+      }
+    },
+    {
+      "id": 1,
+      "name": "Plains",
+      "base_terrain_id": 1,
+      "is_resource_variant": false,
+      "movement_cost": 1,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 1,
+        "shields": 1,
+        "trade": 0
+      },
+      "field5_raw": 1,
+      "map_tile_code": 6,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173125,
+        "offset_hex": "0x2a445",
+        "length": 19,
+        "sha256": "c79c4906e826d6320a53d72a02d4d42ef642fef12c031e56fdfb7b725854c215"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Grassland",
+      "base_terrain_id": 2,
+      "is_resource_variant": false,
+      "movement_cost": 1,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 2,
+        "shields": 1,
+        "trade": 0
+      },
+      "field5_raw": 1,
+      "map_tile_code": 10,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173144,
+        "offset_hex": "0x2a458",
+        "length": 19,
+        "sha256": "0a5b0878af42ad8f63ac880e4c7572c23d45d678d3ec7f18e0bccd927652c272"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Forest",
+      "base_terrain_id": 3,
+      "is_resource_variant": false,
+      "movement_cost": 2,
+      "defense_halves": 3,
+      "defense_multiplier": 1.5,
+      "base_yield": {
+        "food": 1,
+        "shields": 2,
+        "trade": 0
+      },
+      "field5_raw": 2,
+      "map_tile_code": 2,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173163,
+        "offset_hex": "0x2a46b",
+        "length": 19,
+        "sha256": "55bcc67290d21e9302d0d2a7cbe3e90a739993fd85df95d7cfdfda35c91d95d6"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Hills",
+      "base_terrain_id": 4,
+      "is_resource_variant": false,
+      "movement_cost": 2,
+      "defense_halves": 4,
+      "defense_multiplier": 2.0,
+      "base_yield": {
+        "food": 1,
+        "shields": 0,
+        "trade": 0
+      },
+      "field5_raw": 2,
+      "map_tile_code": 12,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173182,
+        "offset_hex": "0x2a47e",
+        "length": 19,
+        "sha256": "bfde87c93843c6a9ab29c50802cf8e33c5cceb8020f7319a80672d1690bfd331"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Mountains",
+      "base_terrain_id": 5,
+      "is_resource_variant": false,
+      "movement_cost": 3,
+      "defense_halves": 6,
+      "defense_multiplier": 3.0,
+      "base_yield": {
+        "food": 0,
+        "shields": 1,
+        "trade": 0
+      },
+      "field5_raw": 3,
+      "map_tile_code": 13,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173201,
+        "offset_hex": "0x2a491",
+        "length": 19,
+        "sha256": "ccd73885a7d2d533ffe279870efb01c32b16023b605a1218e4094060a4657e07"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Tundra",
+      "base_terrain_id": 6,
+      "is_resource_variant": false,
+      "movement_cost": 1,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 1,
+        "shields": 0,
+        "trade": 0
+      },
+      "field5_raw": 0,
+      "map_tile_code": 7,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173220,
+        "offset_hex": "0x2a4a4",
+        "length": 19,
+        "sha256": "8b1afa14bb73236bc32cc04998f1d509c2762a1929b5253d0ce8e5822f0498ff"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Arctic",
+      "base_terrain_id": 7,
+      "is_resource_variant": false,
+      "movement_cost": 2,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 0,
+        "shields": 0,
+        "trade": 0
+      },
+      "field5_raw": 0,
+      "map_tile_code": 15,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173239,
+        "offset_hex": "0x2a4b7",
+        "length": 19,
+        "sha256": "90a0e797f6ded1d9e4769a475d5ea896c79c90989bd3840eb59c2687210edffd"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Swamp",
+      "base_terrain_id": 8,
+      "is_resource_variant": false,
+      "movement_cost": 2,
+      "defense_halves": 3,
+      "defense_multiplier": 1.5,
+      "base_yield": {
+        "food": 1,
+        "shields": 0,
+        "trade": 0
+      },
+      "field5_raw": 0,
+      "map_tile_code": 3,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173258,
+        "offset_hex": "0x2a4ca",
+        "length": 19,
+        "sha256": "551088f78a5cf35cdfb06cf357cb7754fb84f872284d03088ac8f42b9da02895"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Jungle",
+      "base_terrain_id": 9,
+      "is_resource_variant": false,
+      "movement_cost": 2,
+      "defense_halves": 3,
+      "defense_multiplier": 1.5,
+      "base_yield": {
+        "food": 1,
+        "shields": 0,
+        "trade": 0
+      },
+      "field5_raw": 0,
+      "map_tile_code": 11,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173277,
+        "offset_hex": "0x2a4dd",
+        "length": 19,
+        "sha256": "7638390d4c909d424d090d5bef914eac5825970893028eb91062706b03063c36"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Ocean",
+      "base_terrain_id": 10,
+      "is_resource_variant": false,
+      "movement_cost": 1,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 1,
+        "shields": 0,
+        "trade": 2
+      },
+      "field5_raw": 0,
+      "map_tile_code": 1,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173296,
+        "offset_hex": "0x2a4f0",
+        "length": 19,
+        "sha256": "a8163ac9a1a7d712a65fb93370297953fd101c5aea4ede43ff10c35f6ac0ba52"
+      }
+    },
+    {
+      "id": 11,
+      "name": "River",
+      "base_terrain_id": 11,
+      "is_resource_variant": false,
+      "movement_cost": 1,
+      "defense_halves": 3,
+      "defense_multiplier": 1.5,
+      "base_yield": {
+        "food": 2,
+        "shields": 1,
+        "trade": 1
+      },
+      "field5_raw": 2,
+      "map_tile_code": 9,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173315,
+        "offset_hex": "0x2a503",
+        "length": 19,
+        "sha256": "9e380a7e4cb2e4366c4630f5d417ffdb7fdafec533695d4e8c98bd00bb88039e"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Oasis",
+      "base_terrain_id": 0,
+      "is_resource_variant": true,
+      "movement_cost": 1,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 3,
+        "shields": 1,
+        "trade": 0
+      },
+      "field5_raw": 1,
+      "map_tile_code": 14,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173334,
+        "offset_hex": "0x2a516",
+        "length": 19,
+        "sha256": "536f5dfbc204a8cf2c880a8c1515342b209f650f5ef8eb827ec4e37252524175"
+      }
+    },
+    {
+      "id": 13,
+      "name": "Horses",
+      "base_terrain_id": 1,
+      "is_resource_variant": true,
+      "movement_cost": 1,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 1,
+        "shields": 3,
+        "trade": 0
+      },
+      "field5_raw": 1,
+      "map_tile_code": 6,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173353,
+        "offset_hex": "0x2a529",
+        "length": 19,
+        "sha256": "40750d78919ace78be89f88532020d2d337f07165436f6ed48ca8752b2977e79"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Grassland",
+      "base_terrain_id": 2,
+      "is_resource_variant": true,
+      "movement_cost": 1,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 2,
+        "shields": 1,
+        "trade": 0
+      },
+      "field5_raw": 1,
+      "map_tile_code": 10,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173372,
+        "offset_hex": "0x2a53c",
+        "length": 19,
+        "sha256": "0a5b0878af42ad8f63ac880e4c7572c23d45d678d3ec7f18e0bccd927652c272"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Game",
+      "base_terrain_id": 3,
+      "is_resource_variant": true,
+      "movement_cost": 2,
+      "defense_halves": 3,
+      "defense_multiplier": 1.5,
+      "base_yield": {
+        "food": 3,
+        "shields": 2,
+        "trade": 0
+      },
+      "field5_raw": 2,
+      "map_tile_code": 2,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173391,
+        "offset_hex": "0x2a54f",
+        "length": 19,
+        "sha256": "c65a5754963e2157523232aafcaf30d5fdab5608fa48543888042b830813bc5c"
+      }
+    },
+    {
+      "id": 16,
+      "name": "Coal",
+      "base_terrain_id": 4,
+      "is_resource_variant": true,
+      "movement_cost": 2,
+      "defense_halves": 4,
+      "defense_multiplier": 2.0,
+      "base_yield": {
+        "food": 1,
+        "shields": 2,
+        "trade": 0
+      },
+      "field5_raw": 2,
+      "map_tile_code": 12,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173410,
+        "offset_hex": "0x2a562",
+        "length": 19,
+        "sha256": "01208842c75222bfdd9f8da62eacf5a397ee5e597e3f7f4b922075737db7f1f3"
+      }
+    },
+    {
+      "id": 17,
+      "name": "Gold",
+      "base_terrain_id": 5,
+      "is_resource_variant": true,
+      "movement_cost": 3,
+      "defense_halves": 6,
+      "defense_multiplier": 3.0,
+      "base_yield": {
+        "food": 0,
+        "shields": 1,
+        "trade": 6
+      },
+      "field5_raw": 3,
+      "map_tile_code": 13,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173429,
+        "offset_hex": "0x2a575",
+        "length": 19,
+        "sha256": "6717ef013a85b36e729d4ca214f8fcc48bcb11b22953ca6e4145aec98c2ad265"
+      }
+    },
+    {
+      "id": 18,
+      "name": "Game",
+      "base_terrain_id": 6,
+      "is_resource_variant": true,
+      "movement_cost": 1,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 3,
+        "shields": 0,
+        "trade": 0
+      },
+      "field5_raw": 0,
+      "map_tile_code": 7,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173448,
+        "offset_hex": "0x2a588",
+        "length": 19,
+        "sha256": "170d32824fb98285a40d936f88f0f7220b7d9614255032322fa71fc3a7599089"
+      }
+    },
+    {
+      "id": 19,
+      "name": "Seals",
+      "base_terrain_id": 7,
+      "is_resource_variant": true,
+      "movement_cost": 2,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 2,
+        "shields": 0,
+        "trade": 0
+      },
+      "field5_raw": 0,
+      "map_tile_code": 15,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173467,
+        "offset_hex": "0x2a59b",
+        "length": 19,
+        "sha256": "0f60c6fb255e231996e64850adf36c1930df99dc06a6b4e4da34a622462c9e0a"
+      }
+    },
+    {
+      "id": 20,
+      "name": "Oil",
+      "base_terrain_id": 8,
+      "is_resource_variant": true,
+      "movement_cost": 2,
+      "defense_halves": 3,
+      "defense_multiplier": 1.5,
+      "base_yield": {
+        "food": 1,
+        "shields": 4,
+        "trade": 0
+      },
+      "field5_raw": 0,
+      "map_tile_code": 3,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173486,
+        "offset_hex": "0x2a5ae",
+        "length": 19,
+        "sha256": "229c953e8c4aab1d4cf1bc7396bab38c230cc10b5ec9b3d6fb28fc349daaffb4"
+      }
+    },
+    {
+      "id": 21,
+      "name": "Gems",
+      "base_terrain_id": 9,
+      "is_resource_variant": true,
+      "movement_cost": 2,
+      "defense_halves": 3,
+      "defense_multiplier": 1.5,
+      "base_yield": {
+        "food": 1,
+        "shields": 0,
+        "trade": 4
+      },
+      "field5_raw": 0,
+      "map_tile_code": 11,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173505,
+        "offset_hex": "0x2a5c1",
+        "length": 19,
+        "sha256": "9ca6865c9d0041f5068c8a72cdf40f6df15ae81478d2d1b8fac3025428a40c2f"
+      }
+    },
+    {
+      "id": 22,
+      "name": "Fish",
+      "base_terrain_id": 10,
+      "is_resource_variant": true,
+      "movement_cost": 1,
+      "defense_halves": 2,
+      "defense_multiplier": 1.0,
+      "base_yield": {
+        "food": 3,
+        "shields": 0,
+        "trade": 2
+      },
+      "field5_raw": 0,
+      "map_tile_code": 1,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173524,
+        "offset_hex": "0x2a5d4",
+        "length": 19,
+        "sha256": "fc18105c0163cc79bbc1cbb356ed497fb68649f24650a1c3a8875a3efdc63a36"
+      }
+    },
+    {
+      "id": 23,
+      "name": "River",
+      "base_terrain_id": 11,
+      "is_resource_variant": true,
+      "movement_cost": 1,
+      "defense_halves": 3,
+      "defense_multiplier": 1.5,
+      "base_yield": {
+        "food": 2,
+        "shields": 1,
+        "trade": 1
+      },
+      "field5_raw": 2,
+      "map_tile_code": 9,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 173543,
+        "offset_hex": "0x2a5e7",
+        "length": 19,
+        "sha256": "9e380a7e4cb2e4366c4630f5d417ffdb7fdafec533695d4e8c98bd00bb88039e"
+      }
+    }
+  ]
+}

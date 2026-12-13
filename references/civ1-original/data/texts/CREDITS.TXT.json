@@ -1,0 +1,19 @@
+{
+  "source_file": "CREDITS.TXT",
+  "sha256": "86e64a454e96b3076e3111bd9dc30ff4513cd7b7be84e6beb143ca94f7ec7931",
+  "bytes": 401,
+  "encoding": "cp437",
+  "entries": [
+    {
+      "id": "CREDITS:TEXT:1",
+      "body_offset": 0,
+      "body_end": 400,
+      "raw_body": "A MICROPROSE PRESENTATION\r\nDesigned by SID MEIER\r\nwith BRUCE SHELLEY\r\nComputer Graphics by\r\nMICHAEL HAIRE\r\nHARRY TEASLEY\r\nBARBARA BENTS\r\nTODD BRIZZI\r\nERROLL ROBERTS\r\nCHRIS SOARES\r\nNICHOLAS  RUSKO BERGER\r\nSTACEY CLARK\r\nBRIAN MARTEL\r\nOriginal Music by\r\nJEFFERY L% BRIGGS\r\nQuality Assurance by\r\nAL ROIREAU\r\nMIKE CORCORAN\r\nTIM TRAIN\r\nMICHAEL REA\r\nCHRIS CLARK\r\nMICHAEL CRAIGHEAD\r\nNICK YURAN\r\nPAUL MURPHY\r\n",
+      "display_text": "A MICROPROSE PRESENTATION\nDesigned by SID MEIER\nwith BRUCE SHELLEY\nComputer Graphics by\nMICHAEL HAIRE\nHARRY TEASLEY\nBARBARA BENTS\nTODD BRIZZI\nERROLL ROBERTS\nCHRIS SOARES\nNICHOLAS  RUSKO BERGER\nSTACEY CLARK\nBRIAN MARTEL\nOriginal Music by\nJEFFERY L% BRIGGS\nQuality Assurance by\nAL ROIREAU\nMIKE CORCORAN\nTIM TRAIN\nMICHAEL REA\nCHRIS CLARK\nMICHAEL CRAIGHEAD\nNICK YURAN\nPAUL MURPHY",
+      "placeholders": []
+    }
+  ],
+  "lookup": {},
+  "sentinels": [],
+  "format": "plain_text"
+}

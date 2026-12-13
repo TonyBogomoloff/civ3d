@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "records": [
+    {
+      "id": 0,
+      "used": false,
+      "leader": "",
+      "plural_raw": "",
+      "adjective": "",
+      "aggression": 0,
+      "expansion": 0,
+      "civilized": 0,
+      "music_short_id": 36,
+      "music_long_id": 36,
+      "player_slot": 0,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 177810,
+        "offset_hex": "0x2b692",
+        "length": 58,
+        "sha256": "52151224c95869c0b5976c042e80c63c800ff9c394d558f5f558af895332e756"
+      }
+    },
+    {
+      "id": 1,
+      "used": true,
+      "leader": "Caesar",
+      "plural_raw": "",
+      "adjective": "Roman",
+      "aggression": 0,
+      "expansion": 1,
+      "civilized": 1,
+      "music_short_id": 24,
+      "music_long_id": 10,
+      "player_slot": 1,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 177868,
+        "offset_hex": "0x2b6cc",
+        "length": 58,
+        "sha256": "de7e76c2031194ec9877461fa593f06df97e5e7268dcd1baedc925b910eaa3c6"
+      }
+    },
+    {
+      "id": 2,
+      "used": true,
+      "leader": "Hammurabi",
+      "plural_raw": "",
+      "adjective": "Babylonian",
+      "aggression": -1,
+      "expansion": -1,
+      "civilized": 1,
+      "music_short_id": 28,
+      "music_long_id": 14,
+      "player_slot": 2,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 177926,
+        "offset_hex": "0x2b706",
+        "length": 58,
+        "sha256": "4b35a4bfad69818f06ffdd892fd4c07a5e154fbf3251e0b71dbce0739e60f608"
+      }
+    },
+    {
+      "id": 3,
+      "used": true,
+      "leader": "Frederick",
+      "plural_raw": "Germans",
+      "adjective": "German",
+      "aggression": 1,
+      "expansion": -1,
+      "civilized": 1,
+      "music_short_id": 32,
+      "music_long_id": 18,
+      "player_slot": 3,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 177984,
+        "offset_hex": "0x2b740",
+        "length": 58,
+        "sha256": "e956ee1ce7645214d708a90cd76a8b2144db86bba17a9b8bb9aa0cb01d7a5db8"
+      }
+    },
+    {
+      "id": 4,
+      "used": true,
+      "leader": "Ramesses",
+      "plural_raw": "",
+      "adjective": "Egyptian",
+      "aggression": 0,
+      "expansion": 0,
+      "civilized": 1,
+      "music_short_id": 21,
+      "music_long_id": 7,
+      "player_slot": 4,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178042,
+        "offset_hex": "0x2b77a",
+        "length": 58,
+        "sha256": "ac39699992b0cfd55a4a206b1126479d3775983db60cb1aa2dd15e14e43b9825"
+      }
+    },
+    {
+      "id": 5,
+      "used": true,
+      "leader": "Abe Lincoln",
+      "plural_raw": "",
+      "adjective": "American",
+      "aggression": -1,
+      "expansion": 0,
+      "civilized": 1,
+      "music_short_id": 19,
+      "music_long_id": 5,
+      "player_slot": 5,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178100,
+        "offset_hex": "0x2b7b4",
+        "length": 58,
+        "sha256": "ebe544cf212cef55181973e82310f3f127c1c16b6310ddccfb813b104e741272"
+      }
+    },
+    {
+      "id": 6,
+      "used": true,
+      "leader": "Alexander",
+      "plural_raw": "",
+      "adjective": "Greek",
+      "aggression": 0,
+      "expansion": 1,
+      "civilized": -1,
+      "music_short_id": 26,
+      "music_long_id": 12,
+      "player_slot": 6,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178158,
+        "offset_hex": "0x2b7ee",
+        "length": 58,
+        "sha256": "a2bb4d0c103e5c96b6c1b0504a4f7f5a4b6db45c902eddf109a44385572759dd"
+      }
+    },
+    {
+      "id": 7,
+      "used": true,
+      "leader": "M.Gandhi",
+      "plural_raw": "",
+      "adjective": "Indian",
+      "aggression": -1,
+      "expansion": -1,
+      "civilized": 0,
+      "music_short_id": 31,
+      "music_long_id": 17,
+      "player_slot": 7,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178216,
+        "offset_hex": "0x2b828",
+        "length": 58,
+        "sha256": "08840ae99b0a78b4d0e440938f310694df1cf92f4d31baa54f6223e35a721cdc"
+      }
+    },
+    {
+      "id": 8,
+      "used": false,
+      "leader": "",
+      "plural_raw": "",
+      "adjective": "",
+      "aggression": 0,
+      "expansion": 0,
+      "civilized": 0,
+      "music_short_id": 36,
+      "music_long_id": 36,
+      "player_slot": 0,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178274,
+        "offset_hex": "0x2b862",
+        "length": 58,
+        "sha256": "52151224c95869c0b5976c042e80c63c800ff9c394d558f5f558af895332e756"
+      }
+    },
+    {
+      "id": 9,
+      "used": true,
+      "leader": "Stalin",
+      "plural_raw": "",
+      "adjective": "Russian",
+      "aggression": 1,
+      "expansion": 0,
+      "civilized": -1,
+      "music_short_id": 25,
+      "music_long_id": 11,
+      "player_slot": 1,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178332,
+        "offset_hex": "0x2b89c",
+        "length": 58,
+        "sha256": "7d3c5536cc910572978327f991decff3d6cf3e00e9447c0e6973055b53a91632"
+      }
+    },
+    {
+      "id": 10,
+      "used": true,
+      "leader": "Shaka",
+      "plural_raw": "",
+      "adjective": "Zulu",
+      "aggression": 1,
+      "expansion": 0,
+      "civilized": 0,
+      "music_short_id": 22,
+      "music_long_id": 8,
+      "player_slot": 2,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178390,
+        "offset_hex": "0x2b8d6",
+        "length": 58,
+        "sha256": "1bb0a2844d184a716a4f4fed1b540a44d2711ca8d237090e797db6323121a2ff"
+      }
+    },
+    {
+      "id": 11,
+      "used": true,
+      "leader": "Napoleon",
+      "plural_raw": "French",
+      "adjective": "French",
+      "aggression": 1,
+      "expansion": 1,
+      "civilized": 1,
+      "music_short_id": 23,
+      "music_long_id": 9,
+      "player_slot": 3,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178448,
+        "offset_hex": "0x2b910",
+        "length": 58,
+        "sha256": "7cce4fb52226e7810da8a67543cc4c55795eb92f39617434561030a6415a3232"
+      }
+    },
+    {
+      "id": 12,
+      "used": true,
+      "leader": "Montezuma",
+      "plural_raw": "",
+      "adjective": "Aztec",
+      "aggression": 0,
+      "expansion": -1,
+      "civilized": 1,
+      "music_short_id": 20,
+      "music_long_id": 6,
+      "player_slot": 4,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178506,
+        "offset_hex": "0x2b94a",
+        "length": 58,
+        "sha256": "756dfe252287d08a4f08f37f44b8111cd3d01754ee489d90515b68b356e8cae8"
+      }
+    },
+    {
+      "id": 13,
+      "used": true,
+      "leader": "Mao Tse Tung",
+      "plural_raw": "Chinese",
+      "adjective": "Chinese",
+      "aggression": 0,
+      "expansion": 0,
+      "civilized": 1,
+      "music_short_id": 29,
+      "music_long_id": 15,
+      "player_slot": 5,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178564,
+        "offset_hex": "0x2b984",
+        "length": 58,
+        "sha256": "4a91cf29cc47936e870330d22ab9ffb0c1b5e80efda8bab7c3da1523b1a3a7d8"
+      }
+    },
+    {
+      "id": 14,
+      "used": true,
+      "leader": "Elizabeth I",
+      "plural_raw": "English",
+      "adjective": "English",
+      "aggression": 0,
+      "expansion": 1,
+      "civilized": 0,
+      "music_short_id": 27,
+      "music_long_id": 13,
+      "player_slot": 6,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178622,
+        "offset_hex": "0x2b9be",
+        "length": 58,
+        "sha256": "ebdb0968f521b5246381ca3603842d4a91e4163b1b8bcba6247bc5b964343827"
+      }
+    },
+    {
+      "id": 15,
+      "used": true,
+      "leader": "Genghis Khan",
+      "plural_raw": "",
+      "adjective": "Mongol",
+      "aggression": 1,
+      "expansion": 1,
+      "civilized": -1,
+      "music_short_id": 30,
+      "music_long_id": 16,
+      "player_slot": 7,
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 178680,
+        "offset_hex": "0x2b9f8",
+        "length": 58,
+        "sha256": "25a7c43f01e539f3de1cd05f480c91c4b4b801ef33606d0779d1cbaefba45e4f"
+      }
+    }
+  ]
+}

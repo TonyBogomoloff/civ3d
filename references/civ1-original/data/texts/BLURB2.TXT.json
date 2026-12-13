@@ -1,0 +1,920 @@
+{
+  "source_file": "BLURB2.TXT",
+  "sha256": "a2068d2baf00cd2d84323df1070dbd10b4753ca495ebc1c6bb1c972b3fe61abf",
+  "bytes": 17847,
+  "encoding": "cp437",
+  "entries": [
+    {
+      "id": "BLURB2:PHALANX:1",
+      "key": "PHALANX",
+      "occurrence": 1,
+      "header_offset": 530,
+      "body_offset": 540,
+      "body_end": 1146,
+      "raw_body": "A military formation developed in Greece and perfected in Macedonia, the\r\nPHALANX was a large block of men in ranks and files, generally ranging from\r\n8 to 32 men deep. All were armed with long pikes. The first five ranks of men\r\npresented their pikes outward, forming a bristling barrier of spearpoints,\r\nwhile the others kept their pikes upright to deflect missiles. An enemy had\r\ndifficulty closing with the men behind the pikes. On the attack, the enemy\r\nwas faced with this densely-packed body of pikemen advancing, often at the\r\nrun, and usually had to give ground or risk being impaled en masse.\r\n\r\n",
+      "template": "A military formation developed in Greece and perfected in Macedonia, the PHALANX was a large block of men in ranks and files, generally ranging from 8 to 32 men deep. All were armed with long pikes. The first five ranks of men presented their pikes outward, forming a bristling barrier of spearpoints, while the others kept their pikes upright to deflect missiles. An enemy had difficulty closing with the men behind the pikes. On the attack, the enemy was faced with this densely-packed body of pikemen advancing, often at the run, and usually had to give ground or risk being impaled en masse.",
+      "display_text": "A military formation developed in Greece and perfected in Macedonia, the PHALANX was a large block of men in ranks and files, generally ranging from 8 to 32 men deep. All were armed with long pikes. The first five ranks of men presented their pikes outward, forming a bristling barrier of spearpoints, while the others kept their pikes upright to deflect missiles. An enemy had difficulty closing with the men behind the pikes. On the attack, the enemy was faced with this densely-packed body of pikemen advancing, often at the run, and usually had to give ground or risk being impaled en masse.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:PHALANX2:1",
+      "key": "PHALANX2",
+      "occurrence": 1,
+      "header_offset": 1146,
+      "body_offset": 1157,
+      "body_end": 1209,
+      "raw_body": "Made obsolete by the availability of MUSKETEERS.\r\n\r\n",
+      "template": "Made obsolete by the availability of MUSKETEERS.",
+      "display_text": "Made obsolete by the availability of MUSKETEERS.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:KNIGHTS:1",
+      "key": "KNIGHTS",
+      "occurrence": 1,
+      "header_offset": 1209,
+      "body_offset": 1219,
+      "body_end": 1839,
+      "raw_body": "KNIGHTS of the Middle Ages were the consummate heavy cavalry. Mounted on huge\r\nhorses bred for power rather than speed, encased in armor, braced in stirrups,\r\nand charging at a thunderous gallop, they were a terrifying prospect to the\r\nknaves and ruffians on foot. They were the medieval equivalent of the M1 Main\r\nBattle Tank. Although innovative tactics and defensive formations sometimes\r\nmade KNIGHTS ineffective, they dominated the battlefield until the development\r\nof firearms. They remained the primary offensive weapon of war until the day\r\narrived when they could be shot out of the saddle from a distance.\r\n\r\n",
+      "template": "KNIGHTS of the Middle Ages were the consummate heavy cavalry. Mounted on huge horses bred for power rather than speed, encased in armor, braced in stirrups, and charging at a thunderous gallop, they were a terrifying prospect to the knaves and ruffians on foot. They were the medieval equivalent of the M1 Main Battle Tank. Although innovative tactics and defensive formations sometimes made KNIGHTS ineffective, they dominated the battlefield until the development of firearms. They remained the primary offensive weapon of war until the day arrived when they could be shot out of the saddle from a distance.",
+      "display_text": "KNIGHTS of the Middle Ages were the consummate heavy cavalry. Mounted on huge horses bred for power rather than speed, encased in armor, braced in stirrups, and charging at a thunderous gallop, they were a terrifying prospect to the knaves and ruffians on foot. They were the medieval equivalent of the M1 Main Battle Tank. Although innovative tactics and defensive formations sometimes made KNIGHTS ineffective, they dominated the battlefield until the development of firearms. They remained the primary offensive weapon of war until the day arrived when they could be shot out of the saddle from a distance.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:KNIGHTS2:1",
+      "key": "KNIGHTS2",
+      "occurrence": 1,
+      "header_offset": 1839,
+      "body_offset": 1850,
+      "body_end": 1897,
+      "raw_body": "Made obsolete by the availability of ARMOR.\r\n\r\n",
+      "template": "Made obsolete by the availability of ARMOR.",
+      "display_text": "Made obsolete by the availability of ARMOR.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:TRIREME:1",
+      "key": "TRIREME",
+      "occurrence": 1,
+      "header_offset": 1897,
+      "body_offset": 1907,
+      "body_end": 2462,
+      "raw_body": "The Greeks introduced the TRIREME, the first ship designed for war. It mounted\r\na huge bronze beak in its bow that was used to ram and sink enemy ships. The\r\nTRIREME was also fast, powered by three banks of oars on each side, manned\r\nby well-trained oarsmen -- highly paid professionals or patriotic citizens,\r\ncontrary to popular belief. Because of its long, narrow hull, however, the\r\nTRIREME was unstable in all but the calmest waters, and as a consequence\r\nits crew never ventured out of sight of land for long, lest the ship be\r\ncaught by storms.\r\n\r\n",
+      "template": "The Greeks introduced the TRIREME, the first ship designed for war. It mounted a huge bronze beak in its bow that was used to ram and sink enemy ships. The TRIREME was also fast, powered by three banks of oars on each side, manned by well-trained oarsmen -- highly paid professionals or patriotic citizens, contrary to popular belief. Because of its long, narrow hull, however, the TRIREME was unstable in all but the calmest waters, and as a consequence its crew never ventured out of sight of land for long, lest the ship be caught by storms.",
+      "display_text": "The Greeks introduced the TRIREME, the first ship designed for war. It mounted a huge bronze beak in its bow that was used to ram and sink enemy ships. The TRIREME was also fast, powered by three banks of oars on each side, manned by well-trained oarsmen -- highly paid professionals or patriotic citizens, contrary to popular belief. Because of its long, narrow hull, however, the TRIREME was unstable in all but the calmest waters, and as a consequence its crew never ventured out of sight of land for long, lest the ship be caught by storms.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:TRIREME2:1",
+      "key": "TRIREME2",
+      "occurrence": 1,
+      "header_offset": 2462,
+      "body_offset": 2473,
+      "body_end": 2632,
+      "raw_body": "TRIREMES may be lost at sea if not adjacent to land at then end of a turn.\r\nThey can transport up to 2 other units and are made obsolete by SAILING\r\nSHIPS.\r\n\r\n",
+      "template": "TRIREMES may be lost at sea if not adjacent to land at then end of a turn. They can transport up to 2 other units and are made obsolete by SAILING SHIPS.",
+      "display_text": "TRIREMES may be lost at sea if not adjacent to land at then end of a turn. They can transport up to 2 other units and are made obsolete by SAILING SHIPS.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:SAIL:1",
+      "key": "SAIL",
+      "occurrence": 1,
+      "header_offset": 2632,
+      "body_offset": 2639,
+      "body_end": 3119,
+      "raw_body": "Although the TRIREME and its descendants ruled the waves for many years,\r\neventually it was superseded by the SAILING SHIP. Advances in naval\r\narchitecture permitted the construction of large, sturdy vessels that could\r\ncarry people, cargo, and guns, with a very small crew. SAILING SHIPS could\r\nalso travel much greater distances than TRIREMES and over larger expanses\r\nof water with much less fear of foundering. This made exploration and conquest\r\nof new lands far simpler.\r\n\r\n",
+      "template": "Although the TRIREME and its descendants ruled the waves for many years, eventually it was superseded by the SAILING SHIP. Advances in naval architecture permitted the construction of large, sturdy vessels that could carry people, cargo, and guns, with a very small crew. SAILING SHIPS could also travel much greater distances than TRIREMES and over larger expanses of water with much less fear of foundering. This made exploration and conquest of new lands far simpler.",
+      "display_text": "Although the TRIREME and its descendants ruled the waves for many years, eventually it was superseded by the SAILING SHIP. Advances in naval architecture permitted the construction of large, sturdy vessels that could carry people, cargo, and guns, with a very small crew. SAILING SHIPS could also travel much greater distances than TRIREMES and over larger expanses of water with much less fear of foundering. This made exploration and conquest of new lands far simpler.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:SAIL2:1",
+      "key": "SAIL2",
+      "occurrence": 1,
+      "header_offset": 3119,
+      "body_offset": 3127,
+      "body_end": 3209,
+      "raw_body": "SAILING SHIPS may carry up to 3 other units and are made obsolete by FRIGATES.\r\n\r\n",
+      "template": "SAILING SHIPS may carry up to 3 other units and are made obsolete by FRIGATES.",
+      "display_text": "SAILING SHIPS may carry up to 3 other units and are made obsolete by FRIGATES.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:FRIGATE:1",
+      "key": "FRIGATE",
+      "occurrence": 1,
+      "header_offset": 3209,
+      "body_offset": 3219,
+      "body_end": 3832,
+      "raw_body": "The FRIGATE was a fast and powerful sailing warship that evolved to fill\r\nseveral important navy roles. It was used as the eyes of the main fleet of\r\nships-of-the-line and it raided enemy shipping. The FRIGATE was powerful\r\nenough to overcome most of its prospective opponents and fast enough to\r\nescape those it could not outgun. Because of its speed and strength, the\r\nFRIGATE was often also employed in the role of convoying merchant vessels in\r\ntime of war, many of which were carrying troops and equipment. The FRIGATE\r\nwas the most useful and dominant naval vessel until the appearance of the\r\nIRONCLAD.\r\n\r\n",
+      "template": "The FRIGATE was a fast and powerful sailing warship that evolved to fill several important navy roles. It was used as the eyes of the main fleet of ships-of-the-line and it raided enemy shipping. The FRIGATE was powerful enough to overcome most of its prospective opponents and fast enough to escape those it could not outgun. Because of its speed and strength, the FRIGATE was often also employed in the role of convoying merchant vessels in time of war, many of which were carrying troops and equipment. The FRIGATE was the most useful and dominant naval vessel until the appearance of the IRONCLAD.",
+      "display_text": "The FRIGATE was a fast and powerful sailing warship that evolved to fill several important navy roles. It was used as the eyes of the main fleet of ships-of-the-line and it raided enemy shipping. The FRIGATE was powerful enough to overcome most of its prospective opponents and fast enough to escape those it could not outgun. Because of its speed and strength, the FRIGATE was often also employed in the role of convoying merchant vessels in time of war, many of which were carrying troops and equipment. The FRIGATE was the most useful and dominant naval vessel until the appearance of the IRONCLAD.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:FRIGATE2:1",
+      "key": "FRIGATE2",
+      "occurrence": 1,
+      "header_offset": 3832,
+      "body_offset": 3843,
+      "body_end": 3922,
+      "raw_body": "Frigates may carry up to 4 other units and are made obsolete by TRANSPORTS.\r\n\r\n",
+      "template": "Frigates may carry up to 4 other units and are made obsolete by TRANSPORTS.",
+      "display_text": "Frigates may carry up to 4 other units and are made obsolete by TRANSPORTS.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:IRONCLAD:1",
+      "key": "IRONCLAD",
+      "occurrence": 1,
+      "header_offset": 3922,
+      "body_offset": 3933,
+      "body_end": 4363,
+      "raw_body": "During the American Civil War, IRONCLAD ships first demonstrated their\r\nsuperiority over the wooden warships that dominated world navies. IRONCLADS\r\nwere nearly impervious to the naval weaponry of the era, while wooden ships\r\nwere easily penetrated and wrecked by the large-caliber explosive shells.\r\nIRONCLADS were the first of future generations of armored ships that ruled the\r\nwaves for most of the next one hundred years.\r\n\r\n",
+      "template": "During the American Civil War, IRONCLAD ships first demonstrated their superiority over the wooden warships that dominated world navies. IRONCLADS were nearly impervious to the naval weaponry of the era, while wooden ships were easily penetrated and wrecked by the large-caliber explosive shells. IRONCLADS were the first of future generations of armored ships that ruled the waves for most of the next one hundred years.",
+      "display_text": "During the American Civil War, IRONCLAD ships first demonstrated their superiority over the wooden warships that dominated world navies. IRONCLADS were nearly impervious to the naval weaponry of the era, while wooden ships were easily penetrated and wrecked by the large-caliber explosive shells. IRONCLADS were the first of future generations of armored ships that ruled the waves for most of the next one hundred years.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:IRONCLAD2:1",
+      "key": "IRONCLAD2",
+      "occurrence": 1,
+      "header_offset": 4363,
+      "body_offset": 4375,
+      "body_end": 4405,
+      "raw_body": "Made obsolete by CRUISERS.\r\n\r\n",
+      "template": "Made obsolete by CRUISERS.",
+      "display_text": "Made obsolete by CRUISERS.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:TRANSPORT:1",
+      "key": "TRANSPORT",
+      "occurrence": 1,
+      "header_offset": 4405,
+      "body_offset": 4417,
+      "body_end": 4837,
+      "raw_body": "The troop TRANSPORT, which in peacetime serves as a cargo or passenger \r\nship, is the principal means used by modern powers to move\r\nlarge quantities of equipment and military units from one place to another.\r\nAlways requiring protection, the TRANSPORT, when properly employed,\r\ncan quickly move substantial forces to either threaten enemy-held\r\nterritory, or to reinforce friendly troops or cities located overseas.\r\n\r\n",
+      "template": "The troop TRANSPORT, which in peacetime serves as a cargo or passenger ship, is the principal means used by modern powers to move large quantities of equipment and military units from one place to another. Always requiring protection, the TRANSPORT, when properly employed, can quickly move substantial forces to either threaten enemy-held territory, or to reinforce friendly troops or cities located overseas.",
+      "display_text": "The troop TRANSPORT, which in peacetime serves as a cargo or passenger ship, is the principal means used by modern powers to move large quantities of equipment and military units from one place to another. Always requiring protection, the TRANSPORT, when properly employed, can quickly move substantial forces to either threaten enemy-held territory, or to reinforce friendly troops or cities located overseas.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:TRANSPORT2:1",
+      "key": "TRANSPORT2",
+      "occurrence": 1,
+      "header_offset": 4837,
+      "body_offset": 4850,
+      "body_end": 4895,
+      "raw_body": "Transports may carry up to 8 other units.\r\n\r\n",
+      "template": "Transports may carry up to 8 other units.",
+      "display_text": "Transports may carry up to 8 other units.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:FIGHTER:1",
+      "key": "FIGHTER",
+      "occurrence": 1,
+      "header_offset": 4895,
+      "body_offset": 4905,
+      "body_end": 5400,
+      "raw_body": "The first military aircraft were used primarily in a reconnaissance role, but\r\nit wasn't long before guns were put on the planes and the FIGHTER was born.\r\nThe FIGHTER'S purpose was to shoot down other airplanes, especially BOMBERS\r\nand reconaissance aircraft. In addition, the destruction of enemy FIGHTER\r\nunits was the best way to insure that friendly BOMBERS and scouts survived to\r\nto reach their targets. The FIGHTER'S job was to achieve air superiority and\r\ngain control of the skies.\r\n\r\n",
+      "template": "The first military aircraft were used primarily in a reconnaissance role, but it wasn't long before guns were put on the planes and the FIGHTER was born. The FIGHTER'S purpose was to shoot down other airplanes, especially BOMBERS and reconaissance aircraft. In addition, the destruction of enemy FIGHTER units was the best way to insure that friendly BOMBERS and scouts survived to to reach their targets. The FIGHTER'S job was to achieve air superiority and gain control of the skies.",
+      "display_text": "The first military aircraft were used primarily in a reconnaissance role, but it wasn't long before guns were put on the planes and the FIGHTER was born. The FIGHTER'S purpose was to shoot down other airplanes, especially BOMBERS and reconaissance aircraft. In addition, the destruction of enemy FIGHTER units was the best way to insure that friendly BOMBERS and scouts survived to to reach their targets. The FIGHTER'S job was to achieve air superiority and gain control of the skies.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:FIGHTER2:1",
+      "key": "FIGHTER2",
+      "occurrence": 1,
+      "header_offset": 5400,
+      "body_offset": 5411,
+      "body_end": 5544,
+      "raw_body": "Fighters must return to a city or CARRIER at the end of every turn.\r\nFighters are the only unit which may attack other air units.\r\n\r\n",
+      "template": "Fighters must return to a city or CARRIER at the end of every turn. Fighters are the only unit which may attack other air units.",
+      "display_text": "Fighters must return to a city or CARRIER at the end of every turn. Fighters are the only unit which may attack other air units.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:BOMBER:1",
+      "key": "BOMBER",
+      "occurrence": 1,
+      "header_offset": 5544,
+      "body_offset": 5553,
+      "body_end": 6108,
+      "raw_body": "The BOMBER was introduced in World War I but did not become a significant\r\nweapon until World War II. Its job was to carry bombs into enemy territory,\r\nnormally beyond the range of artillery, and destroy targets of military and\r\neconomic value. BOMBERS became specialized for certain jobs, such as attacking\r\nships, ground attack versus vehicles and railroads, daylight precision bombing,\r\nand carpet bombing. Post World War II experiences indicated that precision\r\nbombing by \"smart\" weapons was more effective than mass bombing with \"dumb\"\r\nweapons.\r\n\r\n",
+      "template": "The BOMBER was introduced in World War I but did not become a significant weapon until World War II. Its job was to carry bombs into enemy territory, normally beyond the range of artillery, and destroy targets of military and economic value. BOMBERS became specialized for certain jobs, such as attacking ships, ground attack versus vehicles and railroads, daylight precision bombing, and carpet bombing. Post World War II experiences indicated that precision bombing by \"smart\" weapons was more effective than mass bombing with \"dumb\" weapons.",
+      "display_text": "The BOMBER was introduced in World War I but did not become a significant weapon until World War II. Its job was to carry bombs into enemy territory, normally beyond the range of artillery, and destroy targets of military and economic value. BOMBERS became specialized for certain jobs, such as attacking ships, ground attack versus vehicles and railroads, daylight precision bombing, and carpet bombing. Post World War II experiences indicated that precision bombing by \"smart\" weapons was more effective than mass bombing with \"dumb\" weapons.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:BOMBER2:1",
+      "key": "BOMBER2",
+      "occurrence": 1,
+      "header_offset": 6108,
+      "body_offset": 6118,
+      "body_end": 6352,
+      "raw_body": "BOMBER units ignore the effects of City Walls when attacking and must return\r\nto a city or CARRIER by the end of their second turn in the air. BOMBERS have\r\na visibility range of 2 map squares. An attack by a BOMBER ends its turn.\r\n\r\n",
+      "template": "BOMBER units ignore the effects of City Walls when attacking and must return to a city or CARRIER by the end of their second turn in the air. BOMBERS have a visibility range of 2 map squares. An attack by a BOMBER ends its turn.",
+      "display_text": "BOMBER units ignore the effects of City Walls when attacking and must return to a city or CARRIER by the end of their second turn in the air. BOMBERS have a visibility range of 2 map squares. An attack by a BOMBER ends its turn.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CARRIER:1",
+      "key": "CARRIER",
+      "occurrence": 1,
+      "header_offset": 6352,
+      "body_offset": 6362,
+      "body_end": 6803,
+      "raw_body": "The aircraft CARRIER functions as a floating airfield, carrying FIGHTER and\r\nBOMBER units far from friendly shores to be launched against enemy targets.\r\nIt allows the projection of military power at great distances from friendly\r\ncities, against targets, both on land and sea, which might otherwise be\r\nfar out of range. The CARRIER may also carry and launch NUCLEAR weapons,\r\nbringing these fearsome weapons to bear on distant targets.\r\n\r\n",
+      "template": "The aircraft CARRIER functions as a floating airfield, carrying FIGHTER and BOMBER units far from friendly shores to be launched against enemy targets. It allows the projection of military power at great distances from friendly cities, against targets, both on land and sea, which might otherwise be far out of range. The CARRIER may also carry and launch NUCLEAR weapons, bringing these fearsome weapons to bear on distant targets.",
+      "display_text": "The aircraft CARRIER functions as a floating airfield, carrying FIGHTER and BOMBER units far from friendly shores to be launched against enemy targets. It allows the projection of military power at great distances from friendly cities, against targets, both on land and sea, which might otherwise be far out of range. The CARRIER may also carry and launch NUCLEAR weapons, bringing these fearsome weapons to bear on distant targets.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CARRIER2:1",
+      "key": "CARRIER2",
+      "occurrence": 1,
+      "header_offset": 6803,
+      "body_offset": 6814,
+      "body_end": 6919,
+      "raw_body": "Carriers have a visibility range of 2 sea squares.\r\nCarriers may carry up to 8 air and NUCLEAR units.\r\n\r\n",
+      "template": "Carriers have a visibility range of 2 sea squares. Carriers may carry up to 8 air and NUCLEAR units.",
+      "display_text": "Carriers have a visibility range of 2 sea squares. Carriers may carry up to 8 air and NUCLEAR units.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:SUBMARINE:1",
+      "key": "SUBMARINE",
+      "occurrence": 1,
+      "header_offset": 6919,
+      "body_offset": 6931,
+      "body_end": 7356,
+      "raw_body": "The SUBMARINE is a submersible warship, designed to attack other ships from\r\nunderwater by firing torpedos. Although weak on defense, the SUBMARINE is a \r\nfeared offensive weapon due to its ability to attack while hidden. Often a\r\ntorpedo striking a ship is the first warning that a SUBMARINE is nearby. A\r\nlurking SUBMARINE can hide near the sea lanes and then strike out at a passing\r\nTRANSPORT, CARRIER, or other ship.\r\n\r\n",
+      "template": "The SUBMARINE is a submersible warship, designed to attack other ships from underwater by firing torpedos. Although weak on defense, the SUBMARINE is a feared offensive weapon due to its ability to attack while hidden. Often a torpedo striking a ship is the first warning that a SUBMARINE is nearby. A lurking SUBMARINE can hide near the sea lanes and then strike out at a passing TRANSPORT, CARRIER, or other ship.",
+      "display_text": "The SUBMARINE is a submersible warship, designed to attack other ships from underwater by firing torpedos. Although weak on defense, the SUBMARINE is a feared offensive weapon due to its ability to attack while hidden. Often a torpedo striking a ship is the first warning that a SUBMARINE is nearby. A lurking SUBMARINE can hide near the sea lanes and then strike out at a passing TRANSPORT, CARRIER, or other ship.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:SUBMARINE2:1",
+      "key": "SUBMARINE2",
+      "occurrence": 1,
+      "header_offset": 7356,
+      "body_offset": 7369,
+      "body_end": 7425,
+      "raw_body": "Submarines have a visibility range of 2 sea squares.\r\n\r\n",
+      "template": "Submarines have a visibility range of 2 sea squares.",
+      "display_text": "Submarines have a visibility range of 2 sea squares.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CRUISER:1",
+      "key": "CRUISER",
+      "occurrence": 1,
+      "header_offset": 7425,
+      "body_offset": 7435,
+      "body_end": 7936,
+      "raw_body": "The CRUISER is the modern equivalent of the FRIGATE. Although much more\r\npowerful than its sailing forebear, it is still designed to be a sea raider\r\nand escort. In addition, it can conduct naval bombardment of land targets\r\nlike a BATTLESHIP, but with much less firepower. It also costs much less than\r\na BATTLESHIP and moves faster. A CRUISER is not generally able to stand up\r\nto enemy BATTLESHIPS in combat, but it can still fulfill useful scouting\r\nfunctions and attack unescorted TRANSPORTS.\r\n\r\n",
+      "template": "The CRUISER is the modern equivalent of the FRIGATE. Although much more powerful than its sailing forebear, it is still designed to be a sea raider and escort. In addition, it can conduct naval bombardment of land targets like a BATTLESHIP, but with much less firepower. It also costs much less than a BATTLESHIP and moves faster. A CRUISER is not generally able to stand up to enemy BATTLESHIPS in combat, but it can still fulfill useful scouting functions and attack unescorted TRANSPORTS.",
+      "display_text": "The CRUISER is the modern equivalent of the FRIGATE. Although much more powerful than its sailing forebear, it is still designed to be a sea raider and escort. In addition, it can conduct naval bombardment of land targets like a BATTLESHIP, but with much less firepower. It also costs much less than a BATTLESHIP and moves faster. A CRUISER is not generally able to stand up to enemy BATTLESHIPS in combat, but it can still fulfill useful scouting functions and attack unescorted TRANSPORTS.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CRUISER2:1",
+      "key": "CRUISER2",
+      "occurrence": 1,
+      "header_offset": 7936,
+      "body_offset": 7947,
+      "body_end": 8054,
+      "raw_body": "CRUISERS have a visibility range of 2 sea squares.\r\nCRUISERS may bombard units in coastal land squares.\r\n\r\n",
+      "template": "CRUISERS have a visibility range of 2 sea squares. CRUISERS may bombard units in coastal land squares.",
+      "display_text": "CRUISERS have a visibility range of 2 sea squares. CRUISERS may bombard units in coastal land squares.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:BATTLESHIP:1",
+      "key": "BATTLESHIP",
+      "occurrence": 1,
+      "header_offset": 8054,
+      "body_offset": 8067,
+      "body_end": 8539,
+      "raw_body": "The most powerful surface warship ever built, the BATTLESHIP was the queen of\r\nthe seas until the appearance of its deadly nemesis, the CARRIER. Heavily\r\narmored and difficult to destroy, it possessed massive guns that could\r\naccurately fire heavy projectiles for many miles. The BATTLESHIP had two\r\nprimary military functions, clearing the seas of enemy ships and inflicting\r\npunishing bombardments upon enemy coastal targets, especially in preparation\r\nfor invasion.\r\n\r\n",
+      "template": "The most powerful surface warship ever built, the BATTLESHIP was the queen of the seas until the appearance of its deadly nemesis, the CARRIER. Heavily armored and difficult to destroy, it possessed massive guns that could accurately fire heavy projectiles for many miles. The BATTLESHIP had two primary military functions, clearing the seas of enemy ships and inflicting punishing bombardments upon enemy coastal targets, especially in preparation for invasion.",
+      "display_text": "The most powerful surface warship ever built, the BATTLESHIP was the queen of the seas until the appearance of its deadly nemesis, the CARRIER. Heavily armored and difficult to destroy, it possessed massive guns that could accurately fire heavy projectiles for many miles. The BATTLESHIP had two primary military functions, clearing the seas of enemy ships and inflicting punishing bombardments upon enemy coastal targets, especially in preparation for invasion.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:BATTLESHIP2:1",
+      "key": "BATTLESHIP2",
+      "occurrence": 1,
+      "header_offset": 8539,
+      "body_offset": 8553,
+      "body_end": 8666,
+      "raw_body": "BATTLESHIPS have a visibility range of 2 sea squares.\r\nBATTLESHIPS may bombard units in coastal land squares.\r\n\r\n",
+      "template": "BATTLESHIPS have a visibility range of 2 sea squares. BATTLESHIPS may bombard units in coastal land squares.",
+      "display_text": "BATTLESHIPS have a visibility range of 2 sea squares. BATTLESHIPS may bombard units in coastal land squares.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:NUCLEAR:1",
+      "key": "NUCLEAR",
+      "occurrence": 1,
+      "header_offset": 8666,
+      "body_offset": 8676,
+      "body_end": 9214,
+      "raw_body": "The atomic bomb changed all the standards for measuring military power. The\r\nstrongest cities and the most powerful ground forces could be erased from the\r\nmap with the release of just one NUCLEAR bomb. NUCLEAR weapons could\r\nobliterate any target. The only viable defense against the NUCLEAR threat was\r\nto acquire one's own arsenal of NUCLEAR weapons as a deterrent. It is ironic\r\nto many that the development of the most devastating weapon of history was at\r\nleast partly responsible for the longest period of relative world peace.\r\n\r\n",
+      "template": "The atomic bomb changed all the standards for measuring military power. The strongest cities and the most powerful ground forces could be erased from the map with the release of just one NUCLEAR bomb. NUCLEAR weapons could obliterate any target. The only viable defense against the NUCLEAR threat was to acquire one's own arsenal of NUCLEAR weapons as a deterrent. It is ironic to many that the development of the most devastating weapon of history was at least partly responsible for the longest period of relative world peace.",
+      "display_text": "The atomic bomb changed all the standards for measuring military power. The strongest cities and the most powerful ground forces could be erased from the map with the release of just one NUCLEAR bomb. NUCLEAR weapons could obliterate any target. The only viable defense against the NUCLEAR threat was to acquire one's own arsenal of NUCLEAR weapons as a deterrent. It is ironic to many that the development of the most devastating weapon of history was at least partly responsible for the longest period of relative world peace.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:NUCLEAR2:1",
+      "key": "NUCLEAR2",
+      "occurrence": 1,
+      "header_offset": 9214,
+      "body_offset": 9225,
+      "body_end": 9426,
+      "raw_body": "NUCLEAR weapons must be placed in a city or on a CARRIER at the end of every\r\nturn (unless they are used to attack). NUCLEAR weapons may ignore zones of\r\ncontrol and are invisible to enemy players.\r\n\r\n",
+      "template": "NUCLEAR weapons must be placed in a city or on a CARRIER at the end of every turn (unless they are used to attack). NUCLEAR weapons may ignore zones of control and are invisible to enemy players.",
+      "display_text": "NUCLEAR weapons must be placed in a city or on a CARRIER at the end of every turn (unless they are used to attack). NUCLEAR weapons may ignore zones of control and are invisible to enemy players.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:DIPLOMAT:1",
+      "key": "DIPLOMAT",
+      "occurrence": 1,
+      "header_offset": 9426,
+      "body_offset": 9437,
+      "body_end": 10000,
+      "raw_body": "The astute DIPLOMAT serves his homeland in a variety of ways.  He establishes\r\nand maintains contacts with other powers, he reports back to his ruler\r\non developments of interest, and, when needed he engages in less reputable\r\nactivities. These may include sabotage of enemy production; espionage\r\n(including the theft of new technologies); and subversion and bribery of enemy\r\ncities and military units. Possessing no apparent military strength, the\r\nDIPLOMAT, when properly employed, is nevertheless a potent weapon in the\r\narsenal of the intelligent ruler.\r\n\r\n",
+      "template": "The astute DIPLOMAT serves his homeland in a variety of ways.  He establishes and maintains contacts with other powers, he reports back to his ruler on developments of interest, and, when needed he engages in less reputable activities. These may include sabotage of enemy production; espionage (including the theft of new technologies); and subversion and bribery of enemy cities and military units. Possessing no apparent military strength, the DIPLOMAT, when properly employed, is nevertheless a potent weapon in the arsenal of the intelligent ruler.",
+      "display_text": "The astute DIPLOMAT serves his homeland in a variety of ways.  He establishes and maintains contacts with other powers, he reports back to his ruler on developments of interest, and, when needed he engages in less reputable activities. These may include sabotage of enemy production; espionage (including the theft of new technologies); and subversion and bribery of enemy cities and military units. Possessing no apparent military strength, the DIPLOMAT, when properly employed, is nevertheless a potent weapon in the arsenal of the intelligent ruler.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:DIPLOMAT2:1",
+      "key": "DIPLOMAT2",
+      "occurrence": 1,
+      "header_offset": 10000,
+      "body_offset": 10012,
+      "body_end": 10074,
+      "raw_body": "DIPLOMATS may ignore adjacent enemy units during movement.\r\n\r\n",
+      "template": "DIPLOMATS may ignore adjacent enemy units during movement.",
+      "display_text": "DIPLOMATS may ignore adjacent enemy units during movement.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CARAVAN:1",
+      "key": "CARAVAN",
+      "occurrence": 1,
+      "header_offset": 10074,
+      "body_offset": 10084,
+      "body_end": 10584,
+      "raw_body": "Trade has been a major source of income to civilizations throughout history.\r\nJourneying to distant lands, CARAVANS exchanged their loads of goods for\r\nmoney or other items of value, leaving both parties better off. In addition,\r\nthe traders who accompanied the CARAVANS often brought back new knowledge\r\nabout the advances made by their contacts. Such a person was Marco Polo, who\r\nwent with traders to China, stayed there for many years, and brought back much\r\nvaluable information to the West.\r\n\r\n",
+      "template": "Trade has been a major source of income to civilizations throughout history. Journeying to distant lands, CARAVANS exchanged their loads of goods for money or other items of value, leaving both parties better off. In addition, the traders who accompanied the CARAVANS often brought back new knowledge about the advances made by their contacts. Such a person was Marco Polo, who went with traders to China, stayed there for many years, and brought back much valuable information to the West.",
+      "display_text": "Trade has been a major source of income to civilizations throughout history. Journeying to distant lands, CARAVANS exchanged their loads of goods for money or other items of value, leaving both parties better off. In addition, the traders who accompanied the CARAVANS often brought back new knowledge about the advances made by their contacts. Such a person was Marco Polo, who went with traders to China, stayed there for many years, and brought back much valuable information to the West.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CARAVAN2:1",
+      "key": "CARAVAN2",
+      "occurrence": 1,
+      "header_offset": 10584,
+      "body_offset": 10595,
+      "body_end": 10656,
+      "raw_body": "Caravans may ignore adjacent enemy units during movement.\r\n\r\n",
+      "template": "Caravans may ignore adjacent enemy units during movement.",
+      "display_text": "Caravans may ignore adjacent enemy units during movement.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:ARMOR:1",
+      "key": "ARMOR",
+      "occurrence": 1,
+      "header_offset": 10656,
+      "body_offset": 10664,
+      "body_end": 11118,
+      "raw_body": "With the demise of the KNIGHT and the ascendancy of RIFLEMEN, the defense\r\ngained the advantage on the battlefield for many years. It was only with the\r\ndevelopment of ARMOR, first appearing in World War I, that a weapon was found\r\nwhich could once more be used to punch a hole through enemy field forces.\r\nARMOR moved quickly and struck with power, while still possessing a fair\r\ndefensive strength. It was a powerful weapon against any ground unit.\r\n\r\n",
+      "template": "With the demise of the KNIGHT and the ascendancy of RIFLEMEN, the defense gained the advantage on the battlefield for many years. It was only with the development of ARMOR, first appearing in World War I, that a weapon was found which could once more be used to punch a hole through enemy field forces. ARMOR moved quickly and struck with power, while still possessing a fair defensive strength. It was a powerful weapon against any ground unit.",
+      "display_text": "With the demise of the KNIGHT and the ascendancy of RIFLEMEN, the defense gained the advantage on the battlefield for many years. It was only with the development of ARMOR, first appearing in World War I, that a weapon was found which could once more be used to punch a hole through enemy field forces. ARMOR moved quickly and struck with power, while still possessing a fair defensive strength. It was a powerful weapon against any ground unit.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:ARMOR2:1",
+      "key": "ARMOR2",
+      "occurrence": 1,
+      "header_offset": 11118,
+      "body_offset": 11127,
+      "body_end": 11184,
+      "raw_body": "ARMOR units may attack up to three times in one turn.\r\n\r\n",
+      "template": "ARMOR units may attack up to three times in one turn.",
+      "display_text": "ARMOR units may attack up to three times in one turn.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:ARTILLERY:1",
+      "key": "ARTILLERY",
+      "occurrence": 1,
+      "header_offset": 11184,
+      "body_offset": 11196,
+      "body_end": 11539,
+      "raw_body": "Modern, self-propelled ARTILLERY is far more powerful and far more mobile than\r\nits muzzle-loading ancestors. Strong enough to batter opposing forces behind\r\nthe strongest fortifications, it is also able to move from one firing position\r\nto another quickly, an important capability in a fluid battle or when avoiding\r\ncounter-battery fire.\r\n\r\n",
+      "template": "Modern, self-propelled ARTILLERY is far more powerful and far more mobile than its muzzle-loading ancestors. Strong enough to batter opposing forces behind the strongest fortifications, it is also able to move from one firing position to another quickly, an important capability in a fluid battle or when avoiding counter-battery fire.",
+      "display_text": "Modern, self-propelled ARTILLERY is far more powerful and far more mobile than its muzzle-loading ancestors. Strong enough to batter opposing forces behind the strongest fortifications, it is also able to move from one firing position to another quickly, an important capability in a fluid battle or when avoiding counter-battery fire.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:ARTILLERY2:1",
+      "key": "ARTILLERY2",
+      "occurrence": 1,
+      "header_offset": 11539,
+      "body_offset": 11552,
+      "body_end": 11620,
+      "raw_body": "ARTILLERY units ignore the effects of City Walls when attacking.\r\n\r\n",
+      "template": "ARTILLERY units ignore the effects of City Walls when attacking.",
+      "display_text": "ARTILLERY units ignore the effects of City Walls when attacking.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CANNON:1",
+      "key": "CANNON",
+      "occurrence": 1,
+      "header_offset": 11620,
+      "body_offset": 11629,
+      "body_end": 12130,
+      "raw_body": "The development of CANNON following the discovery of GUNPOWDER caused a\r\nrevolution in siege warfare. CANNON forced a redesign of most fortifications\r\nbecause the straight, high walls surrounding most cities could be easily\r\nbattered down by direct fire. This was the fate of the walls at\r\nConstantinople, which had held various besiegers at bay for over a thousand\r\nyears. On the battlefield, CANNON assumed an important role, but were unable\r\nto dominate because of the development of firearms. \r\n\r\n",
+      "template": "The development of CANNON following the discovery of GUNPOWDER caused a revolution in siege warfare. CANNON forced a redesign of most fortifications because the straight, high walls surrounding most cities could be easily battered down by direct fire. This was the fate of the walls at Constantinople, which had held various besiegers at bay for over a thousand years. On the battlefield, CANNON assumed an important role, but were unable to dominate because of the development of firearms.",
+      "display_text": "The development of CANNON following the discovery of GUNPOWDER caused a revolution in siege warfare. CANNON forced a redesign of most fortifications because the straight, high walls surrounding most cities could be easily battered down by direct fire. This was the fate of the walls at Constantinople, which had held various besiegers at bay for over a thousand years. On the battlefield, CANNON assumed an important role, but were unable to dominate because of the development of firearms.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CANNON2:1",
+      "key": "CANNON2",
+      "occurrence": 1,
+      "header_offset": 12130,
+      "body_offset": 12140,
+      "body_end": 12191,
+      "raw_body": "Made obsolete by the availability of ARTILLERY.\r\n\r\n",
+      "template": "Made obsolete by the availability of ARTILLERY.",
+      "display_text": "Made obsolete by the availability of ARTILLERY.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CATAPULT:1",
+      "key": "CATAPULT",
+      "occurrence": 1,
+      "header_offset": 12191,
+      "body_offset": 12202,
+      "body_end": 12642,
+      "raw_body": "The CATAPULT was the ancient ancestor of ARTILLERY. It was a large mechanical\r\narm that threw heavy stones, fireballs, or other missiles at a great distance.\r\nIt could pierce or eventually batter down even the strongest gates and walls,\r\nwhile inflicting damage on buildings and the defenders. Though cumbersome and\r\nnearly useless on a battlefield, the CATAPULT was an effective weapon during\r\nsieges and attacks on fortified enemies.\r\n \r\n",
+      "template": "The CATAPULT was the ancient ancestor of ARTILLERY. It was a large mechanical arm that threw heavy stones, fireballs, or other missiles at a great distance. It could pierce or eventually batter down even the strongest gates and walls, while inflicting damage on buildings and the defenders. Though cumbersome and nearly useless on a battlefield, the CATAPULT was an effective weapon during sieges and attacks on fortified enemies.",
+      "display_text": "The CATAPULT was the ancient ancestor of ARTILLERY. It was a large mechanical arm that threw heavy stones, fireballs, or other missiles at a great distance. It could pierce or eventually batter down even the strongest gates and walls, while inflicting damage on buildings and the defenders. Though cumbersome and nearly useless on a battlefield, the CATAPULT was an effective weapon during sieges and attacks on fortified enemies.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CATAPULT2:1",
+      "key": "CATAPULT2",
+      "occurrence": 1,
+      "header_offset": 12642,
+      "body_offset": 12654,
+      "body_end": 12702,
+      "raw_body": "Made obsolete by the availability of CANNON.\r\n\r\n",
+      "template": "Made obsolete by the availability of CANNON.",
+      "display_text": "Made obsolete by the availability of CANNON.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CAVALRY:1",
+      "key": "CAVALRY",
+      "occurrence": 1,
+      "header_offset": 12702,
+      "body_offset": 12712,
+      "body_end": 13372,
+      "raw_body": "Men have been taming and riding horses for millennia, beginning with the\r\ntribesmen of the Asian plains. The value of the horse in combat was quickly\r\nrealized, as the mounted warrior coming on at a gallop had a dramatic effect\r\non the resolve of those in his path. Mounted warriors, known as CAVALRY, were\r\nnot only useful in battle as shock troops, but could follow up a victory by\r\npursuing the losers and finishing the rout. The horse gave CAVALRY power,\r\nimposing size, and speed. Nathan Bedford Forrest, a Confederate general, is\r\ncredited with saying that victory usually went to the \"fustest with the\r\nmostest,\" and usually the CAVALRY were first.\r\n \r\n",
+      "template": "Men have been taming and riding horses for millennia, beginning with the tribesmen of the Asian plains. The value of the horse in combat was quickly realized, as the mounted warrior coming on at a gallop had a dramatic effect on the resolve of those in his path. Mounted warriors, known as CAVALRY, were not only useful in battle as shock troops, but could follow up a victory by pursuing the losers and finishing the rout. The horse gave CAVALRY power, imposing size, and speed. Nathan Bedford Forrest, a Confederate general, is credited with saying that victory usually went to the \"fustest with the mostest,\" and usually the CAVALRY were first.",
+      "display_text": "Men have been taming and riding horses for millennia, beginning with the tribesmen of the Asian plains. The value of the horse in combat was quickly realized, as the mounted warrior coming on at a gallop had a dramatic effect on the resolve of those in his path. Mounted warriors, known as CAVALRY, were not only useful in battle as shock troops, but could follow up a victory by pursuing the losers and finishing the rout. The horse gave CAVALRY power, imposing size, and speed. Nathan Bedford Forrest, a Confederate general, is credited with saying that victory usually went to the \"fustest with the mostest,\" and usually the CAVALRY were first.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CAVALRY2:1",
+      "key": "CAVALRY2",
+      "occurrence": 1,
+      "header_offset": 13372,
+      "body_offset": 13383,
+      "body_end": 13433,
+      "raw_body": "Made obsolete by the availability of RIFLEMEN.\r\n\r\n",
+      "template": "Made obsolete by the availability of RIFLEMEN.",
+      "display_text": "Made obsolete by the availability of RIFLEMEN.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CHARIOT:1",
+      "key": "CHARIOT",
+      "occurrence": 1,
+      "header_offset": 13433,
+      "body_offset": 13443,
+      "body_end": 14000,
+      "raw_body": "The CHARIOT was the first true fighting vehicle. It was used by the armies of\r\nantiquity to transport archers and other troops to the battlefield, where\r\nthey would then disembark to actually fight. The CHARIOT was turned into\r\na fearsome offensive weapon by the Assyrians, whose archers and spearmen\r\nfought from the car of the CHARIOT itself. Few enemy armies were able to\r\nwithstand the onslaught of a host of Assyrian chariots, and this\r\ndevastating weapon was soon adopted by many of the Assyrians' enemies,\r\nand used against them with good effect.\r\n\r\n",
+      "template": "The CHARIOT was the first true fighting vehicle. It was used by the armies of antiquity to transport archers and other troops to the battlefield, where they would then disembark to actually fight. The CHARIOT was turned into a fearsome offensive weapon by the Assyrians, whose archers and spearmen fought from the car of the CHARIOT itself. Few enemy armies were able to withstand the onslaught of a host of Assyrian chariots, and this devastating weapon was soon adopted by many of the Assyrians' enemies, and used against them with good effect.",
+      "display_text": "The CHARIOT was the first true fighting vehicle. It was used by the armies of antiquity to transport archers and other troops to the battlefield, where they would then disembark to actually fight. The CHARIOT was turned into a fearsome offensive weapon by the Assyrians, whose archers and spearmen fought from the car of the CHARIOT itself. Few enemy armies were able to withstand the onslaught of a host of Assyrian chariots, and this devastating weapon was soon adopted by many of the Assyrians' enemies, and used against them with good effect.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:CHARIOT2:1",
+      "key": "CHARIOT2",
+      "occurrence": 1,
+      "header_offset": 14000,
+      "body_offset": 14011,
+      "body_end": 14060,
+      "raw_body": "Made obsolete by the availability of KNIGHTS.\r\n\r\n",
+      "template": "Made obsolete by the availability of KNIGHTS.",
+      "display_text": "Made obsolete by the availability of KNIGHTS.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:LEGION:1",
+      "key": "LEGION",
+      "occurrence": 1,
+      "header_offset": 14060,
+      "body_offset": 14069,
+      "body_end": 14520,
+      "raw_body": "The Roman LEGION, created during the early wars of the Republic and tested\r\nduring the three great Punic Wars with Carthage, was the fighting force that\r\nconquered and held an empire for five centuries. Nearly unstoppable in the\r\nattack, the LEGION was relatively weak on defense, especially in broken\r\nground. Its demise as a military formation was accelerated by the destruction\r\nof the Emperor Valens' army by Gothic KNIGHTS in the 4th Century.\r\n\r\n",
+      "template": "The Roman LEGION, created during the early wars of the Republic and tested during the three great Punic Wars with Carthage, was the fighting force that conquered and held an empire for five centuries. Nearly unstoppable in the attack, the LEGION was relatively weak on defense, especially in broken ground. Its demise as a military formation was accelerated by the destruction of the Emperor Valens' army by Gothic KNIGHTS in the 4th Century.",
+      "display_text": "The Roman LEGION, created during the early wars of the Republic and tested during the three great Punic Wars with Carthage, was the fighting force that conquered and held an empire for five centuries. Nearly unstoppable in the attack, the LEGION was relatively weak on defense, especially in broken ground. Its demise as a military formation was accelerated by the destruction of the Emperor Valens' army by Gothic KNIGHTS in the 4th Century.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:LEGION2:1",
+      "key": "LEGION2",
+      "occurrence": 1,
+      "header_offset": 14520,
+      "body_offset": 14530,
+      "body_end": 14580,
+      "raw_body": "Made obsolete by the availability of RIFLEMEN.\r\n\r\n",
+      "template": "Made obsolete by the availability of RIFLEMEN.",
+      "display_text": "Made obsolete by the availability of RIFLEMEN.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:MECH. INF.:1",
+      "key": "MECH. INF.",
+      "occurrence": 1,
+      "header_offset": 14580,
+      "body_offset": 14593,
+      "body_end": 15242,
+      "raw_body": "The introduction of ARMOR meant that a means now existed to break through\r\nenemy positions and to move aggressively forward on the battlefield. What was\r\nneeded, however, was a force which could rapidly deploy into enemy territory\r\nand then defend the ground which had been won. MECHANIZED INFANTRY, first used\r\nduring World War II, so proved its worth that by the end of that war all of\r\nthe major combatants had developed large formations of this type. Infantry\r\nwere mounted in armored vehicles of their own, such as half-tracks or APCs\r\n(Armored Personnel Carriers), to carry them quickly and safely along with the\r\nrapidly advancing ARMOR. \r\n\r\n",
+      "template": "The introduction of ARMOR meant that a means now existed to break through enemy positions and to move aggressively forward on the battlefield. What was needed, however, was a force which could rapidly deploy into enemy territory and then defend the ground which had been won. MECHANIZED INFANTRY, first used during World War II, so proved its worth that by the end of that war all of the major combatants had developed large formations of this type. Infantry were mounted in armored vehicles of their own, such as half-tracks or APCs (Armored Personnel Carriers), to carry them quickly and safely along with the rapidly advancing ARMOR.",
+      "display_text": "The introduction of ARMOR meant that a means now existed to break through enemy positions and to move aggressively forward on the battlefield. What was needed, however, was a force which could rapidly deploy into enemy territory and then defend the ground which had been won. MECHANIZED INFANTRY, first used during World War II, so proved its worth that by the end of that war all of the major combatants had developed large formations of this type. Infantry were mounted in armored vehicles of their own, such as half-tracks or APCs (Armored Personnel Carriers), to carry them quickly and safely along with the rapidly advancing ARMOR.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:MECH. INF.2:1",
+      "key": "MECH. INF.2",
+      "occurrence": 1,
+      "header_offset": 15242,
+      "body_offset": 15256,
+      "body_end": 15312,
+      "raw_body": "MECH. INF. may attack up to three times in one turn.\r\n\r\n",
+      "template": "MECH. INF. may attack up to three times in one turn.",
+      "display_text": "MECH. INF. may attack up to three times in one turn.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:MILITIA:1",
+      "key": "MILITIA",
+      "occurrence": 1,
+      "header_offset": 15312,
+      "body_offset": 15322,
+      "body_end": 15792,
+      "raw_body": "The first military units were simply the citizenry armed with whatever tools\r\nand weapons they could grab. Although MILITIA units were inexpensive to\r\norganize and maintain, they were not effective against trained armies.\r\nHowever, MILITIA units continued in use for many years due to the speed in\r\nwhich they could be raised. They were useful for stopgaps while superior units\r\ncould be trained or brought forward, and were certainly better than no defense\r\nat all.\r\n\r\n",
+      "template": "The first military units were simply the citizenry armed with whatever tools and weapons they could grab. Although MILITIA units were inexpensive to organize and maintain, they were not effective against trained armies. However, MILITIA units continued in use for many years due to the speed in which they could be raised. They were useful for stopgaps while superior units could be trained or brought forward, and were certainly better than no defense at all.",
+      "display_text": "The first military units were simply the citizenry armed with whatever tools and weapons they could grab. Although MILITIA units were inexpensive to organize and maintain, they were not effective against trained armies. However, MILITIA units continued in use for many years due to the speed in which they could be raised. They were useful for stopgaps while superior units could be trained or brought forward, and were certainly better than no defense at all.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:MILITIA2:1",
+      "key": "MILITIA2",
+      "occurrence": 1,
+      "header_offset": 15792,
+      "body_offset": 15803,
+      "body_end": 15855,
+      "raw_body": "Made obsolete by the availability of MUSKETEERS.\r\n\r\n",
+      "template": "Made obsolete by the availability of MUSKETEERS.",
+      "display_text": "Made obsolete by the availability of MUSKETEERS.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:MUSKETEERS:1",
+      "key": "MUSKETEERS",
+      "occurrence": 1,
+      "header_offset": 15855,
+      "body_offset": 15868,
+      "body_end": 16480,
+      "raw_body": "The development of Gunpowder revolutionized warfare because MUSKETEERS,\r\nrelatively inexpensive to equip and train, proved a deadly foe to the KNIGHT,\r\nthe previous champion of the battlefield. The mounted warrior was forced to\r\nshare the battlefield with MUSKETEERS and CANNON, because now each arm had to\r\ncomplement the strengths and weaknesses of the others. Victory most often went\r\nto the general who could best orchestrate the deployment of all three. Large\r\nnumbers of MUSKETEERS within a fortress, or entrenched behind city walls,\r\ncould prove an exceedingly difficult obstacle to an attacking army.\r\n\r\n",
+      "template": "The development of Gunpowder revolutionized warfare because MUSKETEERS, relatively inexpensive to equip and train, proved a deadly foe to the KNIGHT, the previous champion of the battlefield. The mounted warrior was forced to share the battlefield with MUSKETEERS and CANNON, because now each arm had to complement the strengths and weaknesses of the others. Victory most often went to the general who could best orchestrate the deployment of all three. Large numbers of MUSKETEERS within a fortress, or entrenched behind city walls, could prove an exceedingly difficult obstacle to an attacking army.",
+      "display_text": "The development of Gunpowder revolutionized warfare because MUSKETEERS, relatively inexpensive to equip and train, proved a deadly foe to the KNIGHT, the previous champion of the battlefield. The mounted warrior was forced to share the battlefield with MUSKETEERS and CANNON, because now each arm had to complement the strengths and weaknesses of the others. Victory most often went to the general who could best orchestrate the deployment of all three. Large numbers of MUSKETEERS within a fortress, or entrenched behind city walls, could prove an exceedingly difficult obstacle to an attacking army.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:MUSKETEERS2:1",
+      "key": "MUSKETEERS2",
+      "occurrence": 1,
+      "header_offset": 16480,
+      "body_offset": 16494,
+      "body_end": 16544,
+      "raw_body": "Made obsolete by the availability of RIFLEMEN.\r\n\r\n",
+      "template": "Made obsolete by the availability of RIFLEMEN.",
+      "display_text": "Made obsolete by the availability of RIFLEMEN.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:RIFLEMEN:1",
+      "key": "RIFLEMEN",
+      "occurrence": 1,
+      "header_offset": 16544,
+      "body_offset": 16555,
+      "body_end": 17115,
+      "raw_body": "RIFLEMEN were a refinement of MUSKETEERS. The rifle was a better weapon,\r\naccurate at many times the distance of a musket. With the dawning of long-\r\nstanding, conscripted armies, the rifle meant even more difficulties for the\r\nattacker. First employed in large numbers during the American Civil War, the\r\nrifle gave the defense a strong advantage. A RIFLEMAN could fire several\r\ntimes while the attackers advanced, and this was normally enough to hold any\r\nposition. The RIFLEMAN'S advantage was to last, for the most part, until the\r\nappearance of ARMOR.\r\n\r\n",
+      "template": "RIFLEMEN were a refinement of MUSKETEERS. The rifle was a better weapon, accurate at many times the distance of a musket. With the dawning of long- standing, conscripted armies, the rifle meant even more difficulties for the attacker. First employed in large numbers during the American Civil War, the rifle gave the defense a strong advantage. A RIFLEMAN could fire several times while the attackers advanced, and this was normally enough to hold any position. The RIFLEMAN'S advantage was to last, for the most part, until the appearance of ARMOR.",
+      "display_text": "RIFLEMEN were a refinement of MUSKETEERS. The rifle was a better weapon, accurate at many times the distance of a musket. With the dawning of long- standing, conscripted armies, the rifle meant even more difficulties for the attacker. First employed in large numbers during the American Civil War, the rifle gave the defense a strong advantage. A RIFLEMAN could fire several times while the attackers advanced, and this was normally enough to hold any position. The RIFLEMAN'S advantage was to last, for the most part, until the appearance of ARMOR.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:RIFLEMEN2:1",
+      "key": "RIFLEMEN2",
+      "occurrence": 1,
+      "header_offset": 17115,
+      "body_offset": 17127,
+      "body_end": 17163,
+      "raw_body": "RIFLEMEN do not become obsolete.\r\n\r\n",
+      "template": "RIFLEMEN do not become obsolete.",
+      "display_text": "RIFLEMEN do not become obsolete.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:SETTLERS:1",
+      "key": "SETTLERS",
+      "occurrence": 1,
+      "header_offset": 17163,
+      "body_offset": 17174,
+      "body_end": 17671,
+      "raw_body": "In ancient times, cities would inevitably grow to a size where the resources\r\nwere insufficient to adequately insure a decent standard of living for the\r\npopulace. When this happened, it was time for some of the more adventurous\r\ncitizens to move on and look for another place to build a city. New SETTLERS\r\nset out, searching for a suitable site, and there establishing their new\r\nhomes. The new city normally maintained ties and loyalty to the old, and\r\neventually sent out its own SETTLERS.\r\n\r\n",
+      "template": "In ancient times, cities would inevitably grow to a size where the resources were insufficient to adequately insure a decent standard of living for the populace. When this happened, it was time for some of the more adventurous citizens to move on and look for another place to build a city. New SETTLERS set out, searching for a suitable site, and there establishing their new homes. The new city normally maintained ties and loyalty to the old, and eventually sent out its own SETTLERS.",
+      "display_text": "In ancient times, cities would inevitably grow to a size where the resources were insufficient to adequately insure a decent standard of living for the populace. When this happened, it was time for some of the more adventurous citizens to move on and look for another place to build a city. New SETTLERS set out, searching for a suitable site, and there establishing their new homes. The new city normally maintained ties and loyalty to the old, and eventually sent out its own SETTLERS.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB2:SETTLERS2:1",
+      "key": "SETTLERS2",
+      "occurrence": 1,
+      "header_offset": 17671,
+      "body_offset": 17683,
+      "body_end": 17840,
+      "raw_body": "SETTLERS are the only units which can build roads, railroads,\r\nirrigation, mines, and fortresses.\r\nSETTLERS can also found cities and clean up pollution.\r\n\r\n",
+      "template": "SETTLERS are the only units which can build roads, railroads, irrigation, mines, and fortresses. SETTLERS can also found cities and clean up pollution.",
+      "display_text": "SETTLERS are the only units which can build roads, railroads, irrigation, mines, and fortresses. SETTLERS can also found cities and clean up pollution.",
+      "placeholders": []
+    }
+  ],
+  "lookup": {
+    "PHALANX": {
+      "entry_id": "BLURB2:PHALANX:1",
+      "method": "original_cached_offset"
+    },
+    "PHALANX2": {
+      "entry_id": "BLURB2:PHALANX2:1",
+      "method": "original_cached_offset"
+    },
+    "KNIGHTS": {
+      "entry_id": "BLURB2:KNIGHTS:1",
+      "method": "original_cached_offset"
+    },
+    "KNIGHTS2": {
+      "entry_id": "BLURB2:KNIGHTS2:1",
+      "method": "original_cached_offset"
+    },
+    "TRIREME": {
+      "entry_id": "BLURB2:TRIREME:1",
+      "method": "original_cached_offset"
+    },
+    "TRIREME2": {
+      "entry_id": "BLURB2:TRIREME2:1",
+      "method": "original_cached_offset"
+    },
+    "SAIL": {
+      "entry_id": "BLURB2:SAIL:1",
+      "method": "original_cached_offset"
+    },
+    "SAIL2": {
+      "entry_id": "BLURB2:SAIL2:1",
+      "method": "original_cached_offset"
+    },
+    "FRIGATE": {
+      "entry_id": "BLURB2:FRIGATE:1",
+      "method": "original_cached_offset"
+    },
+    "FRIGATE2": {
+      "entry_id": "BLURB2:FRIGATE2:1",
+      "method": "original_cached_offset"
+    },
+    "IRONCLAD": {
+      "entry_id": "BLURB2:IRONCLAD:1",
+      "method": "original_cached_offset"
+    },
+    "IRONCLAD2": {
+      "entry_id": "BLURB2:IRONCLAD2:1",
+      "method": "original_cached_offset"
+    },
+    "TRANSPORT": {
+      "entry_id": "BLURB2:TRANSPORT:1",
+      "method": "original_cached_offset"
+    },
+    "TRANSPORT2": {
+      "entry_id": "BLURB2:TRANSPORT2:1",
+      "method": "original_cached_offset"
+    },
+    "FIGHTER": {
+      "entry_id": "BLURB2:FIGHTER:1",
+      "method": "original_cached_offset"
+    },
+    "FIGHTER2": {
+      "entry_id": "BLURB2:FIGHTER2:1",
+      "method": "original_cached_offset"
+    },
+    "BOMBER": {
+      "entry_id": "BLURB2:BOMBER:1",
+      "method": "original_cached_offset"
+    },
+    "BOMBER2": {
+      "entry_id": "BLURB2:BOMBER2:1",
+      "method": "original_cached_offset"
+    },
+    "CARRIER": {
+      "entry_id": "BLURB2:CARRIER:1",
+      "method": "original_cached_offset"
+    },
+    "CARRIER2": {
+      "entry_id": "BLURB2:CARRIER2:1",
+      "method": "original_cached_offset"
+    },
+    "SUBMARINE": {
+      "entry_id": "BLURB2:SUBMARINE:1",
+      "method": "original_cached_offset"
+    },
+    "SUBMARINE2": {
+      "entry_id": "BLURB2:SUBMARINE2:1",
+      "method": "original_cached_offset"
+    },
+    "CRUISER": {
+      "entry_id": "BLURB2:CRUISER:1",
+      "method": "original_cached_offset"
+    },
+    "CRUISER2": {
+      "entry_id": "BLURB2:CRUISER2:1",
+      "method": "original_cached_offset"
+    },
+    "BATTLESHIP": {
+      "entry_id": "BLURB2:BATTLESHIP:1",
+      "method": "original_cached_offset"
+    },
+    "BATTLESHIP2": {
+      "entry_id": "BLURB2:BATTLESHIP2:1",
+      "method": "original_cached_offset"
+    },
+    "NUCLEAR": {
+      "entry_id": "BLURB2:NUCLEAR:1",
+      "method": "original_cached_offset"
+    },
+    "NUCLEAR2": {
+      "entry_id": "BLURB2:NUCLEAR2:1",
+      "method": "original_cached_offset"
+    },
+    "DIPLOMAT": {
+      "entry_id": "BLURB2:DIPLOMAT:1",
+      "method": "original_cached_offset"
+    },
+    "DIPLOMAT2": {
+      "entry_id": "BLURB2:DIPLOMAT2:1",
+      "method": "original_cached_offset"
+    },
+    "CARAVAN": {
+      "entry_id": "BLURB2:CARAVAN:1",
+      "method": "original_cached_offset"
+    },
+    "CARAVAN2": {
+      "entry_id": "BLURB2:CARAVAN2:1",
+      "method": "original_cached_offset"
+    },
+    "ARMOR": {
+      "entry_id": "BLURB2:ARMOR:1",
+      "method": "original_cached_offset"
+    },
+    "ARMOR2": {
+      "entry_id": "BLURB2:ARMOR2:1",
+      "method": "original_cached_offset"
+    },
+    "ARTILLERY": {
+      "entry_id": "BLURB2:ARTILLERY:1",
+      "method": "original_cached_offset"
+    },
+    "ARTILLERY2": {
+      "entry_id": "BLURB2:ARTILLERY2:1",
+      "method": "original_cached_offset"
+    },
+    "CANNON": {
+      "entry_id": "BLURB2:CANNON:1",
+      "method": "original_cached_offset"
+    },
+    "CANNON2": {
+      "entry_id": "BLURB2:CANNON2:1",
+      "method": "original_cached_offset"
+    },
+    "CATAPULT": {
+      "entry_id": "BLURB2:CATAPULT:1",
+      "method": "original_cached_offset"
+    },
+    "CATAPULT2": {
+      "entry_id": "BLURB2:CATAPULT2:1",
+      "method": "original_cached_offset"
+    },
+    "CAVALRY": {
+      "entry_id": "BLURB2:CAVALRY:1",
+      "method": "original_cached_offset"
+    },
+    "CAVALRY2": {
+      "entry_id": "BLURB2:CAVALRY2:1",
+      "method": "original_cached_offset"
+    },
+    "CHARIOT": {
+      "entry_id": "BLURB2:CHARIOT:1",
+      "method": "original_cached_offset"
+    },
+    "CHARIOT2": {
+      "entry_id": "BLURB2:CHARIOT2:1",
+      "method": "original_cached_offset"
+    },
+    "LEGION": {
+      "entry_id": "BLURB2:LEGION:1",
+      "method": "original_cached_offset"
+    },
+    "LEGION2": {
+      "entry_id": "BLURB2:LEGION2:1",
+      "method": "original_cached_offset"
+    },
+    "MECH. INF.": {
+      "entry_id": "BLURB2:MECH. INF.:1",
+      "method": "original_cached_offset"
+    },
+    "MECH. INF.2": {
+      "entry_id": "BLURB2:MECH. INF.2:1",
+      "method": "original_cached_offset"
+    },
+    "MILITIA": {
+      "entry_id": "BLURB2:MILITIA:1",
+      "method": "original_cached_offset"
+    },
+    "MILITIA2": {
+      "entry_id": "BLURB2:MILITIA2:1",
+      "method": "original_cached_offset"
+    },
+    "MUSKETEERS": {
+      "entry_id": "BLURB2:MUSKETEERS:1",
+      "method": "original_cached_offset"
+    },
+    "MUSKETEERS2": {
+      "entry_id": "BLURB2:MUSKETEERS2:1",
+      "method": "original_cached_offset"
+    },
+    "RIFLEMEN": {
+      "entry_id": "BLURB2:RIFLEMEN:1",
+      "method": "original_cached_offset"
+    },
+    "RIFLEMEN2": {
+      "entry_id": "BLURB2:RIFLEMEN2:1",
+      "method": "original_cached_offset"
+    },
+    "SETTLERS": {
+      "entry_id": "BLURB2:SETTLERS:1",
+      "method": "original_cached_offset"
+    },
+    "SETTLERS2": {
+      "entry_id": "BLURB2:SETTLERS2:1",
+      "method": "first_section_scan"
+    }
+  },
+  "sentinels": [
+    {
+      "id": "BLURB2:END:1",
+      "key": "END",
+      "occurrence": 1,
+      "header_offset": 17840,
+      "body_offset": 17846,
+      "body_end": 17847,
+      "raw_body": "\u001a"
+    }
+  ],
+  "format": "indexed_named_sections",
+  "excluded_binary_prefix_bytes": 530,
+  "excluded_prefix_sha256": "93c1fff9c1425361dd61447d63b24add425dfc304c56d4c8f0528b4079f5d43d"
+}

@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "records": [
+    {
+      "id": 0,
+      "name": "Solomon the Wise",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159360,
+        "offset_hex": "0x26e80",
+        "length": 25,
+        "sha256": "f6930b697074528ab3aa246be20ce2434a994a931fd74a7041f49a042ae7f324"
+      }
+    },
+    {
+      "id": 1,
+      "name": "Emperor Augustus",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159385,
+        "offset_hex": "0x26e99",
+        "length": 25,
+        "sha256": "ca168268903b4d6bf79c0c0072afb4d250335de6d72d68b4623f91211c243796"
+      }
+    },
+    {
+      "id": 2,
+      "name": "King Charlemagne",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159410,
+        "offset_hex": "0x26eb2",
+        "length": 25,
+        "sha256": "b8b2c93c7ebbad03f248a94047eb5cbccd9f06e9ee9e7de3c0445e05b35ebc87"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Thomas Jefferson",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159435,
+        "offset_hex": "0x26ecb",
+        "length": 25,
+        "sha256": "88f0cb8ef73c48ccd0bf946c8b548ca0da8a7ac6fcf84ce19745f8708809c631"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Shogun Tokugawa",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159460,
+        "offset_hex": "0x26ee4",
+        "length": 25,
+        "sha256": "7bc2443913e0e754ff2174c43d42850df83d73583423efc28eb793817362cbe4"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Franklin Roosevelt",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159485,
+        "offset_hex": "0x26efd",
+        "length": 25,
+        "sha256": "8292034ada0a29cb5dd9f99d589e2e8349b8c9fd2e1e461196a5123e4ccc7894"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Sulayman the Magnificent",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159510,
+        "offset_hex": "0x26f16",
+        "length": 25,
+        "sha256": "84dd5800b8980d34ab96a3794d6992dd4e197dff5b5463cd4eb78e1e2d5363d6"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Winston Churchill",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159535,
+        "offset_hex": "0x26f2f",
+        "length": 25,
+        "sha256": "83f276d9b58dc4e45c028d768ef22058da8618cce2ea705de84db9aa77160fcd"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Cleopatra",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159560,
+        "offset_hex": "0x26f48",
+        "length": 25,
+        "sha256": "943218c5acfa1f3d4f6c92562ec33a00412b1688e6828d4a426de54a16991551"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Charles De Gaulle",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159585,
+        "offset_hex": "0x26f61",
+        "length": 25,
+        "sha256": "bec4611bc157b5263aca5b144395eab93d9524effc7a0010fe09c6b123b714b8"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Vladimir Lenin",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159610,
+        "offset_hex": "0x26f7a",
+        "length": 25,
+        "sha256": "93089ce055f4e5270537e52090c8895811f5c2836c9486aa6b5469e510bd18e2"
+      }
+    },
+    {
+      "id": 11,
+      "name": "Simon Bolivar",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159635,
+        "offset_hex": "0x26f93",
+        "length": 25,
+        "sha256": "01bd70ccd812cafd95dd02d4bc8a0cfa83e444d17511effb9e0252a3109ad2e5"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Otto von Bismarck",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159660,
+        "offset_hex": "0x26fac",
+        "length": 25,
+        "sha256": "cb7b1fe145f981acbb57984e767e6bc677c5b715b0bbb9aaf4f491b662a1bf38"
+      }
+    },
+    {
+      "id": 13,
+      "name": "Eric the Red",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159685,
+        "offset_hex": "0x26fc5",
+        "length": 25,
+        "sha256": "ce43ab144263d0c9bc191f149ae6e4ea74851a8b9b430647089ee5810d75a8a0"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Kaiser Wilhelm",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159710,
+        "offset_hex": "0x26fde",
+        "length": 25,
+        "sha256": "595f6af62b9ccd375cfb533120f2b59d17a2976a291674ade2aca67bd5f0e5f9"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Louis the XVI",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159735,
+        "offset_hex": "0x26ff7",
+        "length": 25,
+        "sha256": "a50013a96178664ad65966555cb9788798df3b6aa5ad5b75be9f07bb135cfd75"
+      }
+    },
+    {
+      "id": 16,
+      "name": "Neville Chamberlain",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159760,
+        "offset_hex": "0x27010",
+        "length": 25,
+        "sha256": "552d5aa63c9aeb94f6a55faf323944fd119e36b6b8b07015d24e798133726f9f"
+      }
+    },
+    {
+      "id": 17,
+      "name": "Ferdinand Marcos",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159785,
+        "offset_hex": "0x27029",
+        "length": 25,
+        "sha256": "ac93547772559a8ee3aeb92cc0e8e310c6432c6ab9afed3939a79500c6164226"
+      }
+    },
+    {
+      "id": 18,
+      "name": "Emperor Nero",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159810,
+        "offset_hex": "0x27042",
+        "length": 25,
+        "sha256": "9bd94500ce23e5829c6f513fb4bad9dfc44c87d10368e18351d60c530196b086"
+      }
+    },
+    {
+      "id": 19,
+      "name": "Dan Quayle",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 159835,
+        "offset_hex": "0x2705b",
+        "length": 25,
+        "sha256": "b338ef9d3e4445569c98a43b7b6cb29b1447c77baf0d20fc5331e27d5f492cb2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source_file": "BLURB3.TXT",
+  "sha256": "f728d802e3e727df0d4b81554cdb35cad54824e85e337ed0a262cace504c90f9",
+  "bytes": 541,
+  "encoding": "cp437",
+  "entries": [],
+  "lookup": {},
+  "sentinels": [
+    {
+      "id": "BLURB3:END:1",
+      "key": "END",
+      "occurrence": 1,
+      "header_offset": 532,
+      "body_offset": 538,
+      "body_end": 541,
+      "raw_body": "\r\n\u001a"
+    }
+  ],
+  "format": "indexed_named_sections",
+  "excluded_binary_prefix_bytes": 532,
+  "excluded_prefix_sha256": "32dab0bf9a22c6699e52c1a4a52c28e974197efac044b33e38bbe1e9520662fd"
+}

@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "source_exe": {
+    "file": "CIV.EXE",
+    "sha256": "21861cbb5eca78ddf22d7b84219b41a22a1d283c3f7b27f3d1bce98c30eb8e3b",
+    "bytes": 304512
+  },
+  "unpacked_module": {
+    "sha256": "014af0a349da959d7f7762f3a15ecaca2e8a31b5b4cb2e82d4c5f31a89384bba",
+    "bytes": 199776,
+    "commands": 437,
+    "uncompressed_prefix_bytes": 147,
+    "compressed_module_file_offset": 512,
+    "stub_file_offset": 172752,
+    "overlay_file_offset": 178111,
+    "relocations_applied": false,
+    "executed": false
+  },
+  "interpretation_sources": [
+    "https://github.com/sjmelia/civd/blob/edb32b495af4acc47c8a9ac4e93b74871f8ab70f/VERSIONS.md",
+    "https://github.com/sjmelia/civd/blob/edb32b495af4acc47c8a9ac4e93b74871f8ab70f/src/GAME.C",
+    "https://github.com/sjmelia/civd/blob/edb32b495af4acc47c8a9ac4e93b74871f8ab70f/src/CIV.H",
+    "https://github.com/sjmelia/civd/blob/edb32b495af4acc47c8a9ac4e93b74871f8ab70f/src/MESSAGE.C"
+  ],
+  "interpretation_note": "civd is a third-party reconstruction, not original MicroProse source. Its published 474.01 executable SHA-256 matches our input. We did not build that project.",
+  "tables": {
+    "terrain": {
+      "offset": 173106,
+      "offset_hex": "0x2a432",
+      "count": 24,
+      "record_size": 19,
+      "struct_format": "<12s7b"
+    },
+    "terrain_work": {
+      "offset": 173562,
+      "offset_hex": "0x2a5fa",
+      "count": 12,
+      "record_size": 12,
+      "struct_format": "<6h"
+    },
+    "technologies": {
+      "offset": 173706,
+      "offset_hex": "0x2a68a",
+      "count": 72,
+      "record_size": 22,
+      "struct_format": "<20s2b"
+    },
+    "technology_ai": {
+      "offset": 175290,
+      "offset_hex": "0x2acba",
+      "count": 72,
+      "record_size": 2,
+      "struct_format": "<2b"
+    },
+    "buildings": {
+      "offset": 175434,
+      "offset_hex": "0x2ad4a",
+      "count": 46,
+      "record_size": 30,
+      "struct_format": "<24s3h"
+    },
+    "wonder_expiration": {
+      "offset": 176814,
+      "offset_hex": "0x2b2ae",
+      "count": 22,
+      "record_size": 2,
+      "struct_format": "<h"
+    },
+    "units": {
+      "offset": 176858,
+      "offset_hex": "0x2b2da",
+      "count": 28,
+      "record_size": 34,
+      "struct_format": "<12s11h"
+    },
+    "civilizations": {
+      "offset": 177810,
+      "offset_hex": "0x2b692",
+      "count": 16,
+      "record_size": 58,
+      "struct_format": "<16s16s16s5h"
+    },
+    "city_names": {
+      "offset": 156032,
+      "offset_hex": "0x26180",
+      "count": 256,
+      "record_size": 13,
+      "struct_format": "<13s"
+    },
+    "historical_rank_names": {
+      "offset": 159360,
+      "offset_hex": "0x26e80",
+      "count": 20,
+      "record_size": 25,
+      "struct_format": "<25s"
+    },
+    "spiral_x": {
+      "offset": 178738,
+      "offset_hex": "0x2ba32",
+      "count": 49,
+      "record_size": 2,
+      "struct_format": "<h"
+    },
+    "spiral_y": {
+      "offset": 178836,
+      "offset_hex": "0x2ba94",
+      "count": 49,
+      "record_size": 2,
+      "struct_format": "<h"
+    },
+    "civilization_colours": {
+      "offset": 178934,
+      "offset_hex": "0x2baf6",
+      "count": 8,
+      "record_size": 2,
+      "struct_format": "<h"
+    },
+    "civilization_shadows": {
+      "offset": 178950,
+      "offset_hex": "0x2bb06",
+      "count": 8,
+      "record_size": 2,
+      "struct_format": "<h"
+    }
+  },
+  "counts": {
+    "technologies": 72,
+    "units": 28,
+    "buildings": 46,
+    "terrain": 24,
+    "terrain_work": 12,
+    "civilizations": 16,
+    "city_names": 256,
+    "historical_rank_names": 20,
+    "governments": 6,
+    "trade_goods": 8,
+    "spiral_x": 49,
+    "spiral_y": 49,
+    "civilization_colours": 8,
+    "civilization_shadows": 8,
+    "original_text_files": 14,
+    "text_entries": 409,
+    "text_aliases": 31,
+    "embedded_string_candidates": 1367
+  },
+  "checks": {
+    "technology_graph_acyclic": true,
+    "text_byte_round_trips": 409,
+    "civilopedia_links_valid": true,
+    "sprite_links_valid": true
+  },
+  "outputs": [
+    {
+      "file": "texts/BLURB0.TXT.json",
+      "sha256": "15cdd11ad4b84e0376f4d2194b85bb1812b6490c084bd98f6910a9121f1b8dd4",
+      "bytes": 144169
+    },
+    {
+      "file": "texts/BLURB0.TXT.utf8.txt",
+      "sha256": "383d712ec4654bef2684acd7e34558ff4e40b4e52ba839b1b3d31d54c8e70a36",
+      "bytes": 39500
+    },
+    {
+      "file": "texts/BLURB1.TXT.json",
+      "sha256": "3515939fa33c9bd15c077c109cdcf269c9aed5beac11a94afbbb9b7960dbe737",
+      "bytes": 120010
+    },
+    {
+      "file": "texts/BLURB1.TXT.utf8.txt",
+      "sha256": "b691b602a4b0a2b900f1cccf86165a35b1e6ebd57736dfdd4d6a3b18d37ff453",
+      "bytes": 28925
+    },
+    {
+      "file": "texts/BLURB2.TXT.json",
+      "sha256": "d01f05891e7521c6ff0361162903a15fafde817ba227f75f64053bf930a4aa4f",
+      "bytes": 71460
+    },
+    {
+      "file": "texts/BLURB2.TXT.utf8.txt",
+      "sha256": "2cea20b37ec8c8a1e3ccc9cf9ddb3b393531ec86ba1e35293254eca53e152cb1",
+      "bytes": 16962
+    },
+    {
+      "file": "texts/BLURB3.TXT.json",
+      "sha256": "ee80104d39683c3267e0d9821802d40b5039086713212539b27bc95548c3d380",
+      "bytes": 572
+    },
+    {
+      "file": "texts/BLURB3.TXT.utf8.txt",
+      "sha256": "c8dec5c001d18e142c100c20fea47c7d43740d77d7906daac16995f8c57ac309",
+      "bytes": 6
+    },
+    {
+      "file": "texts/BLURB4.TXT.json",
+      "sha256": "861425bbedce4d821d55c479b9733c1cf10f16115134768674120ed913ade054",
+      "bytes": 61932
+    },
+    {
+      "file": "texts/BLURB4.TXT.utf8.txt",
+      "sha256": "c42f9b75dc724c6e880c50c0fba442dbf0bea43031e1b6d7716b9b2a8e01b4f7",
+      "bytes": 15406
+    },
+    {
+      "file": "texts/CREDITS.TXT.json",
+      "sha256": "925222163946283d2442880723b7b7e598929138474f2744cb97fae627d14ebb",
+      "bytes": 1243
+    },
+    {
+      "file": "texts/CREDITS.TXT.utf8.txt",
+      "sha256": "54ceb441c84711a02e4f31e955ddaf7b19c17ef634c743dbccceec7f0628acc3",
+      "bytes": 376
+    },
+    {
+      "file": "texts/ERROR.TXT.json",
+      "sha256": "f7b50cff438f5fb86b3c2ed62c442295c7d5447c7c9721611316ba321811a4dd",
+      "bytes": 8398
+    },
+    {
+      "file": "texts/ERROR.TXT.utf8.txt",
+      "sha256": "1a2594337d50d7b944c9762a7ed179c5c11a7f74d2a3a424ad696e631759438c",
+      "bytes": 1236
+    },
+    {
+      "file": "texts/HELP.TXT.json",
+      "sha256": "b506fd64896c28b46bd35ab4868c3399e318f91751fbb2c45fca2238ceade2b5",
+      "bytes": 20768
+    },
+    {
+      "file": "texts/HELP.TXT.utf8.txt",
+      "sha256": "1bdeee1d4ec53b0f2f0e84284a68544d7295e5441e34c07bf1c303dc4e1266a0",
+      "bytes": 4570
+    },
+    {
+      "file": "texts/INTRO.TXT.json",
+      "sha256": "5244412bc54065900b8194cc708f1ccd97ca5156557ffa3415018e662b1fe190",
+      "bytes": 3033
+    },
+    {
+      "file": "texts/INTRO.TXT.utf8.txt",
+      "sha256": "0e177f09b6c998fd060bb16081801f05b07fea098b1dcb8d177a845b1cde9a8b",
+      "bytes": 1295
+    },
+    {
+      "file": "texts/INTRO3.TXT.json",
+      "sha256": "2f0c90b39fb264c47abf6ce8b585a01ea037cda07bd83f665f4155b7ab4d5da2",
+      "bytes": 3035
+    },
+    {
+      "file": "texts/INTRO3.TXT.utf8.txt",
+      "sha256": "0e177f09b6c998fd060bb16081801f05b07fea098b1dcb8d177a845b1cde9a8b",
+      "bytes": 1295
+    },
+    {
+      "file": "texts/KING.TXT.json",
+      "sha256": "267dd422e0059d5418ae73b68d07a4dbc79e266d23ef1c06dffe3119052ab9c0",
+      "bytes": 45449
+    },
+    {
+      "file": "texts/KING.TXT.utf8.txt",
+      "sha256": "f63ff3902000f1902ec64b39cc6d05e37237dd5f4bf64ebd84633d32be4768df",
+      "bytes": 7639
+    },
+    {
+      "file": "texts/PRODUCE.TXT.json",
+      "sha256": "66cd48fbdbccba996d2daf43ba8e0017f2c12c72ecede85fc7dbbb086936367f",
+      "bytes": 28113
+    },
+    {
+      "file": "texts/PRODUCE.TXT.utf8.txt",
+      "sha256": "e84f0118ac0093b382c0ecd18b499f077a8d0e54c387b6add27b935419d7e427",
+      "bytes": 1556
+    },
+    {
+      "file": "texts/READ.ME.json",
+      "sha256": "8b0f6a56d3ee6559568fdb941ea60f8531880df7a0535a0a74e8b200d294a3a5",
+      "bytes": 14082
+    },
+    {
+      "file": "texts/READ.ME.utf8.txt",
+      "sha256": "c154db64c89eefc130afc65bf3855957576831c38da6d8ec82d597220bdd6a2c",
+      "bytes": 6582
+    },
+    {
+      "file": "texts/STORY.TXT.json",
+      "sha256": "c8c7c53dde305dd83608c2822fdab18e3574c2488e01ea590b043ea833c8a54b",
+      "bytes": 4399
+    },
+    {
+      "file": "texts/STORY.TXT.utf8.txt",
+      "sha256": "3aa6c1753290f2169af811249697348d99221335a9fb79d51cc94dbc36e395fb",
+      "bytes": 1276
+    },
+    {
+      "file": "rules/technologies.json",
+      "sha256": "5a660d54991be0e8b03e12b2faff2531d147e21ac7fe9e1df426aa23d4c6d2c7",
+      "bytes": 69585
+    },
+    {
+      "file": "rules/units.json",
+      "sha256": "0cbdc73ec477b9f40db90a6abae413300531a1e6d0531282af94767f3c4bcab9",
+      "bytes": 22985
+    },
+    {
+      "file": "rules/buildings.json",
+      "sha256": "11f80e43e75d3e166fe67dee20b2d23ad09c40b70eee2a634280ba516fbe9c53",
+      "bytes": 36998
+    },
+    {
+      "file": "rules/terrain.json",
+      "sha256": "f7d63728ce306a178cf3519ccfc2830599348198b57f0fbf3869e8a52cc21447",
+      "bytes": 14069
+    },
+    {
+      "file": "rules/terrain_work.json",
+      "sha256": "cbb5474fd5b2bff20b5c17195b0088eaacf37f8b9ebf9e5416530822fd447f27",
+      "bytes": 9257
+    },
+    {
+      "file": "rules/civilizations.json",
+      "sha256": "c598e09248e626222f30611a45ac89af9cba7c27a19b4552b995c89d81ace631",
+      "bytes": 8357
+    },
+    {
+      "file": "rules/city_names.json",
+      "sha256": "6cb2fe8b45a7a8e01d5802cd8daa0ab9bf4f37c48bd445c830beadac544e4db8",
+      "bytes": 87972
+    },
+    {
+      "file": "rules/historical_rank_names.json",
+      "sha256": "98caf858a90f76238c55243abb5ff267fd2b64b5c9fb3c32787ae1c19a105d27",
+      "bytes": 6126
+    },
+    {
+      "file": "rules/governments.json",
+      "sha256": "8773b47cb905f36346df9c7f22091533ea35f0945931762bc82884b7f24991fa",
+      "bytes": 2404
+    },
+    {
+      "file": "rules/trade_goods.json",
+      "sha256": "31e8cd33c7fd403f6e7148df2032a8bbd7dbf5a5ad661e40332bb136d0c18c92",
+      "bytes": 2396
+    },
+    {
+      "file": "rules/spiral_x.json",
+      "sha256": "8ccc689754efcd42324ab878c58f1b0096557fbead7a967c2d36ec6f4b600385",
+      "bytes": 14146
+    },
+    {
+      "file": "rules/spiral_y.json",
+      "sha256": "127a423a92d6078682807a6f09e175fb9354da02ae82afbdaceb0d388229506d",
+      "bytes": 14146
+    },
+    {
+      "file": "rules/civilization_colours.json",
+      "sha256": "689c60a6d064dccd07f686f89efb224de351ac79ea952be918e5a333698f92ec",
+      "bytes": 2366
+    },
+    {
+      "file": "rules/civilization_shadows.json",
+      "sha256": "cbbd27b679db0bd4a24116255cb7d9c30e6519ec36a86fab0c24c197c7a8ea0a",
+      "bytes": 2361
+    },
+    {
+      "file": "texts/embedded-strings.json",
+      "sha256": "323cde44d8cad6e256020305c430286587f94f292dedf6591e89caf3bc97bb16",
+      "bytes": 182501
+    },
+    {
+      "file": "texts/index.json",
+      "sha256": "1f8173c387ca88f1c6c3cc4a4eda765ff1d774552bd08c98b58475b3031bc652",
+      "bytes": 2961
+    }
+  ]
+}

@@ -1,0 +1,1221 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "records": [
+    {
+      "id": 0,
+      "name": "NONE",
+      "kind": "unused",
+      "cost_factor": 8,
+      "human_shield_cost": 80,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": -1,
+      "requires_technology_id": null,
+      "text_entry_ids": [],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175434,
+        "offset_hex": "0x2ad4a",
+        "length": 30,
+        "sha256": "a682b04f3cf6f1b399010f5eabe677efce7d6738788b1811f92be1a84538dfcf"
+      }
+    },
+    {
+      "id": 1,
+      "name": "Palace",
+      "kind": "building",
+      "cost_factor": 20,
+      "human_shield_cost": 200,
+      "maintenance_gold_raw": 5,
+      "prerequisite_raw": 16,
+      "requires_technology_id": 16,
+      "text_entry_ids": [
+        "BLURB1:PALACE:1",
+        "BLURB1:PALACE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175464,
+        "offset_hex": "0x2ad68",
+        "length": 30,
+        "sha256": "8bbe7e147922f1d0c37d175a88a453c2402dcc67f6781a0da08ff971ad1212cf"
+      },
+      "sprite": "sprites/city-improvements/palace.png"
+    },
+    {
+      "id": 2,
+      "name": "Barracks",
+      "kind": "building",
+      "cost_factor": 4,
+      "human_shield_cost": 40,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": -1,
+      "requires_technology_id": null,
+      "text_entry_ids": [
+        "BLURB1:BARRACKS:1",
+        "BLURB1:BARRACKS2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175494,
+        "offset_hex": "0x2ad86",
+        "length": 30,
+        "sha256": "9f171db45e1c589baa96223437326eb7155b25a62a2b24c1a6ccad117b33462c"
+      },
+      "sprite": "sprites/city-improvements/barracks.png"
+    },
+    {
+      "id": 3,
+      "name": "Granary",
+      "kind": "building",
+      "cost_factor": 6,
+      "human_shield_cost": 60,
+      "maintenance_gold_raw": 1,
+      "prerequisite_raw": 42,
+      "requires_technology_id": 42,
+      "text_entry_ids": [
+        "BLURB1:GRANARY:1",
+        "BLURB1:GRANARY2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175524,
+        "offset_hex": "0x2ada4",
+        "length": 30,
+        "sha256": "51fe114388098f054ec497ea086007c0c5f3ca52be48b76786acf20c1a43b3d3"
+      },
+      "sprite": "sprites/city-improvements/granary.png"
+    },
+    {
+      "id": 4,
+      "name": "Temple",
+      "kind": "building",
+      "cost_factor": 4,
+      "human_shield_cost": 40,
+      "maintenance_gold_raw": 1,
+      "prerequisite_raw": 25,
+      "requires_technology_id": 25,
+      "text_entry_ids": [
+        "BLURB1:TEMPLE:1",
+        "BLURB1:TEMPLE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175554,
+        "offset_hex": "0x2adc2",
+        "length": 30,
+        "sha256": "a901b07e1dae14413de75819bcba564318ca8a9b8c58b2b6a0d2039ddc7c5cf5"
+      },
+      "sprite": "sprites/city-improvements/temple.png"
+    },
+    {
+      "id": 5,
+      "name": "MarketPlace",
+      "kind": "building",
+      "cost_factor": 8,
+      "human_shield_cost": 80,
+      "maintenance_gold_raw": 1,
+      "prerequisite_raw": 2,
+      "requires_technology_id": 2,
+      "text_entry_ids": [
+        "BLURB1:MARKETPLACE:1",
+        "BLURB1:MARKETPLACE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175584,
+        "offset_hex": "0x2ade0",
+        "length": 30,
+        "sha256": "f272a77f35e5618528714778bfcf32e091820fe74286480b80a076b1d241d740"
+      },
+      "sprite": "sprites/city-improvements/marketplace.png"
+    },
+    {
+      "id": 6,
+      "name": "Library",
+      "kind": "building",
+      "cost_factor": 8,
+      "human_shield_cost": 80,
+      "maintenance_gold_raw": 1,
+      "prerequisite_raw": 22,
+      "requires_technology_id": 22,
+      "text_entry_ids": [
+        "BLURB1:LIBRARY:1",
+        "BLURB1:LIBRARY2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175614,
+        "offset_hex": "0x2adfe",
+        "length": 30,
+        "sha256": "264854fd2ca2c7774b18050f2397260d431491b991b44801f37c5e594038b579"
+      },
+      "sprite": "sprites/city-improvements/library.png"
+    },
+    {
+      "id": 7,
+      "name": "Courthouse",
+      "kind": "building",
+      "cost_factor": 8,
+      "human_shield_cost": 80,
+      "maintenance_gold_raw": 1,
+      "prerequisite_raw": 1,
+      "requires_technology_id": 1,
+      "text_entry_ids": [
+        "BLURB1:COURTHOUSE:1",
+        "BLURB1:COURTHOUSE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175644,
+        "offset_hex": "0x2ae1c",
+        "length": 30,
+        "sha256": "d5c026af5f1090ab579d9507f08bef63da907b8f227e064b40ef3c23c71e11de"
+      },
+      "sprite": "sprites/city-improvements/courthouse.png"
+    },
+    {
+      "id": 8,
+      "name": "City Walls",
+      "kind": "building",
+      "cost_factor": 12,
+      "human_shield_cost": 120,
+      "maintenance_gold_raw": 2,
+      "prerequisite_raw": 16,
+      "requires_technology_id": 16,
+      "text_entry_ids": [
+        "BLURB1:CITY WALLS:1",
+        "BLURB1:CITY WALLS2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175674,
+        "offset_hex": "0x2ae3a",
+        "length": 30,
+        "sha256": "c15e452992eb2c7d03989584937b9435c869f3687648d3cfe180ba8beb6d3b12"
+      },
+      "sprite": "sprites/city-improvements/citywalls.png"
+    },
+    {
+      "id": 9,
+      "name": "Aqueduct",
+      "kind": "building",
+      "cost_factor": 12,
+      "human_shield_cost": 120,
+      "maintenance_gold_raw": 2,
+      "prerequisite_raw": 45,
+      "requires_technology_id": 45,
+      "text_entry_ids": [
+        "BLURB1:AQUEDUCT:1",
+        "BLURB1:AQUEDUCT2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175704,
+        "offset_hex": "0x2ae58",
+        "length": 30,
+        "sha256": "eb932ce1774489ce45d19ce4ee96caa0de88eec05abca7215de8c2f801644c6a"
+      },
+      "sprite": "sprites/city-improvements/aqueduct.png"
+    },
+    {
+      "id": 10,
+      "name": "Bank",
+      "kind": "building",
+      "cost_factor": 12,
+      "human_shield_cost": 120,
+      "maintenance_gold_raw": 3,
+      "prerequisite_raw": 53,
+      "requires_technology_id": 53,
+      "text_entry_ids": [
+        "BLURB1:BANK:1",
+        "BLURB1:BANK2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175734,
+        "offset_hex": "0x2ae76",
+        "length": 30,
+        "sha256": "b8efd27ceec63ba5573a617871292209bc9ea8a24610b4528ecfd51f305f2ec7"
+      },
+      "sprite": "sprites/city-improvements/bank.png"
+    },
+    {
+      "id": 11,
+      "name": "Cathedral",
+      "kind": "building",
+      "cost_factor": 16,
+      "human_shield_cost": 160,
+      "maintenance_gold_raw": 3,
+      "prerequisite_raw": 29,
+      "requires_technology_id": 29,
+      "text_entry_ids": [
+        "BLURB1:CATHEDRAL:1",
+        "BLURB1:CATHEDRAL2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175764,
+        "offset_hex": "0x2ae94",
+        "length": 30,
+        "sha256": "cd98eb7279d2d09325829ea95efb40da1bb13029f4af3ebd8b1bf82b1920e765"
+      },
+      "sprite": "sprites/city-improvements/cathedral.png"
+    },
+    {
+      "id": 12,
+      "name": "University",
+      "kind": "building",
+      "cost_factor": 16,
+      "human_shield_cost": 160,
+      "maintenance_gold_raw": 3,
+      "prerequisite_raw": 13,
+      "requires_technology_id": 13,
+      "text_entry_ids": [
+        "BLURB1:UNIVERSITY:1",
+        "BLURB1:UNIVERSITY2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175794,
+        "offset_hex": "0x2aeb2",
+        "length": 30,
+        "sha256": "a351fc3e6bd803d5f56cca98a37826d5b9ab3ea2ee99c977d0e74d4f02d9864c"
+      },
+      "sprite": "sprites/city-improvements/university.png"
+    },
+    {
+      "id": 13,
+      "name": "Mass Transit",
+      "kind": "building",
+      "cost_factor": 16,
+      "human_shield_cost": 160,
+      "maintenance_gold_raw": 4,
+      "prerequisite_raw": 41,
+      "requires_technology_id": 41,
+      "text_entry_ids": [
+        "BLURB1:MASS TRANSIT:1",
+        "BLURB1:MASS TRANSIT2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175824,
+        "offset_hex": "0x2aed0",
+        "length": 30,
+        "sha256": "ebc48c1c655d7a09d22a51bfb0f0b24ea8e358ad71907fde1405bf3781f1ef42"
+      },
+      "sprite": "sprites/city-improvements/masstransit.png"
+    },
+    {
+      "id": 14,
+      "name": "Colosseum",
+      "kind": "building",
+      "cost_factor": 10,
+      "human_shield_cost": 100,
+      "maintenance_gold_raw": 4,
+      "prerequisite_raw": 45,
+      "requires_technology_id": 45,
+      "text_entry_ids": [
+        "BLURB1:COLOSSEUM:1",
+        "BLURB1:COLOSSEUM2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175854,
+        "offset_hex": "0x2aeee",
+        "length": 30,
+        "sha256": "e85ae9c25a712d1588d63ffda8f608115e7af7598c849f36644bd694e04d2f17"
+      },
+      "sprite": "sprites/city-improvements/colosseum.png"
+    },
+    {
+      "id": 15,
+      "name": "Factory",
+      "kind": "building",
+      "cost_factor": 20,
+      "human_shield_cost": 200,
+      "maintenance_gold_raw": 4,
+      "prerequisite_raw": 35,
+      "requires_technology_id": 35,
+      "text_entry_ids": [
+        "BLURB1:FACTORY:1",
+        "BLURB1:FACTORY2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175884,
+        "offset_hex": "0x2af0c",
+        "length": 30,
+        "sha256": "aac847a13b55f5b8e52da3c68eb899ac2f4e7fe7d5f71e32134fba5fc333852f"
+      },
+      "sprite": "sprites/city-improvements/factory.png"
+    },
+    {
+      "id": 16,
+      "name": "Mfg. Plant",
+      "kind": "building",
+      "cost_factor": 32,
+      "human_shield_cost": 320,
+      "maintenance_gold_raw": 6,
+      "prerequisite_raw": 63,
+      "requires_technology_id": 63,
+      "text_entry_ids": [
+        "BLURB1:MFG. PLANT:1",
+        "BLURB1:MFG. PLANT2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175914,
+        "offset_hex": "0x2af2a",
+        "length": 30,
+        "sha256": "d5a3192798ab7e6f28245528661ffd4b1c6b36fe91190a38d55b5a6628aa6b97"
+      },
+      "sprite": "sprites/city-improvements/manufacturingplant.png"
+    },
+    {
+      "id": 17,
+      "name": "SDI Defense",
+      "kind": "building",
+      "cost_factor": 20,
+      "human_shield_cost": 200,
+      "maintenance_gold_raw": 4,
+      "prerequisite_raw": 57,
+      "requires_technology_id": 57,
+      "text_entry_ids": [
+        "BLURB1:SDI DEFENSE:1",
+        "BLURB1:SDI DEFENSE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175944,
+        "offset_hex": "0x2af48",
+        "length": 30,
+        "sha256": "fab7f9238b483a5c36f7dc8151f805b41f02c14073ccf72e8a2f88c5b1b4b420"
+      },
+      "sprite": "sprites/city-improvements/sdidefence.png"
+    },
+    {
+      "id": 18,
+      "name": "Recycling Cntr.",
+      "kind": "building",
+      "cost_factor": 20,
+      "human_shield_cost": 200,
+      "maintenance_gold_raw": 2,
+      "prerequisite_raw": 61,
+      "requires_technology_id": 61,
+      "text_entry_ids": [
+        "BLURB1:RECYCLING CNTR.:1",
+        "BLURB1:RECYCLING CNTR.2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 175974,
+        "offset_hex": "0x2af66",
+        "length": 30,
+        "sha256": "14b71f220858cc1053d1d865ee0bc317d7c10b394e5a9ab021f5b0b6a98fa69e"
+      },
+      "sprite": "sprites/city-improvements/recyclingcenter.png"
+    },
+    {
+      "id": 19,
+      "name": "Power Plant",
+      "kind": "building",
+      "cost_factor": 16,
+      "human_shield_cost": 160,
+      "maintenance_gold_raw": 4,
+      "prerequisite_raw": 55,
+      "requires_technology_id": 55,
+      "text_entry_ids": [
+        "BLURB1:POWER PLANT:1",
+        "BLURB1:POWER PLANT2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176004,
+        "offset_hex": "0x2af84",
+        "length": 30,
+        "sha256": "3e839f39f69df14433df6eb6dbec7b1ceafa2d33598cbd5595e3f720384e5007"
+      },
+      "sprite": "sprites/city-improvements/powerplant.png"
+    },
+    {
+      "id": 20,
+      "name": "Hydro Plant",
+      "kind": "building",
+      "cost_factor": 24,
+      "human_shield_cost": 240,
+      "maintenance_gold_raw": 4,
+      "prerequisite_raw": 15,
+      "requires_technology_id": 15,
+      "text_entry_ids": [
+        "BLURB1:HYDRO PLANT:1",
+        "BLURB1:HYDRO PLANT2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176034,
+        "offset_hex": "0x2afa2",
+        "length": 30,
+        "sha256": "c0598f821fffa79f2e9f13c4e213b7a83c219e1cc50ba3beed280b1ecea69aef"
+      },
+      "sprite": "sprites/city-improvements/hydroplant.png"
+    },
+    {
+      "id": 21,
+      "name": "Nuclear Plant",
+      "kind": "building",
+      "cost_factor": 16,
+      "human_shield_cost": 160,
+      "maintenance_gold_raw": 2,
+      "prerequisite_raw": 50,
+      "requires_technology_id": 50,
+      "text_entry_ids": [
+        "BLURB1:NUCLEAR PLANT:1",
+        "BLURB1:NUCLEAR PLANT2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176064,
+        "offset_hex": "0x2afc0",
+        "length": 30,
+        "sha256": "bf0af63f4ab0f79b404b4939b405dd21fd02a1c3b175ed4180b87c714c796560"
+      },
+      "sprite": "sprites/city-improvements/nuclearplant.png"
+    },
+    {
+      "id": 22,
+      "name": "SS Structural",
+      "kind": "spaceship_part",
+      "cost_factor": 8,
+      "human_shield_cost": 80,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 40,
+      "requires_technology_id": 40,
+      "text_entry_ids": [
+        "BLURB1:SS STRUCTURAL:1",
+        "BLURB1:SS STRUCTURAL2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176094,
+        "offset_hex": "0x2afde",
+        "length": 30,
+        "sha256": "74cb323cb04cd2a3a9ce9daf7ad02a2151630c63119bba58f2fae396491bc339"
+      }
+    },
+    {
+      "id": 23,
+      "name": "SS Component",
+      "kind": "spaceship_part",
+      "cost_factor": 16,
+      "human_shield_cost": 160,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 60,
+      "requires_technology_id": 60,
+      "text_entry_ids": [
+        "BLURB1:SS COMPONENT:1",
+        "BLURB1:SS COMPONENT2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176124,
+        "offset_hex": "0x2affc",
+        "length": 30,
+        "sha256": "d5ee162294608c3835cd290568906b183093488457c46b37cec962344da8ce73"
+      }
+    },
+    {
+      "id": 24,
+      "name": "SS Module",
+      "kind": "spaceship_part",
+      "cost_factor": 32,
+      "human_shield_cost": 320,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 63,
+      "requires_technology_id": 63,
+      "text_entry_ids": [
+        "BLURB1:SS MODULE:1",
+        "BLURB1:SS MODULE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176154,
+        "offset_hex": "0x2b01a",
+        "length": 30,
+        "sha256": "6c1fcc89c0d8c77a8c8c110e02ea6a62abcd289cebd106bfca3f016a6d42549e"
+      }
+    },
+    {
+      "id": 25,
+      "name": "Pyramids",
+      "kind": "wonder",
+      "cost_factor": 30,
+      "human_shield_cost": 300,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 16,
+      "requires_technology_id": 16,
+      "text_entry_ids": [
+        "BLURB1:PYRAMIDS:1",
+        "BLURB1:PYRAMIDS2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176184,
+        "offset_hex": "0x2b038",
+        "length": 30,
+        "sha256": "75820aef6cf0fddbdca17750d1ef11c3fff0c92d2c8432d6c76870a5bae2210c"
+      },
+      "wonder_id": 1,
+      "expires_technology_raw": 43,
+      "expires_when_any_civilization_knows_technology_id": 43,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176816,
+        "offset_hex": "0x2b2b0",
+        "length": 2,
+        "sha256": "206014a4266c2082b9433011fb2991059f972d570a8b3c976e5b2b8dfcfbfc8d"
+      },
+      "sprite": "sprites/wonders/pyramids.png"
+    },
+    {
+      "id": 26,
+      "name": "Hanging Gardens",
+      "kind": "wonder",
+      "cost_factor": 30,
+      "human_shield_cost": 300,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 42,
+      "requires_technology_id": 42,
+      "text_entry_ids": [
+        "BLURB1:HANGING GARDENS:1",
+        "BLURB1:HANGING GARDENS2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176214,
+        "offset_hex": "0x2b056",
+        "length": 30,
+        "sha256": "8ca552ebcea8ff517f7b50b1dd78c0610a83c63e690a7f62af064dc1b208fa04"
+      },
+      "wonder_id": 2,
+      "expires_technology_raw": 20,
+      "expires_when_any_civilization_knows_technology_id": 20,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176818,
+        "offset_hex": "0x2b2b2",
+        "length": 2,
+        "sha256": "5aeca385d8b781825b07bbec7c858b7170426c88088935850bc13dd6402368a5"
+      },
+      "sprite": "sprites/wonders/hanginggardens.png"
+    },
+    {
+      "id": 27,
+      "name": "Colossus",
+      "kind": "wonder",
+      "cost_factor": 20,
+      "human_shield_cost": 200,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 17,
+      "requires_technology_id": 17,
+      "text_entry_ids": [
+        "BLURB1:COLOSSUS:1",
+        "BLURB1:COLOSSUS2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176244,
+        "offset_hex": "0x2b074",
+        "length": 30,
+        "sha256": "3834413ddb4074f3b25040652f54e35c43aad72f898bbc4938845dfdba05d1a2"
+      },
+      "wonder_id": 3,
+      "expires_technology_raw": 54,
+      "expires_when_any_civilization_knows_technology_id": 54,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176820,
+        "offset_hex": "0x2b2b4",
+        "length": 2,
+        "sha256": "aa4fb8a61cab7db73f42671f2bb987a7291a436929b3d5f17ffe05f96be13371"
+      },
+      "sprite": "sprites/wonders/colossus.png"
+    },
+    {
+      "id": 28,
+      "name": "Lighthouse",
+      "kind": "wonder",
+      "cost_factor": 20,
+      "human_shield_cost": 200,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 7,
+      "requires_technology_id": 7,
+      "text_entry_ids": [
+        "BLURB1:LIGHTHOUSE:1",
+        "BLURB1:LIGHTHOUSE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176274,
+        "offset_hex": "0x2b092",
+        "length": 30,
+        "sha256": "d03f7017adb3314f130bb42b7d01b9169a56e6f06806a194aa7174b2ae1bf241"
+      },
+      "wonder_id": 4,
+      "expires_technology_raw": 14,
+      "expires_when_any_civilization_knows_technology_id": 14,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176822,
+        "offset_hex": "0x2b2b6",
+        "length": 2,
+        "sha256": "7a2a7c0a81d1bd595dff09b918f8ecb5b5e8493654a4f83496956ed8eb017674"
+      },
+      "sprite": "sprites/wonders/lighthouse.png"
+    },
+    {
+      "id": 29,
+      "name": "Great Library",
+      "kind": "wonder",
+      "cost_factor": 30,
+      "human_shield_cost": 300,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 30,
+      "requires_technology_id": 30,
+      "text_entry_ids": [
+        "BLURB1:GREAT LIBRARY:1",
+        "BLURB1:GREAT LIBRARY2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176304,
+        "offset_hex": "0x2b0b0",
+        "length": 30,
+        "sha256": "8274bb462c8b88a230c09b14032bb25d8a24256917c7c7c57380a1fc873f201c"
+      },
+      "wonder_id": 5,
+      "expires_technology_raw": 13,
+      "expires_when_any_civilization_knows_technology_id": 13,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176824,
+        "offset_hex": "0x2b2b8",
+        "length": 2,
+        "sha256": "f566cc6fccc657365c0197accf3a7d6f80f85209ff666ff774f4dcbc524aa842"
+      },
+      "sprite": "sprites/wonders/greatlibrary.png"
+    },
+    {
+      "id": 30,
+      "name": "Oracle",
+      "kind": "wonder",
+      "cost_factor": 30,
+      "human_shield_cost": 300,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 26,
+      "requires_technology_id": 26,
+      "text_entry_ids": [
+        "BLURB1:ORACLE:1",
+        "BLURB1:ORACLE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176334,
+        "offset_hex": "0x2b0ce",
+        "length": 30,
+        "sha256": "f22640ce9663936150a2c59be756d6554494b1ae01ea570f9e33df7c24ca6aae"
+      },
+      "wonder_id": 6,
+      "expires_technology_raw": 29,
+      "expires_when_any_civilization_knows_technology_id": 29,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176826,
+        "offset_hex": "0x2b2ba",
+        "length": 2,
+        "sha256": "8cc323c2ed85f50d997d4fbe79a637419c1597fcf9b85df170b5b4b033c6af00"
+      },
+      "sprite": "sprites/wonders/oracle.png"
+    },
+    {
+      "id": 31,
+      "name": "Great Wall",
+      "kind": "wonder",
+      "cost_factor": 30,
+      "human_shield_cost": 300,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 16,
+      "requires_technology_id": 16,
+      "text_entry_ids": [
+        "BLURB1:GREAT WALL:1",
+        "BLURB1:GREAT WALL2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176364,
+        "offset_hex": "0x2b0ec",
+        "length": 30,
+        "sha256": "2f36efca65e5d68c0170c10fcd3c42f3f3f50abbec20835a6b845ff7c026e05d"
+      },
+      "wonder_id": 7,
+      "expires_technology_raw": 34,
+      "expires_when_any_civilization_knows_technology_id": 34,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176828,
+        "offset_hex": "0x2b2bc",
+        "length": 2,
+        "sha256": "37aa3970b6801c9d286464f7d86e50bf41c88e54c7b4d08f3ff61935b3f59c3c"
+      },
+      "sprite": "sprites/wonders/greatwall.png"
+    },
+    {
+      "id": 32,
+      "name": "Magellan's Expedition",
+      "kind": "wonder",
+      "cost_factor": 40,
+      "human_shield_cost": 400,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 8,
+      "requires_technology_id": 8,
+      "text_entry_ids": [
+        "BLURB1:MAGELLAN'S EXPEDITION:1",
+        "BLURB1:MAGELLAN'S EXPEDITION2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176394,
+        "offset_hex": "0x2b10a",
+        "length": 30,
+        "sha256": "2caf04d4fff6310aefcaecbb7b7074e8a0cd33224f607ed2644663181e9fae03"
+      },
+      "wonder_id": 8,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176830,
+        "offset_hex": "0x2b2be",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/magellansexpedition.png"
+    },
+    {
+      "id": 33,
+      "name": "Michelangelo's Chapel",
+      "kind": "wonder",
+      "cost_factor": 30,
+      "human_shield_cost": 300,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 29,
+      "requires_technology_id": 29,
+      "text_entry_ids": [
+        "BLURB1:MICHELANGELO'S CHAPEL:1",
+        "BLURB1:MICHELANGELO'S CHAPEL2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176424,
+        "offset_hex": "0x2b128",
+        "length": 30,
+        "sha256": "265c7d96dea653fb1fff3c05a5fdf435c18103cdf87e7f2109db49054b602d8e"
+      },
+      "wonder_id": 9,
+      "expires_technology_raw": 43,
+      "expires_when_any_civilization_knows_technology_id": 43,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176832,
+        "offset_hex": "0x2b2c0",
+        "length": 2,
+        "sha256": "206014a4266c2082b9433011fb2991059f972d570a8b3c976e5b2b8dfcfbfc8d"
+      },
+      "sprite": "sprites/wonders/michelangeloschapel.png"
+    },
+    {
+      "id": 34,
+      "name": "Copernicus' Observatory",
+      "kind": "wonder",
+      "cost_factor": 30,
+      "human_shield_cost": 300,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 6,
+      "requires_technology_id": 6,
+      "text_entry_ids": [
+        "BLURB1:COPERNICUS' OBSERVATORY:1",
+        "BLURB1:COPERNICUS' OBSERVATORY2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176454,
+        "offset_hex": "0x2b146",
+        "length": 30,
+        "sha256": "22681b0ee65d4365758b4fe2a424accdd1e9fbff29f3a042ae9fec6505dd24fa"
+      },
+      "wonder_id": 10,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176834,
+        "offset_hex": "0x2b2c2",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/copernicusobservatory.png"
+    },
+    {
+      "id": 35,
+      "name": "Shakespeare's Theatre",
+      "kind": "wonder",
+      "cost_factor": 40,
+      "human_shield_cost": 400,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 10,
+      "requires_technology_id": 10,
+      "text_entry_ids": [
+        "BLURB1:SHAKESPEARE'S THEATRE:1",
+        "BLURB1:SHAKESPEARE'S THEATRE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176484,
+        "offset_hex": "0x2b164",
+        "length": 30,
+        "sha256": "47a0330e70de271dbaf7a10247da0ad1bdb5e12cba9ac8bf2af7f51a9acfa03f"
+      },
+      "wonder_id": 11,
+      "expires_technology_raw": 15,
+      "expires_when_any_civilization_knows_technology_id": 15,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176836,
+        "offset_hex": "0x2b2c4",
+        "length": 2,
+        "sha256": "46e04d129d7b45d054469ce34e24069a1426b3e34f1b68a3d1bff1e070aee192"
+      },
+      "sprite": "sprites/wonders/shakespearestheatre.png"
+    },
+    {
+      "id": 36,
+      "name": "Isaac Newton's College",
+      "kind": "wonder",
+      "cost_factor": 40,
+      "human_shield_cost": 400,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 51,
+      "requires_technology_id": 51,
+      "text_entry_ids": [
+        "BLURB1:ISAAC NEWTON'S COLLEGE:1",
+        "BLURB1:ISAAC NEWTON'S COLLEGE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176514,
+        "offset_hex": "0x2b182",
+        "length": 30,
+        "sha256": "ef1b4bbc0e027bcd75d8c17da2f6c502852c6cc1e2e4dd0e44b28aac0d8e048b"
+      },
+      "wonder_id": 12,
+      "expires_technology_raw": 27,
+      "expires_when_any_civilization_knows_technology_id": 27,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176838,
+        "offset_hex": "0x2b2c6",
+        "length": 2,
+        "sha256": "3a898eecdae167231275338e9a79153cbe53f7bf99943eeb72ee64e57bb58699"
+      },
+      "sprite": "sprites/wonders/isaacnewtonscollege.png"
+    },
+    {
+      "id": 37,
+      "name": "J.S.Bach's Cathedral",
+      "kind": "wonder",
+      "cost_factor": 40,
+      "human_shield_cost": 400,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 29,
+      "requires_technology_id": 29,
+      "text_entry_ids": [
+        "BLURB1:J.S.BACH'S CATHEDRAL:1",
+        "BLURB1:J.S.BACH'S CATHEDRAL2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176544,
+        "offset_hex": "0x2b1a0",
+        "length": 30,
+        "sha256": "59d1a06416d057aea5e3b87b9b84e646a2a7c0b4cdcf3ed9b1c8a7659c828f3f"
+      },
+      "wonder_id": 13,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176840,
+        "offset_hex": "0x2b2c8",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/jsbachscathedral.png"
+    },
+    {
+      "id": 38,
+      "name": "Darwin's Voyage",
+      "kind": "wonder",
+      "cost_factor": 30,
+      "human_shield_cost": 300,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 49,
+      "requires_technology_id": 49,
+      "text_entry_ids": [
+        "BLURB1:DARWIN'S VOYAGE:1",
+        "BLURB1:DARWIN'S VOYAGE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176574,
+        "offset_hex": "0x2b1be",
+        "length": 30,
+        "sha256": "b8aaea8c1af5ca6f68aa38db3115e5d8d24cdde91e1808b2d8f50203e5498502"
+      },
+      "wonder_id": 14,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176842,
+        "offset_hex": "0x2b2ca",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/darwinsvoyage.png"
+    },
+    {
+      "id": 39,
+      "name": "Hoover Dam",
+      "kind": "wonder",
+      "cost_factor": 60,
+      "human_shield_cost": 600,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 15,
+      "requires_technology_id": 15,
+      "text_entry_ids": [
+        "BLURB1:HOOVER DAM:1",
+        "BLURB1:HOOVER DAM2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176604,
+        "offset_hex": "0x2b1dc",
+        "length": 30,
+        "sha256": "24c064a1dd5093387d2490abca4284908b90008db7254700eb8e7b1841d688a2"
+      },
+      "wonder_id": 15,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176844,
+        "offset_hex": "0x2b2cc",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/hooverdam.png"
+    },
+    {
+      "id": 40,
+      "name": "Women's Suffrage",
+      "kind": "wonder",
+      "cost_factor": 60,
+      "human_shield_cost": 600,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 35,
+      "requires_technology_id": 35,
+      "text_entry_ids": [
+        "BLURB1:WOMEN'S SUFFRAGE:1",
+        "BLURB1:WOMEN'S SUFFRAGE2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176634,
+        "offset_hex": "0x2b1fa",
+        "length": 30,
+        "sha256": "2c92f9ecb8f8308d018779f6edbf8b2b84137593d47a5640aa60466deefeffb9"
+      },
+      "wonder_id": 16,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176846,
+        "offset_hex": "0x2b2ce",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/womenssuffrage.png"
+    },
+    {
+      "id": 41,
+      "name": "Manhattan Project",
+      "kind": "wonder",
+      "cost_factor": 60,
+      "human_shield_cost": 600,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 27,
+      "requires_technology_id": 27,
+      "text_entry_ids": [
+        "BLURB1:MANHATTAN PROJECT:1",
+        "BLURB1:MANHATTAN PROJECT2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176664,
+        "offset_hex": "0x2b218",
+        "length": 30,
+        "sha256": "abc832e0be72ec57bb07a1d839f6739266715887643e449c93a439b7e423f7e5"
+      },
+      "wonder_id": 17,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176848,
+        "offset_hex": "0x2b2d0",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/manhattanproject.png"
+    },
+    {
+      "id": 42,
+      "name": "United Nations",
+      "kind": "wonder",
+      "cost_factor": 60,
+      "human_shield_cost": 600,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 43,
+      "requires_technology_id": 43,
+      "text_entry_ids": [
+        "BLURB1:UNITED NATIONS:1",
+        "BLURB1:UNITED NATIONS2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176694,
+        "offset_hex": "0x2b236",
+        "length": 30,
+        "sha256": "6690a725294e17fc7bdb967b15795ab1c1286c12a23603b9bedeb45658942902"
+      },
+      "wonder_id": 18,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176850,
+        "offset_hex": "0x2b2d2",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/unitednations.png"
+    },
+    {
+      "id": 43,
+      "name": "Apollo Program",
+      "kind": "wonder",
+      "cost_factor": 60,
+      "human_shield_cost": 600,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 40,
+      "requires_technology_id": 40,
+      "text_entry_ids": [
+        "BLURB1:APOLLO PROGRAM:1",
+        "BLURB1:APOLLO PROGRAM2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176724,
+        "offset_hex": "0x2b254",
+        "length": 30,
+        "sha256": "ae229d04befabd52fb5399437103644d0b609f4e8efe828be53d9f3121f09c66"
+      },
+      "wonder_id": 19,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176852,
+        "offset_hex": "0x2b2d4",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/apolloprogram.png"
+    },
+    {
+      "id": 44,
+      "name": "SETI Program",
+      "kind": "wonder",
+      "cost_factor": 60,
+      "human_shield_cost": 600,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 21,
+      "requires_technology_id": 21,
+      "text_entry_ids": [
+        "BLURB1:SETI PROGRAM:1",
+        "BLURB1:SETI PROGRAM2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176754,
+        "offset_hex": "0x2b272",
+        "length": 30,
+        "sha256": "39b5c11a797b8f0a39da24c139c09bdcbe06b7069490ef6ac2618de3d851bf76"
+      },
+      "wonder_id": 20,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176854,
+        "offset_hex": "0x2b2d6",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/setiprogram.png"
+    },
+    {
+      "id": 45,
+      "name": "Cure for Cancer",
+      "kind": "wonder",
+      "cost_factor": 60,
+      "human_shield_cost": 600,
+      "maintenance_gold_raw": 0,
+      "prerequisite_raw": 59,
+      "requires_technology_id": 59,
+      "text_entry_ids": [
+        "BLURB1:CURE FOR CANCER:1",
+        "BLURB1:CURE FOR CANCER2:1"
+      ],
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176784,
+        "offset_hex": "0x2b290",
+        "length": 30,
+        "sha256": "308444f5e5e91be8377628a9575132599614b010af8081466e1dde4d12caf548"
+      },
+      "wonder_id": 21,
+      "expires_technology_raw": 127,
+      "expires_when_any_civilization_knows_technology_id": null,
+      "expiration_source": {
+        "address_space": "unpacked_load_module",
+        "offset": 176856,
+        "offset_hex": "0x2b2d8",
+        "length": 2,
+        "sha256": "9f3a060c00e96dbd2bf5cb77506048f22667fb11cd4d5e3c20993685fc805646"
+      },
+      "sprite": "sprites/wonders/cureforcancer.png"
+    }
+  ]
+}

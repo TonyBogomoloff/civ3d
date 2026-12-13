@@ -1,0 +1,1464 @@
+{
+  "source_file": "BLURB1.TXT",
+  "sha256": "009659e517a9e79ce4c24f3a7d241d2036fc8717e96206851a0f9031a62b9ea1",
+  "bytes": 30036,
+  "encoding": "cp437",
+  "entries": [
+    {
+      "id": "BLURB1:PALACE:1",
+      "key": "PALACE",
+      "occurrence": 1,
+      "header_offset": 530,
+      "body_offset": 539,
+      "body_end": 1208,
+      "raw_body": "When people began concentrating in cities, their governments became more\r\nstructured and formalized as well. At an early stage, the ruler of the city\r\nestablished headquarters buildings where the business of running the city was\r\nconducted: citizens were interviewed, edicts were issued, taxes were collected\r\nand stored, and diplomacy was carried on. In many cases, these seats of\r\ngovernmental power also served as the living quarters of the ruler. In cities\r\nthat were sufficiently wealthy, these headquarters often became PALACES,\r\nimmense and imposing structures that were a source of civic pride, and which\r\nreinforced the aura of power attached to the ruler.\r\n\r\n",
+      "template": "When people began concentrating in cities, their governments became more structured and formalized as well. At an early stage, the ruler of the city established headquarters buildings where the business of running the city was conducted: citizens were interviewed, edicts were issued, taxes were collected and stored, and diplomacy was carried on. In many cases, these seats of governmental power also served as the living quarters of the ruler. In cities that were sufficiently wealthy, these headquarters often became PALACES, immense and imposing structures that were a source of civic pride, and which reinforced the aura of power attached to the ruler.",
+      "display_text": "When people began concentrating in cities, their governments became more structured and formalized as well. At an early stage, the ruler of the city established headquarters buildings where the business of running the city was conducted: citizens were interviewed, edicts were issued, taxes were collected and stored, and diplomacy was carried on. In many cases, these seats of governmental power also served as the living quarters of the ruler. In cities that were sufficiently wealthy, these headquarters often became PALACES, immense and imposing structures that were a source of civic pride, and which reinforced the aura of power attached to the ruler.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:PALACE2:1",
+      "key": "PALACE2",
+      "occurrence": 1,
+      "header_offset": 1208,
+      "body_offset": 1218,
+      "body_end": 1342,
+      "raw_body": "A center of administration and governmental power. The further cities are from\r\na PALACE, the more corruption is likely.\r\n\r\n",
+      "template": "A center of administration and governmental power. The further cities are from a PALACE, the more corruption is likely.",
+      "display_text": "A center of administration and governmental power. The further cities are from a PALACE, the more corruption is likely.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:BARRACKS:1",
+      "key": "BARRACKS",
+      "occurrence": 1,
+      "header_offset": 1342,
+      "body_offset": 1353,
+      "body_end": 2024,
+      "raw_body": "Warfare has been a recurring phenomenon in the history of civilization and\r\ncontinues to plague the world today. Those unprepared for war, either\r\nphilosophically, materially, or technologically, soon fall out of the parade.\r\nThroughout history, warfare has been a prime agent of expansion. The neighbors\r\nof Rome joined the empire in most cases only after spirited hand-to-hand\r\nnegotiations with Roman legions. When warring civilizations were closely\r\nmatched in technology and material, victory normally went to the side with the\r\nbest training, organization, morale, strategy, and tactics. The fostering of\r\nthese skills and traditions took place in the BARRACKS.\r\n\r\n",
+      "template": "Warfare has been a recurring phenomenon in the history of civilization and continues to plague the world today. Those unprepared for war, either philosophically, materially, or technologically, soon fall out of the parade. Throughout history, warfare has been a prime agent of expansion. The neighbors of Rome joined the empire in most cases only after spirited hand-to-hand negotiations with Roman legions. When warring civilizations were closely matched in technology and material, victory normally went to the side with the best training, organization, morale, strategy, and tactics. The fostering of these skills and traditions took place in the BARRACKS.",
+      "display_text": "Warfare has been a recurring phenomenon in the history of civilization and continues to plague the world today. Those unprepared for war, either philosophically, materially, or technologically, soon fall out of the parade. Throughout history, warfare has been a prime agent of expansion. The neighbors of Rome joined the empire in most cases only after spirited hand-to-hand negotiations with Roman legions. When warring civilizations were closely matched in technology and material, victory normally went to the side with the best training, organization, morale, strategy, and tactics. The fostering of these skills and traditions took place in the BARRACKS.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:BARRACKS2:1",
+      "key": "BARRACKS2",
+      "occurrence": 1,
+      "header_offset": 2024,
+      "body_offset": 2036,
+      "body_end": 2179,
+      "raw_body": "New units are Veterans when produced at a city containing a BARRACKS, giving\r\nthem advantages in combat against similar, non-Veteran units.\r\n\r\n",
+      "template": "New units are Veterans when produced at a city containing a BARRACKS, giving them advantages in combat against similar, non-Veteran units.",
+      "display_text": "New units are Veterans when produced at a city containing a BARRACKS, giving them advantages in combat against similar, non-Veteran units.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:GRANARY:1",
+      "key": "GRANARY",
+      "occurrence": 1,
+      "header_offset": 2179,
+      "body_offset": 2189,
+      "body_end": 2778,
+      "raw_body": "Cities became possible only when the development of agriculture made the supply\r\nof food more abundant and dependable. However, the new cities needed a way of\r\nstabilizing the food supply; seasonal crops had to be stored for later use. The\r\nGRANARY was designed for the storage and protection of food surpluses. The new\r\nagricultural techniques and the ability to store food meant that only some of\r\nthe people had to work producing food for all. The rest could devote their time\r\nto dreaming up the alphabet, mathematics, computer games, and other important\r\nadvances of civilization.\r\n\r\n",
+      "template": "Cities became possible only when the development of agriculture made the supply of food more abundant and dependable. However, the new cities needed a way of stabilizing the food supply; seasonal crops had to be stored for later use. The GRANARY was designed for the storage and protection of food surpluses. The new agricultural techniques and the ability to store food meant that only some of the people had to work producing food for all. The rest could devote their time to dreaming up the alphabet, mathematics, computer games, and other important advances of civilization.",
+      "display_text": "Cities became possible only when the development of agriculture made the supply of food more abundant and dependable. However, the new cities needed a way of stabilizing the food supply; seasonal crops had to be stored for later use. The GRANARY was designed for the storage and protection of food surpluses. The new agricultural techniques and the ability to store food meant that only some of the people had to work producing food for all. The rest could devote their time to dreaming up the alphabet, mathematics, computer games, and other important advances of civilization.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:GRANARY2:1",
+      "key": "GRANARY2",
+      "occurrence": 1,
+      "header_offset": 2778,
+      "body_offset": 2789,
+      "body_end": 2902,
+      "raw_body": "Only 50% of food storage is used to create new population. Protects the city\r\nagainst the disaster of Famine.\r\n\r\n",
+      "template": "Only 50% of food storage is used to create new population. Protects the city against the disaster of Famine.",
+      "display_text": "Only 50% of food storage is used to create new population. Protects the city against the disaster of Famine.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:TEMPLE:1",
+      "key": "TEMPLE",
+      "occurrence": 1,
+      "header_offset": 2902,
+      "body_offset": 2911,
+      "body_end": 3474,
+      "raw_body": "In ancient times, nearly every city had a TEMPLE consecrated to its own god,\r\nas well as those dedicated to other deities. But although today TEMPLES and\r\nchurches are places of worship, to the Greeks, Romans, and others, TEMPLES\r\nwere perceived primarily as dwelling places for their respective gods and\r\ngoddesses. Here the deity was honored and revered, and here the faithful\r\nbrought gifts of food, rare metals, and spices. Having a TEMPLE in their city\r\ncomforted the people, and the wise ruler often invested in TEMPLES as soon as\r\na city began to grow.\r\n\r\n",
+      "template": "In ancient times, nearly every city had a TEMPLE consecrated to its own god, as well as those dedicated to other deities. But although today TEMPLES and churches are places of worship, to the Greeks, Romans, and others, TEMPLES were perceived primarily as dwelling places for their respective gods and goddesses. Here the deity was honored and revered, and here the faithful brought gifts of food, rare metals, and spices. Having a TEMPLE in their city comforted the people, and the wise ruler often invested in TEMPLES as soon as a city began to grow.",
+      "display_text": "In ancient times, nearly every city had a TEMPLE consecrated to its own god, as well as those dedicated to other deities. But although today TEMPLES and churches are places of worship, to the Greeks, Romans, and others, TEMPLES were perceived primarily as dwelling places for their respective gods and goddesses. Here the deity was honored and revered, and here the faithful brought gifts of food, rare metals, and spices. Having a TEMPLE in their city comforted the people, and the wise ruler often invested in TEMPLES as soon as a city began to grow.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:TEMPLE2:1",
+      "key": "TEMPLE2",
+      "occurrence": 1,
+      "header_offset": 3474,
+      "body_offset": 3484,
+      "body_end": 3618,
+      "raw_body": "Unhappy people are made content (1 if you have Ceremonial Burial,\r\n2 if Mysticism). This is doubled if you have the Oracle Wonder.\r\n\r\n",
+      "template": "Unhappy people are made content (1 if you have Ceremonial Burial, 2 if Mysticism). This is doubled if you have the Oracle Wonder.",
+      "display_text": "Unhappy people are made content (1 if you have Ceremonial Burial, 2 if Mysticism). This is doubled if you have the Oracle Wonder.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MARKETPLACE:1",
+      "key": "MARKETPLACE",
+      "occurrence": 1,
+      "header_offset": 3618,
+      "body_offset": 3632,
+      "body_end": 4244,
+      "raw_body": "As cities grew and prospered, trade between the farmers, artisans and craftsmen\r\nwho lived in the vicinity contributed to the economic health of the city. It\r\nsoon became apparent that the best means for conducting such activities was to\r\nhave a central location, or MARKETPLACE, where those persons offering goods and\r\nservices for sale, or seeking to find them, could meet. Here, among the tumult\r\nand bustle of the tents and stalls, people, wares, and livestock would all be\r\ngathered for display, trade and sale. As the MARKETPLACE grew in importance, so\r\ngrew the economic vitality of the city itself.\r\n  \r\n",
+      "template": "As cities grew and prospered, trade between the farmers, artisans and craftsmen who lived in the vicinity contributed to the economic health of the city. It soon became apparent that the best means for conducting such activities was to have a central location, or MARKETPLACE, where those persons offering goods and services for sale, or seeking to find them, could meet. Here, among the tumult and bustle of the tents and stalls, people, wares, and livestock would all be gathered for display, trade and sale. As the MARKETPLACE grew in importance, so grew the economic vitality of the city itself.",
+      "display_text": "As cities grew and prospered, trade between the farmers, artisans and craftsmen who lived in the vicinity contributed to the economic health of the city. It soon became apparent that the best means for conducting such activities was to have a central location, or MARKETPLACE, where those persons offering goods and services for sale, or seeking to find them, could meet. Here, among the tumult and bustle of the tents and stalls, people, wares, and livestock would all be gathered for display, trade and sale. As the MARKETPLACE grew in importance, so grew the economic vitality of the city itself.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MARKETPLACE2:1",
+      "key": "MARKETPLACE2",
+      "occurrence": 1,
+      "header_offset": 4244,
+      "body_offset": 4259,
+      "body_end": 4310,
+      "raw_body": "Luxuries and tax revenues are increased by 50%.\r\n\r\n",
+      "template": "Luxuries and tax revenues are increased by 50%.",
+      "display_text": "Luxuries and tax revenues are increased by 50%.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:LIBRARY:1",
+      "key": "LIBRARY",
+      "occurrence": 1,
+      "header_offset": 4310,
+      "body_offset": 4320,
+      "body_end": 4977,
+      "raw_body": "The development of WRITING meant that the accumulated knowledge of a society no\r\nlonger needed to be memorized and passed along orally. It could be written\r\ndown, stored, and consulted later. This made possible a great body of knowledge\r\nin written texts that could be transferred throughout the world. The storehouse\r\nfor the accumulated texts was called a LIBRARY, after the Latin word liber,\r\nmeaning book. The great LIBRARIES of the ancient world, especially the ones at\r\nAlexandria and Pergamum, became leading centers of science and scholarship. The\r\nlibrarians actively collected the books of the world, accelerating the spread\r\nof new knowledge.\r\n\r\n",
+      "template": "The development of WRITING meant that the accumulated knowledge of a society no longer needed to be memorized and passed along orally. It could be written down, stored, and consulted later. This made possible a great body of knowledge in written texts that could be transferred throughout the world. The storehouse for the accumulated texts was called a LIBRARY, after the Latin word liber, meaning book. The great LIBRARIES of the ancient world, especially the ones at Alexandria and Pergamum, became leading centers of science and scholarship. The librarians actively collected the books of the world, accelerating the spread of new knowledge.",
+      "display_text": "The development of WRITING meant that the accumulated knowledge of a society no longer needed to be memorized and passed along orally. It could be written down, stored, and consulted later. This made possible a great body of knowledge in written texts that could be transferred throughout the world. The storehouse for the accumulated texts was called a LIBRARY, after the Latin word liber, meaning book. The great LIBRARIES of the ancient world, especially the ones at Alexandria and Pergamum, became leading centers of science and scholarship. The librarians actively collected the books of the world, accelerating the spread of new knowledge.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:LIBRARY2:1",
+      "key": "LIBRARY2",
+      "occurrence": 1,
+      "header_offset": 4977,
+      "body_offset": 4988,
+      "body_end": 5030,
+      "raw_body": "Knowledge production increased by 50%.\r\n\r\n",
+      "template": "Knowledge production increased by 50%.",
+      "display_text": "Knowledge production increased by 50%.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:COURTHOUSE:1",
+      "key": "COURTHOUSE",
+      "occurrence": 1,
+      "header_offset": 5030,
+      "body_offset": 5043,
+      "body_end": 5680,
+      "raw_body": "As kingdoms and empires grew, it became increasingly difficult for the ruler to\r\nmaintain control over the more distant segments of the realm. To insure that\r\nthe far-flung cities of the empire contributed their expected share to the\r\ncoffers, local magistrates and courts were established. In the COURTHOUSE the\r\nruler's representatives listened to the grievances of the people and meted out\r\njustice. Here the laws that governed social interaction were defined and\r\nenforced. The COURTHOUSE reduced crime, and thereby kept the local population\r\nproductive and content. Unhappy and unproductive citizens were not willing\r\ntaxpayers.\r\n\r\n",
+      "template": "As kingdoms and empires grew, it became increasingly difficult for the ruler to maintain control over the more distant segments of the realm. To insure that the far-flung cities of the empire contributed their expected share to the coffers, local magistrates and courts were established. In the COURTHOUSE the ruler's representatives listened to the grievances of the people and meted out justice. Here the laws that governed social interaction were defined and enforced. The COURTHOUSE reduced crime, and thereby kept the local population productive and content. Unhappy and unproductive citizens were not willing taxpayers.",
+      "display_text": "As kingdoms and empires grew, it became increasingly difficult for the ruler to maintain control over the more distant segments of the realm. To insure that the far-flung cities of the empire contributed their expected share to the coffers, local magistrates and courts were established. In the COURTHOUSE the ruler's representatives listened to the grievances of the people and meted out justice. Here the laws that governed social interaction were defined and enforced. The COURTHOUSE reduced crime, and thereby kept the local population productive and content. Unhappy and unproductive citizens were not willing taxpayers.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:COURTHOUSE2:1",
+      "key": "COURTHOUSE2",
+      "occurrence": 1,
+      "header_offset": 5680,
+      "body_offset": 5694,
+      "body_end": 5732,
+      "raw_body": "Reduces corruption in city by 50%.\r\n\r\n",
+      "template": "Reduces corruption in city by 50%.",
+      "display_text": "Reduces corruption in city by 50%.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:CITY WALLS:1",
+      "key": "CITY WALLS",
+      "occurrence": 1,
+      "header_offset": 5732,
+      "body_offset": 5745,
+      "body_end": 6293,
+      "raw_body": "Before the development, of large publicly-financed, centralized governments\r\ncapable of supporting strong national armies, cities were normally left to their\r\nown devices for protection. As a result, many civilizations constructed WALLS\r\naround their cities to protect against invaders from other regions,\r\nor from bandits and pirates. CITY WALLS represented a major investment of\r\nresources and required many years to complete. But these WALLS transformed\r\nthe city into a fortress, capable of withstanding all but the most\r\ndetermined attack.\r\n\r\n",
+      "template": "Before the development, of large publicly-financed, centralized governments capable of supporting strong national armies, cities were normally left to their own devices for protection. As a result, many civilizations constructed WALLS around their cities to protect against invaders from other regions, or from bandits and pirates. CITY WALLS represented a major investment of resources and required many years to complete. But these WALLS transformed the city into a fortress, capable of withstanding all but the most determined attack.",
+      "display_text": "Before the development, of large publicly-financed, centralized governments capable of supporting strong national armies, cities were normally left to their own devices for protection. As a result, many civilizations constructed WALLS around their cities to protect against invaders from other regions, or from bandits and pirates. CITY WALLS represented a major investment of resources and required many years to complete. But these WALLS transformed the city into a fortress, capable of withstanding all but the most determined attack.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:CITY WALLS2:1",
+      "key": "CITY WALLS2",
+      "occurrence": 1,
+      "header_offset": 6293,
+      "body_offset": 6307,
+      "body_end": 6367,
+      "raw_body": "Defense bonus = +200%; no population loss when attacked.\r\n\r\n",
+      "template": "Defense bonus = +200%; no population loss when attacked.",
+      "display_text": "Defense bonus = +200%; no population loss when attacked.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:AQUEDUCT:1",
+      "key": "AQUEDUCT",
+      "occurrence": 1,
+      "header_offset": 6367,
+      "body_offset": 6378,
+      "body_end": 6969,
+      "raw_body": "A major obstacle to growth in early cities was the scarcity of water. The\r\nanswer to this problem in many cases was an AQUEDUCT: a large, elevated stone\r\n\"canal\" that brought water from nearby hills directly into the city. This\r\nassured a convenient and dependable supply of fresh water to the city.\r\nAQUEDUCTS allowed cities to grow to unprecedented size, while at the same time\r\nthey reduced the incidence of water-borne disease. Not only were larger cities\r\nnow possible, but cities could be placed in otherwise inhospitable places, such\r\nas Los Angeles, which is located in a desert.\r\n\r\n",
+      "template": "A major obstacle to growth in early cities was the scarcity of water. The answer to this problem in many cases was an AQUEDUCT: a large, elevated stone \"canal\" that brought water from nearby hills directly into the city. This assured a convenient and dependable supply of fresh water to the city. AQUEDUCTS allowed cities to grow to unprecedented size, while at the same time they reduced the incidence of water-borne disease. Not only were larger cities now possible, but cities could be placed in otherwise inhospitable places, such as Los Angeles, which is located in a desert.",
+      "display_text": "A major obstacle to growth in early cities was the scarcity of water. The answer to this problem in many cases was an AQUEDUCT: a large, elevated stone \"canal\" that brought water from nearby hills directly into the city. This assured a convenient and dependable supply of fresh water to the city. AQUEDUCTS allowed cities to grow to unprecedented size, while at the same time they reduced the incidence of water-borne disease. Not only were larger cities now possible, but cities could be placed in otherwise inhospitable places, such as Los Angeles, which is located in a desert.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:AQUEDUCT2:1",
+      "key": "AQUEDUCT2",
+      "occurrence": 1,
+      "header_offset": 6969,
+      "body_offset": 6981,
+      "body_end": 7045,
+      "raw_body": "A city without an AQUEDUCT may not grow beyond a size of 10.\r\n\r\n",
+      "template": "A city without an AQUEDUCT may not grow beyond a size of 10.",
+      "display_text": "A city without an AQUEDUCT may not grow beyond a size of 10.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:BANK:1",
+      "key": "BANK",
+      "occurrence": 1,
+      "header_offset": 7045,
+      "body_offset": 7052,
+      "body_end": 7469,
+      "raw_body": "A highly developed banking system is one of the hallmarks of an advanced\r\ncivilization. BANKS lend money to individuals or groups of individuals,\r\nproviding capital for industrial and real estate development. BANKS contribute\r\nto the economic growth of a city or region by stimulating the development of\r\nproduction facilities. In addition, individuals can invest their own surplus\r\nmoney and earn interest on it.\r\n\r\n",
+      "template": "A highly developed banking system is one of the hallmarks of an advanced civilization. BANKS lend money to individuals or groups of individuals, providing capital for industrial and real estate development. BANKS contribute to the economic growth of a city or region by stimulating the development of production facilities. In addition, individuals can invest their own surplus money and earn interest on it.",
+      "display_text": "A highly developed banking system is one of the hallmarks of an advanced civilization. BANKS lend money to individuals or groups of individuals, providing capital for industrial and real estate development. BANKS contribute to the economic growth of a city or region by stimulating the development of production facilities. In addition, individuals can invest their own surplus money and earn interest on it.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:BANK2:1",
+      "key": "BANK2",
+      "occurrence": 1,
+      "header_offset": 7469,
+      "body_offset": 7477,
+      "body_end": 7523,
+      "raw_body": "Luxuries and tax revenue increased by 50%.\r\n\r\n",
+      "template": "Luxuries and tax revenue increased by 50%.",
+      "display_text": "Luxuries and tax revenue increased by 50%.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:CATHEDRAL:1",
+      "key": "CATHEDRAL",
+      "occurrence": 1,
+      "header_offset": 7523,
+      "body_offset": 7535,
+      "body_end": 8129,
+      "raw_body": "Through the Dark Ages that followed the fall of the Roman Empire in Europe,\r\na major influence in the revival of civilization was the Christian Church.\r\nElsewhere, other great religions were also expanding their influence. In\r\nrecognition of the importance of religion in local affairs, the largest\r\nEuropean towns built CATHEDRALS, centers of religious study and worship,\r\npresided over by the local bishop. When completed, CATHEDRALS became the\r\ncenters of social and cultural activity, as well as religious worship. They\r\nbrought great pride, stability, and tradition to their community.\r\n\r\n",
+      "template": "Through the Dark Ages that followed the fall of the Roman Empire in Europe, a major influence in the revival of civilization was the Christian Church. Elsewhere, other great religions were also expanding their influence. In recognition of the importance of religion in local affairs, the largest European towns built CATHEDRALS, centers of religious study and worship, presided over by the local bishop. When completed, CATHEDRALS became the centers of social and cultural activity, as well as religious worship. They brought great pride, stability, and tradition to their community.",
+      "display_text": "Through the Dark Ages that followed the fall of the Roman Empire in Europe, a major influence in the revival of civilization was the Christian Church. Elsewhere, other great religions were also expanding their influence. In recognition of the importance of religion in local affairs, the largest European towns built CATHEDRALS, centers of religious study and worship, presided over by the local bishop. When completed, CATHEDRALS became the centers of social and cultural activity, as well as religious worship. They brought great pride, stability, and tradition to their community.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:CATHEDRAL2:1",
+      "key": "CATHEDRAL2",
+      "occurrence": 1,
+      "header_offset": 8129,
+      "body_offset": 8142,
+      "body_end": 8183,
+      "raw_body": "Four unhappy people are made content.\r\n\r\n",
+      "template": "Four unhappy people are made content.",
+      "display_text": "Four unhappy people are made content.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:UNIVERSITY:1",
+      "key": "UNIVERSITY",
+      "occurrence": 1,
+      "header_offset": 8183,
+      "body_offset": 8196,
+      "body_end": 8793,
+      "raw_body": "A UNIVERSITY is an institution of higher education, offering courses of study\r\nto individuals seeking specialized instruction. In the West, UNIVERSITIES were\r\nfirst founded in the Middle Ages, mostly in cities that had important\r\nCATHEDRALS, to study the matters of interest to church leaders. The curricula\r\nquickly expanded to include classical art, literature, and languages. The\r\nmodern UNIVERSITY has become a research powerhouse in addition to being an\r\neducational institution. Experiments are conducted in a wide variety of areas,\r\nincluding weaponry, computers, physics, and football.\r\n\r\n",
+      "template": "A UNIVERSITY is an institution of higher education, offering courses of study to individuals seeking specialized instruction. In the West, UNIVERSITIES were first founded in the Middle Ages, mostly in cities that had important CATHEDRALS, to study the matters of interest to church leaders. The curricula quickly expanded to include classical art, literature, and languages. The modern UNIVERSITY has become a research powerhouse in addition to being an educational institution. Experiments are conducted in a wide variety of areas, including weaponry, computers, physics, and football.",
+      "display_text": "A UNIVERSITY is an institution of higher education, offering courses of study to individuals seeking specialized instruction. In the West, UNIVERSITIES were first founded in the Middle Ages, mostly in cities that had important CATHEDRALS, to study the matters of interest to church leaders. The curricula quickly expanded to include classical art, literature, and languages. The modern UNIVERSITY has become a research powerhouse in addition to being an educational institution. Experiments are conducted in a wide variety of areas, including weaponry, computers, physics, and football.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:UNIVERSITY2:1",
+      "key": "UNIVERSITY2",
+      "occurrence": 1,
+      "header_offset": 8793,
+      "body_offset": 8807,
+      "body_end": 8849,
+      "raw_body": "Knowledge production increased by 50%.\r\n\r\n",
+      "template": "Knowledge production increased by 50%.",
+      "display_text": "Knowledge production increased by 50%.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:COLOSSEUM:1",
+      "key": "COLOSSEUM",
+      "occurrence": 1,
+      "header_offset": 8849,
+      "body_offset": 8861,
+      "body_end": 9442,
+      "raw_body": "The original COLOSSEUM of Rome presented spectacles intended to entertain and\r\ndivert the landless, jobless citizenry who were supported by massive handouts.\r\nAs the Empire declined, the increasing barbarity of the spectacles came to\r\nreflect the moral bankruptcy of Rome. In the 20th Century, COLOSSEUMS have been\r\nrevived, again to provide entertainment and diversion. The promotions today are\r\nmusic concerts and professional sports contests. However, the modern spectacles\r\nhave not exhibited the barbarity of ancient times, with the notable exception\r\nof ice hockey games.\r\n\r\n",
+      "template": "The original COLOSSEUM of Rome presented spectacles intended to entertain and divert the landless, jobless citizenry who were supported by massive handouts. As the Empire declined, the increasing barbarity of the spectacles came to reflect the moral bankruptcy of Rome. In the 20th Century, COLOSSEUMS have been revived, again to provide entertainment and diversion. The promotions today are music concerts and professional sports contests. However, the modern spectacles have not exhibited the barbarity of ancient times, with the notable exception of ice hockey games.",
+      "display_text": "The original COLOSSEUM of Rome presented spectacles intended to entertain and divert the landless, jobless citizenry who were supported by massive handouts. As the Empire declined, the increasing barbarity of the spectacles came to reflect the moral bankruptcy of Rome. In the 20th Century, COLOSSEUMS have been revived, again to provide entertainment and diversion. The promotions today are music concerts and professional sports contests. However, the modern spectacles have not exhibited the barbarity of ancient times, with the notable exception of ice hockey games.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:COLOSSEUM2:1",
+      "key": "COLOSSEUM2",
+      "occurrence": 1,
+      "header_offset": 9442,
+      "body_offset": 9455,
+      "body_end": 9507,
+      "raw_body": "Three unhappy people changed to content in city.\r\n\r\n",
+      "template": "Three unhappy people changed to content in city.",
+      "display_text": "Three unhappy people changed to content in city.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:RECYCLING CNTR.:1",
+      "key": "RECYCLING CNTR.",
+      "occurrence": 1,
+      "header_offset": 9507,
+      "body_offset": 9525,
+      "body_end": 10056,
+      "raw_body": "As cities grew, they produced more and more refuse, until eventually the\r\ntraditional dumping sites were filled. As a result, pollution gradually began\r\nspoiling the environment. To reverse this tide many cities installed RECYCLING\r\nCENTERS, where a large percentage of this trash was sorted, melted down, or\r\notherwise reduced to reusable components that could be RECYCLED into the\r\nprocess of manufacturing new products. In this way, much of the city's trash\r\nended up as raw material for production, not waste in a landfill.\r\n\r\n",
+      "template": "As cities grew, they produced more and more refuse, until eventually the traditional dumping sites were filled. As a result, pollution gradually began spoiling the environment. To reverse this tide many cities installed RECYCLING CENTERS, where a large percentage of this trash was sorted, melted down, or otherwise reduced to reusable components that could be RECYCLED into the process of manufacturing new products. In this way, much of the city's trash ended up as raw material for production, not waste in a landfill.",
+      "display_text": "As cities grew, they produced more and more refuse, until eventually the traditional dumping sites were filled. As a result, pollution gradually began spoiling the environment. To reverse this tide many cities installed RECYCLING CENTERS, where a large percentage of this trash was sorted, melted down, or otherwise reduced to reusable components that could be RECYCLED into the process of manufacturing new products. In this way, much of the city's trash ended up as raw material for production, not waste in a landfill.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:RECYCLING CNTR.2:1",
+      "key": "RECYCLING CNTR.2",
+      "occurrence": 1,
+      "header_offset": 10056,
+      "body_offset": 10075,
+      "body_end": 10130,
+      "raw_body": "Reduces industrial pollution in city by two-thirds.\r\n\r\n",
+      "template": "Reduces industrial pollution in city by two-thirds.",
+      "display_text": "Reduces industrial pollution in city by two-thirds.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:FACTORY:1",
+      "key": "FACTORY",
+      "occurrence": 1,
+      "header_offset": 10130,
+      "body_offset": 10140,
+      "body_end": 10653,
+      "raw_body": "The development of the FACTORY evolved from the specialization of labor, where\r\neach worker learned only one step in the manufacturing process. When the worker\r\nbecame expert at that one task, the total production of the FACTORY increased.\r\nIn Adam Smith's classic example from his book, The Wealth of Nations, a FACTORY\r\nof specialists made many more nails than one where each worker handcrafted\r\nnails one at a time. The FACTORY system was one prerequisite for the Industrial\r\nRevolution that soon followed.\r\n\r\n",
+      "template": "The development of the FACTORY evolved from the specialization of labor, where each worker learned only one step in the manufacturing process. When the worker became expert at that one task, the total production of the FACTORY increased. In Adam Smith's classic example from his book, The Wealth of Nations, a FACTORY of specialists made many more nails than one where each worker handcrafted nails one at a time. The FACTORY system was one prerequisite for the Industrial Revolution that soon followed.",
+      "display_text": "The development of the FACTORY evolved from the specialization of labor, where each worker learned only one step in the manufacturing process. When the worker became expert at that one task, the total production of the FACTORY increased. In Adam Smith's classic example from his book, The Wealth of Nations, a FACTORY of specialists made many more nails than one where each worker handcrafted nails one at a time. The FACTORY system was one prerequisite for the Industrial Revolution that soon followed.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:FACTORY2:1",
+      "key": "FACTORY2",
+      "occurrence": 1,
+      "header_offset": 10653,
+      "body_offset": 10664,
+      "body_end": 10699,
+      "raw_body": "Production is increased by 50%.\r\n\r\n",
+      "template": "Production is increased by 50%.",
+      "display_text": "Production is increased by 50%.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MFG. PLANT:1",
+      "key": "MFG. PLANT",
+      "occurrence": 1,
+      "header_offset": 10699,
+      "body_offset": 10712,
+      "body_end": 11162,
+      "raw_body": "MANUFACTURING PLANTS were large industrial complexes that produced goods of\r\nall types, but especially durable consumer goods such as the AUTOMOBILE. A\r\nMANUFACTURING PLANT was essentially a large, sophisticated FACTORY. In\r\naddition to specialization of labor, it employed interchangeable parts,\r\ncomplex machinery, and assembly lines to gain efficiency and economies of\r\nscale. The result was highly productive workers and relatively low costs.\r\n\r\n",
+      "template": "MANUFACTURING PLANTS were large industrial complexes that produced goods of all types, but especially durable consumer goods such as the AUTOMOBILE. A MANUFACTURING PLANT was essentially a large, sophisticated FACTORY. In addition to specialization of labor, it employed interchangeable parts, complex machinery, and assembly lines to gain efficiency and economies of scale. The result was highly productive workers and relatively low costs.",
+      "display_text": "MANUFACTURING PLANTS were large industrial complexes that produced goods of all types, but especially durable consumer goods such as the AUTOMOBILE. A MANUFACTURING PLANT was essentially a large, sophisticated FACTORY. In addition to specialization of labor, it employed interchangeable parts, complex machinery, and assembly lines to gain efficiency and economies of scale. The result was highly productive workers and relatively low costs.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MFG. PLANT2:1",
+      "key": "MFG. PLANT2",
+      "occurrence": 1,
+      "header_offset": 11162,
+      "body_offset": 11176,
+      "body_end": 11212,
+      "raw_body": "Production is increased by 100%.\r\n\r\n",
+      "template": "Production is increased by 100%.",
+      "display_text": "Production is increased by 100%.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:POWER PLANT:1",
+      "key": "POWER PLANT",
+      "occurrence": 1,
+      "header_offset": 11212,
+      "body_offset": 11226,
+      "body_end": 11861,
+      "raw_body": "POWER PLANTS burn fossil fuels, mainly oil and coal, to produce the heat\r\nand steam necessary to generate electricity. The importance of electric power\r\nis that each factory does not need a steam engine to power its machines.\r\nCentrally generated electricity is transmitted throughout the countryside to\r\npower machines everywhere. However, increasing demand for electricity requires\r\nthe burning of ever greater amounts of fossil fuels, and this has led to\r\nproblems with air pollution and acid rain. Since modern society cannot\r\nfunction without electricity, researchers are working to perfect other methods\r\nof power generation.\r\n\r\n",
+      "template": "POWER PLANTS burn fossil fuels, mainly oil and coal, to produce the heat and steam necessary to generate electricity. The importance of electric power is that each factory does not need a steam engine to power its machines. Centrally generated electricity is transmitted throughout the countryside to power machines everywhere. However, increasing demand for electricity requires the burning of ever greater amounts of fossil fuels, and this has led to problems with air pollution and acid rain. Since modern society cannot function without electricity, researchers are working to perfect other methods of power generation.",
+      "display_text": "POWER PLANTS burn fossil fuels, mainly oil and coal, to produce the heat and steam necessary to generate electricity. The importance of electric power is that each factory does not need a steam engine to power its machines. Centrally generated electricity is transmitted throughout the countryside to power machines everywhere. However, increasing demand for electricity requires the burning of ever greater amounts of fossil fuels, and this has led to problems with air pollution and acid rain. Since modern society cannot function without electricity, researchers are working to perfect other methods of power generation.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:POWER PLANT2:1",
+      "key": "POWER PLANT2",
+      "occurrence": 1,
+      "header_offset": 11861,
+      "body_offset": 11876,
+      "body_end": 11941,
+      "raw_body": "Factory production is increased by 50%; high pollution level.\r\n\r\n",
+      "template": "Factory production is increased by 50%; high pollution level.",
+      "display_text": "Factory production is increased by 50%; high pollution level.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:HYDRO PLANT:1",
+      "key": "HYDRO PLANT",
+      "occurrence": 1,
+      "header_offset": 11941,
+      "body_offset": 11955,
+      "body_end": 12538,
+      "raw_body": "One alternative to fossil fuel power generation is the HYDROELECTRIC POWER\r\nPLANT. These use the energy of falling water to turn turbines at high speed\r\nand thereby generate electricity. Where water flow rates make HYDRO PLANTS\r\npractical, they offer safe and clean electricity, free of the pollution and\r\nacid rain caused by burning fossil fuels. HYDRO PLANTS are not free of\r\nproblems, however. They create their own environmental disruptions, flooding\r\nlarge areas behind their dams, interrupting the normal flow of rivers, and\r\ndestroying the habitats of wild animal species.\r\n\r\n",
+      "template": "One alternative to fossil fuel power generation is the HYDROELECTRIC POWER PLANT. These use the energy of falling water to turn turbines at high speed and thereby generate electricity. Where water flow rates make HYDRO PLANTS practical, they offer safe and clean electricity, free of the pollution and acid rain caused by burning fossil fuels. HYDRO PLANTS are not free of problems, however. They create their own environmental disruptions, flooding large areas behind their dams, interrupting the normal flow of rivers, and destroying the habitats of wild animal species.",
+      "display_text": "One alternative to fossil fuel power generation is the HYDROELECTRIC POWER PLANT. These use the energy of falling water to turn turbines at high speed and thereby generate electricity. Where water flow rates make HYDRO PLANTS practical, they offer safe and clean electricity, free of the pollution and acid rain caused by burning fossil fuels. HYDRO PLANTS are not free of problems, however. They create their own environmental disruptions, flooding large areas behind their dams, interrupting the normal flow of rivers, and destroying the habitats of wild animal species.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:HYDRO PLANT2:1",
+      "key": "HYDRO PLANT2",
+      "occurrence": 1,
+      "header_offset": 12538,
+      "body_offset": 12553,
+      "body_end": 12627,
+      "raw_body": "Factory production is increased by 50%; existing pollution is reduced.\r\n\r\n",
+      "template": "Factory production is increased by 50%; existing pollution is reduced.",
+      "display_text": "Factory production is increased by 50%; existing pollution is reduced.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:NUCLEAR PLANT:1",
+      "key": "NUCLEAR PLANT",
+      "occurrence": 1,
+      "header_offset": 12627,
+      "body_offset": 12643,
+      "body_end": 13257,
+      "raw_body": "NUCLEAR POWER PLANTS burn atomic fuels through the process of nuclear fission\r\nto generate the heat and steam needed to produce electricity. Because it\r\ndoesn't cause the pollution problems associated with the burning of fossil\r\nfuels, NUCLEAR POWER is being examined as a possible alternative to these\r\n\"dirty\" sources of energy. However, the extremely dangerous nature of Nuclear\r\nFission creates its own hazards, including the risk of a meltdown of the\r\nnuclear reactor. While the future of NUCLEAR POWER is unclear now, continuing\r\nresearch in Nuclear Fusion may result in a safe and cheap source of power.\r\n\r\n",
+      "template": "NUCLEAR POWER PLANTS burn atomic fuels through the process of nuclear fission to generate the heat and steam needed to produce electricity. Because it doesn't cause the pollution problems associated with the burning of fossil fuels, NUCLEAR POWER is being examined as a possible alternative to these \"dirty\" sources of energy. However, the extremely dangerous nature of Nuclear Fission creates its own hazards, including the risk of a meltdown of the nuclear reactor. While the future of NUCLEAR POWER is unclear now, continuing research in Nuclear Fusion may result in a safe and cheap source of power.",
+      "display_text": "NUCLEAR POWER PLANTS burn atomic fuels through the process of nuclear fission to generate the heat and steam needed to produce electricity. Because it doesn't cause the pollution problems associated with the burning of fossil fuels, NUCLEAR POWER is being examined as a possible alternative to these \"dirty\" sources of energy. However, the extremely dangerous nature of Nuclear Fission creates its own hazards, including the risk of a meltdown of the nuclear reactor. While the future of NUCLEAR POWER is unclear now, continuing research in Nuclear Fusion may result in a safe and cheap source of power.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:NUCLEAR PLANT2:1",
+      "key": "NUCLEAR PLANT2",
+      "occurrence": 1,
+      "header_offset": 13257,
+      "body_offset": 13274,
+      "body_end": 13359,
+      "raw_body": "Factory production is increased by 50%; low pollution level -- risk of\r\nMELTDOWN!\r\n\r\n",
+      "template": "Factory production is increased by 50%; low pollution level -- risk of MELTDOWN!",
+      "display_text": "Factory production is increased by 50%; low pollution level -- risk of MELTDOWN!",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MASS TRANSIT:1",
+      "key": "MASS TRANSIT",
+      "occurrence": 1,
+      "header_offset": 13359,
+      "body_offset": 13374,
+      "body_end": 13897,
+      "raw_body": "Within a few decades of the invention of the AUTOMOBILE, the horse and carriage\r\ndisappeared from city streets. However, the AUTOMOBILE brought new problems,\r\nincluding air pollution and the release of large quantities of carbon monoxide\r\ninto the atmosphere. As cities became larger and more crowded, travel around\r\ntown became difficult and time consuming. The development of MASS TRANSIT,\r\nincluding buses, trolleys, subways, and light rail, led to a reduction in\r\ntraffic and an accompanying reduction in pollution.\r\n\r\n",
+      "template": "Within a few decades of the invention of the AUTOMOBILE, the horse and carriage disappeared from city streets. However, the AUTOMOBILE brought new problems, including air pollution and the release of large quantities of carbon monoxide into the atmosphere. As cities became larger and more crowded, travel around town became difficult and time consuming. The development of MASS TRANSIT, including buses, trolleys, subways, and light rail, led to a reduction in traffic and an accompanying reduction in pollution.",
+      "display_text": "Within a few decades of the invention of the AUTOMOBILE, the horse and carriage disappeared from city streets. However, the AUTOMOBILE brought new problems, including air pollution and the release of large quantities of carbon monoxide into the atmosphere. As cities became larger and more crowded, travel around town became difficult and time consuming. The development of MASS TRANSIT, including buses, trolleys, subways, and light rail, led to a reduction in traffic and an accompanying reduction in pollution.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MASS TRANSIT2:1",
+      "key": "MASS TRANSIT2",
+      "occurrence": 1,
+      "header_offset": 13897,
+      "body_offset": 13913,
+      "body_end": 13963,
+      "raw_body": "Reduces pollution produced by city population.\r\n\r\n",
+      "template": "Reduces pollution produced by city population.",
+      "display_text": "Reduces pollution produced by city population.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SDI DEFENSE:1",
+      "key": "SDI DEFENSE",
+      "occurrence": 1,
+      "header_offset": 13963,
+      "body_offset": 13977,
+      "body_end": 14606,
+      "raw_body": "The history of warfare has been a struggle between offense and defense, with\r\nsometimes one side having the upper hand, and sometimes the other. The\r\ndevelopment of nuclear weapons seemed to demonstrate that for the very first\r\ntime, an offensive weapon existed for which there was no effective defense.\r\nSDI (Strategic Defense Initiative), however, could be the answer. Using either\r\norbital laser weapons, or thousands of missile-launched \"Brilliant Pebbles,\"\r\nwhich are intended to collide with nuclear-tipped missiles in mid-air, SDI\r\nDEFENSE offers the real possibility of negating the threat posed by nuclear\r\nmissiles.\r\n\r\n",
+      "template": "The history of warfare has been a struggle between offense and defense, with sometimes one side having the upper hand, and sometimes the other. The development of nuclear weapons seemed to demonstrate that for the very first time, an offensive weapon existed for which there was no effective defense. SDI (Strategic Defense Initiative), however, could be the answer. Using either orbital laser weapons, or thousands of missile-launched \"Brilliant Pebbles,\" which are intended to collide with nuclear-tipped missiles in mid-air, SDI DEFENSE offers the real possibility of negating the threat posed by nuclear missiles.",
+      "display_text": "The history of warfare has been a struggle between offense and defense, with sometimes one side having the upper hand, and sometimes the other. The development of nuclear weapons seemed to demonstrate that for the very first time, an offensive weapon existed for which there was no effective defense. SDI (Strategic Defense Initiative), however, could be the answer. Using either orbital laser weapons, or thousands of missile-launched \"Brilliant Pebbles,\" which are intended to collide with nuclear-tipped missiles in mid-air, SDI DEFENSE offers the real possibility of negating the threat posed by nuclear missiles.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SDI DEFENSE2:1",
+      "key": "SDI DEFENSE2",
+      "occurrence": 1,
+      "header_offset": 14606,
+      "body_offset": 14621,
+      "body_end": 14660,
+      "raw_body": "Protects city from nuclear weapons.\r\n\r\n",
+      "template": "Protects city from nuclear weapons.",
+      "display_text": "Protects city from nuclear weapons.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SS MODULE:1",
+      "key": "SS MODULE",
+      "occurrence": 1,
+      "header_offset": 14660,
+      "body_offset": 14672,
+      "body_end": 15256,
+      "raw_body": "The MODULES are the central features of your spaceship. There are three\r\ntypes: Habitation, Life Support, and Solar Panels. The Habitation MODULES\r\neach provide living space for 10,000 colonists. The Life Support MODULES\r\neach provide the food and other requirements for the colonists carried in one\r\nHabitation MODULE. One Solar Power MODULE provides enough energy to run two\r\nother MODULES. At the minimum, a succesful spaceship must contain one of each\r\ntype of MODULE. To transport more than the minimum number of colonists\r\npossible you must build additional sets of MODULES.\r\n\r\n",
+      "template": "The MODULES are the central features of your spaceship. There are three types: Habitation, Life Support, and Solar Panels. The Habitation MODULES each provide living space for 10,000 colonists. The Life Support MODULES each provide the food and other requirements for the colonists carried in one Habitation MODULE. One Solar Power MODULE provides enough energy to run two other MODULES. At the minimum, a succesful spaceship must contain one of each type of MODULE. To transport more than the minimum number of colonists possible you must build additional sets of MODULES.",
+      "display_text": "The MODULES are the central features of your spaceship. There are three types: Habitation, Life Support, and Solar Panels. The Habitation MODULES each provide living space for 10,000 colonists. The Life Support MODULES each provide the food and other requirements for the colonists carried in one Habitation MODULE. One Solar Power MODULE provides enough energy to run two other MODULES. At the minimum, a succesful spaceship must contain one of each type of MODULE. To transport more than the minimum number of colonists possible you must build additional sets of MODULES.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SS MODULE2:1",
+      "key": "SS MODULE2",
+      "occurrence": 1,
+      "header_offset": 15256,
+      "body_offset": 15269,
+      "body_end": 15449,
+      "raw_body": "Habitation and Life Support MODULES have a mass of 1,600 tons and Solar Panel\r\nMODULES have a mass of 400 tons. A spaceship may include a maximum of four\r\nMODULES of each type.\r\n\r\n",
+      "template": "Habitation and Life Support MODULES have a mass of 1,600 tons and Solar Panel MODULES have a mass of 400 tons. A spaceship may include a maximum of four MODULES of each type.",
+      "display_text": "Habitation and Life Support MODULES have a mass of 1,600 tons and Solar Panel MODULES have a mass of 400 tons. A spaceship may include a maximum of four MODULES of each type.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SS COMPONENT:1",
+      "key": "SS COMPONENT",
+      "occurrence": 1,
+      "header_offset": 15449,
+      "body_offset": 15464,
+      "body_end": 15897,
+      "raw_body": "The COMPONENTS provide the motive power of your spaceship. There are two types:\r\nPropulsion and Fuel. Propulsion COMPONENTS are the spaceship engines, providing\r\nthe acceleration and deceleration needed for the journey. Fuel COMPONENTS are\r\nsupplies of fuel, each sufficient for one Propulsion COMPONENT. The minimum a\r\nspaceship requires is one of each COMPONENT, but to arrive at the best speed,\r\nit requires many more of both.\r\n\r\n",
+      "template": "The COMPONENTS provide the motive power of your spaceship. There are two types: Propulsion and Fuel. Propulsion COMPONENTS are the spaceship engines, providing the acceleration and deceleration needed for the journey. Fuel COMPONENTS are supplies of fuel, each sufficient for one Propulsion COMPONENT. The minimum a spaceship requires is one of each COMPONENT, but to arrive at the best speed, it requires many more of both.",
+      "display_text": "The COMPONENTS provide the motive power of your spaceship. There are two types: Propulsion and Fuel. Propulsion COMPONENTS are the spaceship engines, providing the acceleration and deceleration needed for the journey. Fuel COMPONENTS are supplies of fuel, each sufficient for one Propulsion COMPONENT. The minimum a spaceship requires is one of each COMPONENT, but to arrive at the best speed, it requires many more of both.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SS COMPONENT2:1",
+      "key": "SS COMPONENT2",
+      "occurrence": 1,
+      "header_offset": 15897,
+      "body_offset": 15913,
+      "body_end": 16028,
+      "raw_body": "Spaceship COMPONENTS have a mass of 400 tons each and a spaceship may include\r\na maximum of eight of each type.\r\n\r\n",
+      "template": "Spaceship COMPONENTS have a mass of 400 tons each and a spaceship may include a maximum of eight of each type.",
+      "display_text": "Spaceship COMPONENTS have a mass of 400 tons each and a spaceship may include a maximum of eight of each type.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SS STRUCTURAL:1",
+      "key": "SS STRUCTURAL",
+      "occurrence": 1,
+      "header_offset": 16028,
+      "body_offset": 16044,
+      "body_end": 16427,
+      "raw_body": "The STRUCTURAL parts of your spaceship constitute the frame to which all other\r\nparts are attached. There must be sufficient STRUCTURE to connect the other\r\nparts together or the others cannot function. A MODULE or COMPONENT that is not\r\nconnected by STRUCTURAL parts appears in a red box in the spaceship display.\r\nWhen enough STRUCTURAL parts are added, the red box disappears.\r\n\r\n",
+      "template": "The STRUCTURAL parts of your spaceship constitute the frame to which all other parts are attached. There must be sufficient STRUCTURE to connect the other parts together or the others cannot function. A MODULE or COMPONENT that is not connected by STRUCTURAL parts appears in a red box in the spaceship display. When enough STRUCTURAL parts are added, the red box disappears.",
+      "display_text": "The STRUCTURAL parts of your spaceship constitute the frame to which all other parts are attached. There must be sufficient STRUCTURE to connect the other parts together or the others cannot function. A MODULE or COMPONENT that is not connected by STRUCTURAL parts appears in a red box in the spaceship display. When enough STRUCTURAL parts are added, the red box disappears.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SS STRUCTURAL2:1",
+      "key": "SS STRUCTURAL2",
+      "occurrence": 1,
+      "header_offset": 16427,
+      "body_offset": 16444,
+      "body_end": 16569,
+      "raw_body": "Spaceship STRUCTURAL parts each have a mass of 100 tons and a spaceship may\r\ninclude up to thirty-nine STRUCTURAL pieces.\r\n\r\n",
+      "template": "Spaceship STRUCTURAL parts each have a mass of 100 tons and a spaceship may include up to thirty-nine STRUCTURAL pieces.",
+      "display_text": "Spaceship STRUCTURAL parts each have a mass of 100 tons and a spaceship may include up to thirty-nine STRUCTURAL pieces.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:PYRAMIDS:1",
+      "key": "PYRAMIDS",
+      "occurrence": 1,
+      "header_offset": 16569,
+      "body_offset": 16580,
+      "body_end": 17193,
+      "raw_body": "Built by the fourth dynasty of Eqyptian rulers on the Giza plateau outside\r\nmodern-day Cairo, the PYRAMIDS represent the pinnacle of ancient Egyptian\r\ncultural achievement. These Wonders were burial tombs and monuments for the\r\nPharaohs and may have required generations and tens of thousands of workers to\r\ncomplete. They were ancient monuments when visited by Herodutus, centuries\r\nbefore the time of Christ. They are the only one of the generally accepted\r\nseven wonders of the ancient world that still stand. The construction of the\r\nPYRAMIDS implied a highly stable government and well organized society.\r\n\r\n",
+      "template": "Built by the fourth dynasty of Eqyptian rulers on the Giza plateau outside modern-day Cairo, the PYRAMIDS represent the pinnacle of ancient Egyptian cultural achievement. These Wonders were burial tombs and monuments for the Pharaohs and may have required generations and tens of thousands of workers to complete. They were ancient monuments when visited by Herodutus, centuries before the time of Christ. They are the only one of the generally accepted seven wonders of the ancient world that still stand. The construction of the PYRAMIDS implied a highly stable government and well organized society.",
+      "display_text": "Built by the fourth dynasty of Eqyptian rulers on the Giza plateau outside modern-day Cairo, the PYRAMIDS represent the pinnacle of ancient Egyptian cultural achievement. These Wonders were burial tombs and monuments for the Pharaohs and may have required generations and tens of thousands of workers to complete. They were ancient monuments when visited by Herodutus, centuries before the time of Christ. They are the only one of the generally accepted seven wonders of the ancient world that still stand. The construction of the PYRAMIDS implied a highly stable government and well organized society.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:PYRAMIDS2:1",
+      "key": "PYRAMIDS2",
+      "occurrence": 1,
+      "header_offset": 17193,
+      "body_offset": 17205,
+      "body_end": 17359,
+      "raw_body": "Allows change of government without Anarchy;\r\nMakes available all forms of government. Both of these effects\r\nlast until the development of COMMUNISM.\r\n\r\n",
+      "template": "Allows change of government without Anarchy; Makes available all forms of government. Both of these effects last until the development of COMMUNISM.",
+      "display_text": "Allows change of government without Anarchy; Makes available all forms of government. Both of these effects last until the development of COMMUNISM.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:HANGING GARDENS:1",
+      "key": "HANGING GARDENS",
+      "occurrence": 1,
+      "header_offset": 17359,
+      "body_offset": 17377,
+      "body_end": 17915,
+      "raw_body": "The HANGING GARDENS of Babylon are believed to have been a series of\r\nascending, tiered gardens built within the palace to please a queen from a\r\nmore verdant region. The gardens contained all manner of trees, shrubs, and\r\nvines, and appeared to be a large green mountain in a city built of sun-dried\r\nmud bricks. Pleasing to look at, cool to linger in, and a remarkable piece of\r\nengineering, the gardens were a distinctive feature of Babylon. They were\r\nwritten about by many visitors and were a great source of pride to the people.\r\n\r\n",
+      "template": "The HANGING GARDENS of Babylon are believed to have been a series of ascending, tiered gardens built within the palace to please a queen from a more verdant region. The gardens contained all manner of trees, shrubs, and vines, and appeared to be a large green mountain in a city built of sun-dried mud bricks. Pleasing to look at, cool to linger in, and a remarkable piece of engineering, the gardens were a distinctive feature of Babylon. They were written about by many visitors and were a great source of pride to the people.",
+      "display_text": "The HANGING GARDENS of Babylon are believed to have been a series of ascending, tiered gardens built within the palace to please a queen from a more verdant region. The gardens contained all manner of trees, shrubs, and vines, and appeared to be a large green mountain in a city built of sun-dried mud bricks. Pleasing to look at, cool to linger in, and a remarkable piece of engineering, the gardens were a distinctive feature of Babylon. They were written about by many visitors and were a great source of pride to the people.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:HANGING GARDENS2:1",
+      "key": "HANGING GARDENS2",
+      "occurrence": 1,
+      "header_offset": 17915,
+      "body_offset": 17934,
+      "body_end": 18001,
+      "raw_body": "+1 happy face in each city, until the development of INVENTION.\r\n\r\n",
+      "template": "+1 happy face in each city, until the development of INVENTION.",
+      "display_text": "+1 happy face in each city, until the development of INVENTION.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:COLOSSUS:1",
+      "key": "COLOSSUS",
+      "occurrence": 1,
+      "header_offset": 18001,
+      "body_offset": 18012,
+      "body_end": 18600,
+      "raw_body": "The COLOSSUS of Rhodes was a bronze statue of Helios, the God of the Sun,\r\nerected near the city harbor. It stood over 100 feet high, about two-thirds the\r\nheight of the Statue of Liberty. Unfortunately, it was knocked down by an\r\nearthquake only 56 years after its construction. Taking the counsel of an\r\noracle, the city elected to leave the statue where it lay, and it stayed there\r\nfor 900 years until sold for scrap by Muslims who plundered the city in 654\r\nA.D. Travelers from all over the ancient world came to Rhodes to see the\r\nColossus, both when it stood and after it fell.\r\n\r\n",
+      "template": "The COLOSSUS of Rhodes was a bronze statue of Helios, the God of the Sun, erected near the city harbor. It stood over 100 feet high, about two-thirds the height of the Statue of Liberty. Unfortunately, it was knocked down by an earthquake only 56 years after its construction. Taking the counsel of an oracle, the city elected to leave the statue where it lay, and it stayed there for 900 years until sold for scrap by Muslims who plundered the city in 654 A.D. Travelers from all over the ancient world came to Rhodes to see the Colossus, both when it stood and after it fell.",
+      "display_text": "The COLOSSUS of Rhodes was a bronze statue of Helios, the God of the Sun, erected near the city harbor. It stood over 100 feet high, about two-thirds the height of the Statue of Liberty. Unfortunately, it was knocked down by an earthquake only 56 years after its construction. Taking the counsel of an oracle, the city elected to leave the statue where it lay, and it stayed there for 900 years until sold for scrap by Muslims who plundered the city in 654 A.D. Travelers from all over the ancient world came to Rhodes to see the Colossus, both when it stood and after it fell.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:COLOSSUS2:1",
+      "key": "COLOSSUS2",
+      "occurrence": 1,
+      "header_offset": 18600,
+      "body_offset": 18612,
+      "body_end": 18692,
+      "raw_body": "+1 trade per trade square in the city, until the development of ELECTRICITY.\r\n\r\n",
+      "template": "+1 trade per trade square in the city, until the development of ELECTRICITY.",
+      "display_text": "+1 trade per trade square in the city, until the development of ELECTRICITY.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:LIGHTHOUSE:1",
+      "key": "LIGHTHOUSE",
+      "occurrence": 1,
+      "header_offset": 18692,
+      "body_offset": 18705,
+      "body_end": 19343,
+      "raw_body": "The Pharos of Alexandria was a marble watch tower and LIGHTHOUSE built on an\r\nisland in the harborof the city. Estimated to have been 300 feet high, the\r\nbuilding was erected around 280 B.C. The primary function of the LIGHTHOUSE was\r\nto guide approaching ships to the harbor on an otherwise unmarked coast.\r\nHistorians debate whether fires were burned on the top of the tower, or whether\r\nmirrors were used to reflect sunlight. Since ships rarely sailed along coasts\r\nat night, there may have been little need for light after dark. The Pharos was\r\nfinally ruined in the 14th Century after having been damaged in several\r\nearthquakes.\r\n\r\n",
+      "template": "The Pharos of Alexandria was a marble watch tower and LIGHTHOUSE built on an island in the harborof the city. Estimated to have been 300 feet high, the building was erected around 280 B.C. The primary function of the LIGHTHOUSE was to guide approaching ships to the harbor on an otherwise unmarked coast. Historians debate whether fires were burned on the top of the tower, or whether mirrors were used to reflect sunlight. Since ships rarely sailed along coasts at night, there may have been little need for light after dark. The Pharos was finally ruined in the 14th Century after having been damaged in several earthquakes.",
+      "display_text": "The Pharos of Alexandria was a marble watch tower and LIGHTHOUSE built on an island in the harborof the city. Estimated to have been 300 feet high, the building was erected around 280 B.C. The primary function of the LIGHTHOUSE was to guide approaching ships to the harbor on an otherwise unmarked coast. Historians debate whether fires were burned on the top of the tower, or whether mirrors were used to reflect sunlight. Since ships rarely sailed along coasts at night, there may have been little need for light after dark. The Pharos was finally ruined in the 14th Century after having been damaged in several earthquakes.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:LIGHTHOUSE2:1",
+      "key": "LIGHTHOUSE2",
+      "occurrence": 1,
+      "header_offset": 19343,
+      "body_offset": 19357,
+      "body_end": 19434,
+      "raw_body": "Increases sea movement rates by 1 MP, until the development of MAGNETISM.\r\n\r\n",
+      "template": "Increases sea movement rates by 1 MP, until the development of MAGNETISM.",
+      "display_text": "Increases sea movement rates by 1 MP, until the development of MAGNETISM.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:GREAT LIBRARY:1",
+      "key": "GREAT LIBRARY",
+      "occurrence": 1,
+      "header_offset": 19434,
+      "body_offset": 19450,
+      "body_end": 20099,
+      "raw_body": "The Royal GREAT LIBRARY of Alexandria was one of the two most important\r\nlibraries of the ancient world. It was founded around 300 B.C. by Ptolemy I,\r\nand was greatly enhanced by the later Ptolemaic rulers, when Alexandria served\r\nas the cultural center of the Hellenistic world. The LIBRARY attempted to\r\nobtain copies of all known scrolls of any consequence, and it was said to have\r\ncontained over 700,000 volumes. It became a center for learning as well as a\r\nrepository of knowledge. The LIBRARY was ultimately destroyed by religious\r\nfanatics in 391 A.D. Only part of the catalog survives to tantalize us about\r\nthe treasures it contained.\r\n\r\n",
+      "template": "The Royal GREAT LIBRARY of Alexandria was one of the two most important libraries of the ancient world. It was founded around 300 B.C. by Ptolemy I, and was greatly enhanced by the later Ptolemaic rulers, when Alexandria served as the cultural center of the Hellenistic world. The LIBRARY attempted to obtain copies of all known scrolls of any consequence, and it was said to have contained over 700,000 volumes. It became a center for learning as well as a repository of knowledge. The LIBRARY was ultimately destroyed by religious fanatics in 391 A.D. Only part of the catalog survives to tantalize us about the treasures it contained.",
+      "display_text": "The Royal GREAT LIBRARY of Alexandria was one of the two most important libraries of the ancient world. It was founded around 300 B.C. by Ptolemy I, and was greatly enhanced by the later Ptolemaic rulers, when Alexandria served as the cultural center of the Hellenistic world. The LIBRARY attempted to obtain copies of all known scrolls of any consequence, and it was said to have contained over 700,000 volumes. It became a center for learning as well as a repository of knowledge. The LIBRARY was ultimately destroyed by religious fanatics in 391 A.D. Only part of the catalog survives to tantalize us about the treasures it contained.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:GREAT LIBRARY2:1",
+      "key": "GREAT LIBRARY2",
+      "occurrence": 1,
+      "header_offset": 20099,
+      "body_offset": 20116,
+      "body_end": 20224,
+      "raw_body": "Gives you any technology that two other civilizations possess, until the\r\ndevelopment of the UNIVERSITY.\r\n\r\n",
+      "template": "Gives you any technology that two other civilizations possess, until the development of the UNIVERSITY.",
+      "display_text": "Gives you any technology that two other civilizations possess, until the development of the UNIVERSITY.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:ORACLE:1",
+      "key": "ORACLE",
+      "occurrence": 1,
+      "header_offset": 20224,
+      "body_offset": 20233,
+      "body_end": 20853,
+      "raw_body": "In ancient Greek religion, an ORACLE was a priest or priestess who transmitted\r\na god's response to questions. The Oracle interpreted dreams, the actions of\r\nentranced persons, and physical signs found in the entrails of sacrificed\r\nanimals. The most famous ORACLE was the shrine of Apollo at Delphi, located on\r\nthe slopes of Mt. Parnassos. It was consulted for centuries by Greeks, Romans,\r\nand others about public policy and private matters. A priestess called the\r\nPythia would, for a fee, make predictions for the future. These ecstatic\r\npronouncements (oracles) became famous (or infamous) for their ambiguity.\r\n\r\n",
+      "template": "In ancient Greek religion, an ORACLE was a priest or priestess who transmitted a god's response to questions. The Oracle interpreted dreams, the actions of entranced persons, and physical signs found in the entrails of sacrificed animals. The most famous ORACLE was the shrine of Apollo at Delphi, located on the slopes of Mt. Parnassos. It was consulted for centuries by Greeks, Romans, and others about public policy and private matters. A priestess called the Pythia would, for a fee, make predictions for the future. These ecstatic pronouncements (oracles) became famous (or infamous) for their ambiguity.",
+      "display_text": "In ancient Greek religion, an ORACLE was a priest or priestess who transmitted a god's response to questions. The Oracle interpreted dreams, the actions of entranced persons, and physical signs found in the entrails of sacrificed animals. The most famous ORACLE was the shrine of Apollo at Delphi, located on the slopes of Mt. Parnassos. It was consulted for centuries by Greeks, Romans, and others about public policy and private matters. A priestess called the Pythia would, for a fee, make predictions for the future. These ecstatic pronouncements (oracles) became famous (or infamous) for their ambiguity.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:ORACLE2:1",
+      "key": "ORACLE2",
+      "occurrence": 1,
+      "header_offset": 20853,
+      "body_offset": 20863,
+      "body_end": 20933,
+      "raw_body": "Doubles the effects of Temples, until the development of RELIGION.\r\n\r\n",
+      "template": "Doubles the effects of Temples, until the development of RELIGION.",
+      "display_text": "Doubles the effects of Temples, until the development of RELIGION.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:GREAT WALL:1",
+      "key": "GREAT WALL",
+      "occurrence": 1,
+      "header_offset": 20933,
+      "body_offset": 20946,
+      "body_end": 21516,
+      "raw_body": "The GREAT WALL of China, stretching from the Yellow Sea to the Asian deserts,\r\nwas built over a period of approximately 1,800 years. Construction was not\r\ncontinual, but waxed and waned in response to barbarian threats from the north.\r\nThe wall is 25 feet high and 12 feet thick; it runs 1,500 miles across northern\r\nChina. The purpose of the GREAT WALL was to make it difficult for raiders to\r\nescape with their booty, and thereby discourage invasion. It was not intended\r\nto keep invaders out, because it would have been prohibitively expensive to\r\nkeep it manned.\r\n\r\n",
+      "template": "The GREAT WALL of China, stretching from the Yellow Sea to the Asian deserts, was built over a period of approximately 1,800 years. Construction was not continual, but waxed and waned in response to barbarian threats from the north. The wall is 25 feet high and 12 feet thick; it runs 1,500 miles across northern China. The purpose of the GREAT WALL was to make it difficult for raiders to escape with their booty, and thereby discourage invasion. It was not intended to keep invaders out, because it would have been prohibitively expensive to keep it manned.",
+      "display_text": "The GREAT WALL of China, stretching from the Yellow Sea to the Asian deserts, was built over a period of approximately 1,800 years. Construction was not continual, but waxed and waned in response to barbarian threats from the north. The wall is 25 feet high and 12 feet thick; it runs 1,500 miles across northern China. The purpose of the GREAT WALL was to make it difficult for raiders to escape with their booty, and thereby discourage invasion. It was not intended to keep invaders out, because it would have been prohibitively expensive to keep it manned.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:GREAT WALL2:1",
+      "key": "GREAT WALL2",
+      "occurrence": 1,
+      "header_offset": 21516,
+      "body_offset": 21530,
+      "body_end": 21627,
+      "raw_body": "Other civilizations always offer to make peace with you, until the development\r\nof GUNPOWDER.\r\n\r\n",
+      "template": "Other civilizations always offer to make peace with you, until the development of GUNPOWDER.",
+      "display_text": "Other civilizations always offer to make peace with you, until the development of GUNPOWDER.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MAGELLAN'S EXPEDITION:1",
+      "key": "MAGELLAN'S EXPEDITION",
+      "occurrence": 1,
+      "header_offset": 21627,
+      "body_offset": 21651,
+      "body_end": 22217,
+      "raw_body": "In 1519, Ferdinand Magellan sailed from Spain, seeking to reach the spice-rich\r\nMoluccas Islands of Indonesia by sailing west, instead of east. Although the\r\nleader was killed by natives in the Philippines, MAGELLAN'S EXPEDITION proved\r\nconclusively that the world was round, and, more importantly, that the Americas\r\nwere indeed a New World. MAGELLAN'S EXPEDITION was one of the great sea voyages\r\nof history and it inspired further expeditions by other adventurers. Its\r\ndiscoveries opened new worlds and reduced the dangers to those who followed in\r\nits wake.\r\n\r\n",
+      "template": "In 1519, Ferdinand Magellan sailed from Spain, seeking to reach the spice-rich Moluccas Islands of Indonesia by sailing west, instead of east. Although the leader was killed by natives in the Philippines, MAGELLAN'S EXPEDITION proved conclusively that the world was round, and, more importantly, that the Americas were indeed a New World. MAGELLAN'S EXPEDITION was one of the great sea voyages of history and it inspired further expeditions by other adventurers. Its discoveries opened new worlds and reduced the dangers to those who followed in its wake.",
+      "display_text": "In 1519, Ferdinand Magellan sailed from Spain, seeking to reach the spice-rich Moluccas Islands of Indonesia by sailing west, instead of east. Although the leader was killed by natives in the Philippines, MAGELLAN'S EXPEDITION proved conclusively that the world was round, and, more importantly, that the Americas were indeed a New World. MAGELLAN'S EXPEDITION was one of the great sea voyages of history and it inspired further expeditions by other adventurers. Its discoveries opened new worlds and reduced the dangers to those who followed in its wake.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MAGELLAN'S EXPEDITION2:1",
+      "key": "MAGELLAN'S EXPEDITION2",
+      "occurrence": 1,
+      "header_offset": 22217,
+      "body_offset": 22242,
+      "body_end": 22277,
+      "raw_body": "Increases sea movement by 1 MP.\r\n\r\n",
+      "template": "Increases sea movement by 1 MP.",
+      "display_text": "Increases sea movement by 1 MP.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MICHELANGELO'S CHAPEL:1",
+      "key": "MICHELANGELO'S CHAPEL",
+      "occurrence": 1,
+      "header_offset": 22277,
+      "body_offset": 22301,
+      "body_end": 22819,
+      "raw_body": "The beauty of Rome's Sistine Chapel, whose ceiling was painted by Michelangelo,\r\nhas long served as a testament to the mixture of strong religious beliefs and\r\nthe love of art which pervaded Renaissance Europe. The artist devoted four\r\nyears to the work, which depicts important scenes from Genesis and other books\r\nof the Bible. Few visitors to MICHELANGELO'S CHAPEL failed to be moved by the\r\nartist's dedication to his subject, or his feeling for the nature of human\r\nstruggle, suffering, and spiritual triumph.\r\n\r\n",
+      "template": "The beauty of Rome's Sistine Chapel, whose ceiling was painted by Michelangelo, has long served as a testament to the mixture of strong religious beliefs and the love of art which pervaded Renaissance Europe. The artist devoted four years to the work, which depicts important scenes from Genesis and other books of the Bible. Few visitors to MICHELANGELO'S CHAPEL failed to be moved by the artist's dedication to his subject, or his feeling for the nature of human struggle, suffering, and spiritual triumph.",
+      "display_text": "The beauty of Rome's Sistine Chapel, whose ceiling was painted by Michelangelo, has long served as a testament to the mixture of strong religious beliefs and the love of art which pervaded Renaissance Europe. The artist devoted four years to the work, which depicts important scenes from Genesis and other books of the Bible. Few visitors to MICHELANGELO'S CHAPEL failed to be moved by the artist's dedication to his subject, or his feeling for the nature of human struggle, suffering, and spiritual triumph.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MICHELANGELO'S CHAPEL2:1",
+      "key": "MICHELANGELO'S CHAPEL2",
+      "occurrence": 1,
+      "header_offset": 22819,
+      "body_offset": 22844,
+      "body_end": 22919,
+      "raw_body": "Increases the effect of CATHEDRALS, until the development of COMMUNISM.\r\n\r\n",
+      "template": "Increases the effect of CATHEDRALS, until the development of COMMUNISM.",
+      "display_text": "Increases the effect of CATHEDRALS, until the development of COMMUNISM.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:COPERNICUS' OBSERVATORY:1",
+      "key": "COPERNICUS' OBSERVATORY",
+      "occurrence": 1,
+      "header_offset": 22919,
+      "body_offset": 22945,
+      "body_end": 23503,
+      "raw_body": "Early in the 16th Century, Nicholas Copernicus rediscovered the heliocentric\r\ntheory of planetary motion, which is the belief -- now known to be fact -- that\r\nthe planets revolve around the Sun. The foundation of modern astronomy was this\r\ntheory and the meticulous scientific data collected by Copernicus in his\r\nOBSERVATORY, a small room in an East Prussian Cathedral spire. The methods of\r\nhis research and observation that led to his correct conclusion were also a\r\nrebirth of the scientific method and an important step in the advance of\r\nknowledge.\r\n\r\n",
+      "template": "Early in the 16th Century, Nicholas Copernicus rediscovered the heliocentric theory of planetary motion, which is the belief -- now known to be fact -- that the planets revolve around the Sun. The foundation of modern astronomy was this theory and the meticulous scientific data collected by Copernicus in his OBSERVATORY, a small room in an East Prussian Cathedral spire. The methods of his research and observation that led to his correct conclusion were also a rebirth of the scientific method and an important step in the advance of knowledge.",
+      "display_text": "Early in the 16th Century, Nicholas Copernicus rediscovered the heliocentric theory of planetary motion, which is the belief -- now known to be fact -- that the planets revolve around the Sun. The foundation of modern astronomy was this theory and the meticulous scientific data collected by Copernicus in his OBSERVATORY, a small room in an East Prussian Cathedral spire. The methods of his research and observation that led to his correct conclusion were also a rebirth of the scientific method and an important step in the advance of knowledge.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:COPERNICUS' OBSERVATORY2:1",
+      "key": "COPERNICUS' OBSERVATORY2",
+      "occurrence": 1,
+      "header_offset": 23503,
+      "body_offset": 23530,
+      "body_end": 23612,
+      "raw_body": "Doubles knowledge production in city, until the development of the AUTOMOBILE.\r\n\r\n",
+      "template": "Doubles knowledge production in city, until the development of the AUTOMOBILE.",
+      "display_text": "Doubles knowledge production in city, until the development of the AUTOMOBILE.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SHAKESPEARE'S THEATRE:1",
+      "key": "SHAKESPEARE'S THEATRE",
+      "occurrence": 1,
+      "header_offset": 23612,
+      "body_offset": 23636,
+      "body_end": 24103,
+      "raw_body": "Most of the plays of William Shakespeare were first performed at London's Globe\r\nTheatre during the 1600s. SHAKESPEARE'S THEATRE offered the people a diversion\r\nfrom their own troubles, delighting them instead with the tragedies, comedies,\r\nand triumphs acted out on stage. Similar theaters, such as the Comedie Francaise\r\nin Paris, and La Scala, the famed opera house of Milan, fulfilled similar\r\nroles, by offering entertainment to the citizens of their cities.\r\n\r\n",
+      "template": "Most of the plays of William Shakespeare were first performed at London's Globe Theatre during the 1600s. SHAKESPEARE'S THEATRE offered the people a diversion from their own troubles, delighting them instead with the tragedies, comedies, and triumphs acted out on stage. Similar theaters, such as the Comedie Francaise in Paris, and La Scala, the famed opera house of Milan, fulfilled similar roles, by offering entertainment to the citizens of their cities.",
+      "display_text": "Most of the plays of William Shakespeare were first performed at London's Globe Theatre during the 1600s. SHAKESPEARE'S THEATRE offered the people a diversion from their own troubles, delighting them instead with the tragedies, comedies, and triumphs acted out on stage. Similar theaters, such as the Comedie Francaise in Paris, and La Scala, the famed opera house of Milan, fulfilled similar roles, by offering entertainment to the citizens of their cities.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SHAKESPEARE'S THEATRE2:1",
+      "key": "SHAKESPEARE'S THEATRE2",
+      "occurrence": 1,
+      "header_offset": 24103,
+      "body_offset": 24128,
+      "body_end": 24209,
+      "raw_body": "All unhappy people in city are content, until the development of ELECTRONICS.\r\n\r\n",
+      "template": "All unhappy people in city are content, until the development of ELECTRONICS.",
+      "display_text": "All unhappy people in city are content, until the development of ELECTRONICS.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:ISAAC NEWTON'S COLLEGE:1",
+      "key": "ISAAC NEWTON'S COLLEGE",
+      "occurrence": 1,
+      "header_offset": 24209,
+      "body_offset": 24234,
+      "body_end": 24725,
+      "raw_body": "Sir Isaac Newton, a mathematician and physicist, is considered by many the\r\ngreatest scientist of all time. He is credited for many important discoveries\r\nincluding the laws of gravity, the color spectrum of light, calculus, fluid\r\ndynamics, and an understanding of ocean tides. He also built the first\r\nreflecting telescope. For 32 years he held an important teaching post on the\r\nfaculty of Cambridge University, continuing his own researches and instructing\r\na generation of students.\r\n\r\n",
+      "template": "Sir Isaac Newton, a mathematician and physicist, is considered by many the greatest scientist of all time. He is credited for many important discoveries including the laws of gravity, the color spectrum of light, calculus, fluid dynamics, and an understanding of ocean tides. He also built the first reflecting telescope. For 32 years he held an important teaching post on the faculty of Cambridge University, continuing his own researches and instructing a generation of students.",
+      "display_text": "Sir Isaac Newton, a mathematician and physicist, is considered by many the greatest scientist of all time. He is credited for many important discoveries including the laws of gravity, the color spectrum of light, calculus, fluid dynamics, and an understanding of ocean tides. He also built the first reflecting telescope. For 32 years he held an important teaching post on the faculty of Cambridge University, continuing his own researches and instructing a generation of students.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:ISAAC NEWTON'S COLLEGE2:1",
+      "key": "ISAAC NEWTON'S COLLEGE2",
+      "occurrence": 1,
+      "header_offset": 24725,
+      "body_offset": 24751,
+      "body_end": 24846,
+      "raw_body": "Increases the benefit of LIBRARIES+UNIVERSITIES, until the development of\r\nNUCLEAR FISSION.\r\n\r\n",
+      "template": "Increases the benefit of LIBRARIES+UNIVERSITIES, until the development of NUCLEAR FISSION.",
+      "display_text": "Increases the benefit of LIBRARIES+UNIVERSITIES, until the development of NUCLEAR FISSION.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:J.S.BACH'S CATHEDRAL:1",
+      "key": "J.S.BACH'S CATHEDRAL",
+      "occurrence": 1,
+      "header_offset": 24846,
+      "body_offset": 24869,
+      "body_end": 25342,
+      "raw_body": "Few composers were more prolific or beloved than Johann Sebastian Bach, the\r\nbest-known member of a gifted family of German musicians. Bach was perhaps the\r\nfinest proponent of the baroque style of music, as demonstrated in his numerous\r\nchoral and orchestral pieces. Bach was more renowned during his lifetime as an\r\norganist and music director of St. Thomas Church in Leipzig, Saxony. But since\r\nhis passing, his music has found a worldwide audience and appreciation.\r\n\r\n",
+      "template": "Few composers were more prolific or beloved than Johann Sebastian Bach, the best-known member of a gifted family of German musicians. Bach was perhaps the finest proponent of the baroque style of music, as demonstrated in his numerous choral and orchestral pieces. Bach was more renowned during his lifetime as an organist and music director of St. Thomas Church in Leipzig, Saxony. But since his passing, his music has found a worldwide audience and appreciation.",
+      "display_text": "Few composers were more prolific or beloved than Johann Sebastian Bach, the best-known member of a gifted family of German musicians. Bach was perhaps the finest proponent of the baroque style of music, as demonstrated in his numerous choral and orchestral pieces. Bach was more renowned during his lifetime as an organist and music director of St. Thomas Church in Leipzig, Saxony. But since his passing, his music has found a worldwide audience and appreciation.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:J.S.BACH'S CATHEDRAL2:1",
+      "key": "J.S.BACH'S CATHEDRAL2",
+      "occurrence": 1,
+      "header_offset": 25342,
+      "body_offset": 25366,
+      "body_end": 25422,
+      "raw_body": "Decreases unhappy people on continent by 2 per city.\r\n\r\n",
+      "template": "Decreases unhappy people on continent by 2 per city.",
+      "display_text": "Decreases unhappy people on continent by 2 per city.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:DARWIN'S VOYAGE:1",
+      "key": "DARWIN'S VOYAGE",
+      "occurrence": 1,
+      "header_offset": 25422,
+      "body_offset": 25440,
+      "body_end": 26087,
+      "raw_body": "Charles Darwin, the main proponent of the theory of organic evolution, built up\r\nmuch of his evidence for natural selection while aboard the H.M.S. Beagle on\r\nits five-year cruise around the world. DARWIN'S VOYAGE was instrumental not\r\nonly in the establishment of his theory, but also in the rigorous application\r\nof the scientific method to nature. Darwin published the theory and the evidence\r\nfor it in his major work, The Origin of Species. He was so complete and\r\npersuasive that he was criticized only on philosophical grounds, not\r\nscientific. His work opened many new lines of inquiry and triggered a wave of\r\nnew biological research.\r\n\r\n",
+      "template": "Charles Darwin, the main proponent of the theory of organic evolution, built up much of his evidence for natural selection while aboard the H.M.S. Beagle on its five-year cruise around the world. DARWIN'S VOYAGE was instrumental not only in the establishment of his theory, but also in the rigorous application of the scientific method to nature. Darwin published the theory and the evidence for it in his major work, The Origin of Species. He was so complete and persuasive that he was criticized only on philosophical grounds, not scientific. His work opened many new lines of inquiry and triggered a wave of new biological research.",
+      "display_text": "Charles Darwin, the main proponent of the theory of organic evolution, built up much of his evidence for natural selection while aboard the H.M.S. Beagle on its five-year cruise around the world. DARWIN'S VOYAGE was instrumental not only in the establishment of his theory, but also in the rigorous application of the scientific method to nature. Darwin published the theory and the evidence for it in his major work, The Origin of Species. He was so complete and persuasive that he was criticized only on philosophical grounds, not scientific. His work opened many new lines of inquiry and triggered a wave of new biological research.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:DARWIN'S VOYAGE2:1",
+      "key": "DARWIN'S VOYAGE2",
+      "occurrence": 1,
+      "header_offset": 26087,
+      "body_offset": 26106,
+      "body_end": 26146,
+      "raw_body": "Two immediate civilization advances.\r\n\r\n",
+      "template": "Two immediate civilization advances.",
+      "display_text": "Two immediate civilization advances.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:HOOVER DAM:1",
+      "key": "HOOVER DAM",
+      "occurrence": 1,
+      "header_offset": 26146,
+      "body_offset": 26159,
+      "body_end": 26672,
+      "raw_body": "For centuries mankind has been harnessing the power of rushing water to power\r\nwaterwheels, but more recently water was found useful for generating\r\nelectricity. To derive power from rivers, dams were built to assure a\r\ndependable supply of water, then the overflow was released through special\r\nchambers where the moving water turned giant turbines, generating electricity.\r\nThe HOOVER DAM was one of the earliest hydroelectric dams, taming the Colorado\r\nRiver to bring electricity to the deserts of Arizona.\r\n\r\n",
+      "template": "For centuries mankind has been harnessing the power of rushing water to power waterwheels, but more recently water was found useful for generating electricity. To derive power from rivers, dams were built to assure a dependable supply of water, then the overflow was released through special chambers where the moving water turned giant turbines, generating electricity. The HOOVER DAM was one of the earliest hydroelectric dams, taming the Colorado River to bring electricity to the deserts of Arizona.",
+      "display_text": "For centuries mankind has been harnessing the power of rushing water to power waterwheels, but more recently water was found useful for generating electricity. To derive power from rivers, dams were built to assure a dependable supply of water, then the overflow was released through special chambers where the moving water turned giant turbines, generating electricity. The HOOVER DAM was one of the earliest hydroelectric dams, taming the Colorado River to bring electricity to the deserts of Arizona.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:HOOVER DAM2:1",
+      "key": "HOOVER DAM2",
+      "occurrence": 1,
+      "header_offset": 26672,
+      "body_offset": 26686,
+      "body_end": 26742,
+      "raw_body": "Supplies Hydro power to all cities on the continent.\r\n\r\n",
+      "template": "Supplies Hydro power to all cities on the continent.",
+      "display_text": "Supplies Hydro power to all cities on the continent.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:WOMEN'S SUFFRAGE:1",
+      "key": "WOMEN'S SUFFRAGE",
+      "occurrence": 1,
+      "header_offset": 26742,
+      "body_offset": 26761,
+      "body_end": 27189,
+      "raw_body": "After many years of struggle, women in the United States won the right to vote\r\nin 1920 with the passage of the 19th amendment to the U.S. Constitution.  The\r\nachievement of WOMEN'S SUFFRAGE was accelerated by the excellent record of\r\nwomen in traditional male jobs during World War I. Full voting rights were\r\ngiven to women in Great Britain in 1928. Since then women have gained this\r\nright in most of the developed world.\r\n\r\n",
+      "template": "After many years of struggle, women in the United States won the right to vote in 1920 with the passage of the 19th amendment to the U.S. Constitution.  The achievement of WOMEN'S SUFFRAGE was accelerated by the excellent record of women in traditional male jobs during World War I. Full voting rights were given to women in Great Britain in 1928. Since then women have gained this right in most of the developed world.",
+      "display_text": "After many years of struggle, women in the United States won the right to vote in 1920 with the passage of the 19th amendment to the U.S. Constitution.  The achievement of WOMEN'S SUFFRAGE was accelerated by the excellent record of women in traditional male jobs during World War I. Full voting rights were given to women in Great Britain in 1928. Since then women have gained this right in most of the developed world.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:WOMEN'S SUFFRAGE2:1",
+      "key": "WOMEN'S SUFFRAGE2",
+      "occurrence": 1,
+      "header_offset": 27189,
+      "body_offset": 27209,
+      "body_end": 27298,
+      "raw_body": "Reduces unhappy people by one per unit not in home city under Republic or\r\nDemocracy.\r\n\r\n",
+      "template": "Reduces unhappy people by one per unit not in home city under Republic or Democracy.",
+      "display_text": "Reduces unhappy people by one per unit not in home city under Republic or Democracy.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MANHATTAN PROJECT:1",
+      "key": "MANHATTAN PROJECT",
+      "occurrence": 1,
+      "header_offset": 27298,
+      "body_offset": 27318,
+      "body_end": 27901,
+      "raw_body": "The atomic bomb derived its power from the sudden release of nuclear energy\r\nfollowing the splitting of heavy atomic nuclei. The MANHATTAN PROJECT, an\r\nintensive and costly research effort, developed the first atomic bombs during\r\nWorld War II. For a brief period the United States held a monopoly on these\r\nweapons. However, by 1949 the Soviet Union had also developed them, at least\r\npartly thanks to espionage that obtained much of the MANHATTAN PROJECT\r\nresearch. The nuclear standoff that resulted seems to have been largely\r\nresponsible for the absence of major wars since.\r\n\r\n",
+      "template": "The atomic bomb derived its power from the sudden release of nuclear energy following the splitting of heavy atomic nuclei. The MANHATTAN PROJECT, an intensive and costly research effort, developed the first atomic bombs during World War II. For a brief period the United States held a monopoly on these weapons. However, by 1949 the Soviet Union had also developed them, at least partly thanks to espionage that obtained much of the MANHATTAN PROJECT research. The nuclear standoff that resulted seems to have been largely responsible for the absence of major wars since.",
+      "display_text": "The atomic bomb derived its power from the sudden release of nuclear energy following the splitting of heavy atomic nuclei. The MANHATTAN PROJECT, an intensive and costly research effort, developed the first atomic bombs during World War II. For a brief period the United States held a monopoly on these weapons. However, by 1949 the Soviet Union had also developed them, at least partly thanks to espionage that obtained much of the MANHATTAN PROJECT research. The nuclear standoff that resulted seems to have been largely responsible for the absence of major wars since.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:MANHATTAN PROJECT2:1",
+      "key": "MANHATTAN PROJECT2",
+      "occurrence": 1,
+      "header_offset": 27901,
+      "body_offset": 27922,
+      "body_end": 27969,
+      "raw_body": "Allows the construction of nuclear weapons.\r\n\r\n",
+      "template": "Allows the construction of nuclear weapons.",
+      "display_text": "Allows the construction of nuclear weapons.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:UNITED NATIONS:1",
+      "key": "UNITED NATIONS",
+      "occurrence": 1,
+      "header_offset": 27969,
+      "body_offset": 27986,
+      "body_end": 28411,
+      "raw_body": "Established following the holocaust of World War II, the UNITED NATIONS is an\r\ninternational organization dedicated to promoting peace and security. It also\r\nattempts to achieve international cooperation in solving world problems\r\nconcerning the environment, economics, and cultures. Even when its peace\r\nkeeping role has not been effective, it has remained a forum for debate where\r\nall nations can voice their concerns.\r\n\r\n",
+      "template": "Established following the holocaust of World War II, the UNITED NATIONS is an international organization dedicated to promoting peace and security. It also attempts to achieve international cooperation in solving world problems concerning the environment, economics, and cultures. Even when its peace keeping role has not been effective, it has remained a forum for debate where all nations can voice their concerns.",
+      "display_text": "Established following the holocaust of World War II, the UNITED NATIONS is an international organization dedicated to promoting peace and security. It also attempts to achieve international cooperation in solving world problems concerning the environment, economics, and cultures. Even when its peace keeping role has not been effective, it has remained a forum for debate where all nations can voice their concerns.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:UNITED NATIONS2:1",
+      "key": "UNITED NATIONS2",
+      "occurrence": 1,
+      "header_offset": 28411,
+      "body_offset": 28429,
+      "body_end": 28489,
+      "raw_body": "Other civilizations always offer to make peace with you.\r\n\r\n",
+      "template": "Other civilizations always offer to make peace with you.",
+      "display_text": "Other civilizations always offer to make peace with you.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:APOLLO PROGRAM:1",
+      "key": "APOLLO PROGRAM",
+      "occurrence": 1,
+      "header_offset": 28489,
+      "body_offset": 28506,
+      "body_end": 28911,
+      "raw_body": "The APOLLO PROGRAM was begun by the United States in response to early Soviet\r\nsuccesses in space, and was intended to place men on the Moon. This was\r\ndramatically accomplished on July 20, 1969, when two American astronauts first\r\nset foot on the lunar landscape. Technology developed for the APOLLO PROGRAM\r\nwas later found to be invaluable in designing future space vehicles\r\nand orbital platforms.\r\n\r\n",
+      "template": "The APOLLO PROGRAM was begun by the United States in response to early Soviet successes in space, and was intended to place men on the Moon. This was dramatically accomplished on July 20, 1969, when two American astronauts first set foot on the lunar landscape. Technology developed for the APOLLO PROGRAM was later found to be invaluable in designing future space vehicles and orbital platforms.",
+      "display_text": "The APOLLO PROGRAM was begun by the United States in response to early Soviet successes in space, and was intended to place men on the Moon. This was dramatically accomplished on July 20, 1969, when two American astronauts first set foot on the lunar landscape. Technology developed for the APOLLO PROGRAM was later found to be invaluable in designing future space vehicles and orbital platforms.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:APOLLO PROGRAM2:1",
+      "key": "APOLLO PROGRAM2",
+      "occurrence": 1,
+      "header_offset": 28911,
+      "body_offset": 28929,
+      "body_end": 29008,
+      "raw_body": "Allows the construction of Spaceships. Makes all cities on the map visible.\r\n\r\n",
+      "template": "Allows the construction of Spaceships. Makes all cities on the map visible.",
+      "display_text": "Allows the construction of Spaceships. Makes all cities on the map visible.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SETI PROGRAM:1",
+      "key": "SETI PROGRAM",
+      "occurrence": 1,
+      "header_offset": 29008,
+      "body_offset": 29023,
+      "body_end": 29473,
+      "raw_body": "Is anybody Out There? Are we alone? The Search for Extraterrestrial\r\nIntelligence (SETI), initiated (officially, at least) in the U.S. during the\r\nlatter decades of the 20th Century, was not immediately successful in\r\ndetecting the presence of other intelligent life in the universe. However,\r\nthe research invested in the effort produced many useful spinoff benefits to\r\nastronomy, telecommunications, and other fields requiring high technology.\r\n\r\n",
+      "template": "Is anybody Out There? Are we alone? The Search for Extraterrestrial Intelligence (SETI), initiated (officially, at least) in the U.S. during the latter decades of the 20th Century, was not immediately successful in detecting the presence of other intelligent life in the universe. However, the research invested in the effort produced many useful spinoff benefits to astronomy, telecommunications, and other fields requiring high technology.",
+      "display_text": "Is anybody Out There? Are we alone? The Search for Extraterrestrial Intelligence (SETI), initiated (officially, at least) in the U.S. during the latter decades of the 20th Century, was not immediately successful in detecting the presence of other intelligent life in the universe. However, the research invested in the effort produced many useful spinoff benefits to astronomy, telecommunications, and other fields requiring high technology.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:SETI PROGRAM2:1",
+      "key": "SETI PROGRAM2",
+      "occurrence": 1,
+      "header_offset": 29473,
+      "body_offset": 29489,
+      "body_end": 29545,
+      "raw_body": "Increases knowledge production in all cities by 50%.\r\n\r\n",
+      "template": "Increases knowledge production in all cities by 50%.",
+      "display_text": "Increases knowledge production in all cities by 50%.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:CURE FOR CANCER:1",
+      "key": "CURE FOR CANCER",
+      "occurrence": 1,
+      "header_offset": 29545,
+      "body_offset": 29563,
+      "body_end": 29976,
+      "raw_body": "Cancer remains a terrifying and deadly plague on life, despite huge outlays\r\non research for a CURE. We have learned that there are many types of cancer,\r\nand that many factors seem capable of triggering it, but so far a remedy for\r\nthis scourge eludes us. A CURE FOR CANCER would end suffering and anguish\r\nbeyond measure, and give years of happy and productive life to millions of\r\npeople, otherwise doomed.\r\n\r\n",
+      "template": "Cancer remains a terrifying and deadly plague on life, despite huge outlays on research for a CURE. We have learned that there are many types of cancer, and that many factors seem capable of triggering it, but so far a remedy for this scourge eludes us. A CURE FOR CANCER would end suffering and anguish beyond measure, and give years of happy and productive life to millions of people, otherwise doomed.",
+      "display_text": "Cancer remains a terrifying and deadly plague on life, despite huge outlays on research for a CURE. We have learned that there are many types of cancer, and that many factors seem capable of triggering it, but so far a remedy for this scourge eludes us. A CURE FOR CANCER would end suffering and anguish beyond measure, and give years of happy and productive life to millions of people, otherwise doomed.",
+      "placeholders": []
+    },
+    {
+      "id": "BLURB1:CURE FOR CANCER2:1",
+      "key": "CURE FOR CANCER2",
+      "occurrence": 1,
+      "header_offset": 29976,
+      "body_offset": 29995,
+      "body_end": 30029,
+      "raw_body": "+1 happy citizen in each city.\r\n\r\n",
+      "template": "+1 happy citizen in each city.",
+      "display_text": "+1 happy citizen in each city.",
+      "placeholders": []
+    }
+  ],
+  "lookup": {
+    "PALACE": {
+      "entry_id": "BLURB1:PALACE:1",
+      "method": "original_cached_offset"
+    },
+    "PALACE2": {
+      "entry_id": "BLURB1:PALACE2:1",
+      "method": "original_cached_offset"
+    },
+    "BARRACKS": {
+      "entry_id": "BLURB1:BARRACKS:1",
+      "method": "original_cached_offset"
+    },
+    "BARRACKS2": {
+      "entry_id": "BLURB1:BARRACKS2:1",
+      "method": "original_cached_offset"
+    },
+    "GRANARY": {
+      "entry_id": "BLURB1:GRANARY:1",
+      "method": "original_cached_offset"
+    },
+    "GRANARY2": {
+      "entry_id": "BLURB1:GRANARY2:1",
+      "method": "original_cached_offset"
+    },
+    "TEMPLE": {
+      "entry_id": "BLURB1:TEMPLE:1",
+      "method": "original_cached_offset"
+    },
+    "TEMPLE2": {
+      "entry_id": "BLURB1:TEMPLE2:1",
+      "method": "original_cached_offset"
+    },
+    "MARKETPLACE": {
+      "entry_id": "BLURB1:MARKETPLACE:1",
+      "method": "original_cached_offset"
+    },
+    "MARKETPLACE2": {
+      "entry_id": "BLURB1:MARKETPLACE2:1",
+      "method": "original_cached_offset"
+    },
+    "LIBRARY": {
+      "entry_id": "BLURB1:LIBRARY:1",
+      "method": "original_cached_offset"
+    },
+    "LIBRARY2": {
+      "entry_id": "BLURB1:LIBRARY2:1",
+      "method": "original_cached_offset"
+    },
+    "COURTHOUSE": {
+      "entry_id": "BLURB1:COURTHOUSE:1",
+      "method": "original_cached_offset"
+    },
+    "COURTHOUSE2": {
+      "entry_id": "BLURB1:COURTHOUSE2:1",
+      "method": "original_cached_offset"
+    },
+    "CITY WALLS": {
+      "entry_id": "BLURB1:CITY WALLS:1",
+      "method": "original_cached_offset"
+    },
+    "CITY WALLS2": {
+      "entry_id": "BLURB1:CITY WALLS2:1",
+      "method": "original_cached_offset"
+    },
+    "AQUEDUCT": {
+      "entry_id": "BLURB1:AQUEDUCT:1",
+      "method": "original_cached_offset"
+    },
+    "AQUEDUCT2": {
+      "entry_id": "BLURB1:AQUEDUCT2:1",
+      "method": "original_cached_offset"
+    },
+    "BANK": {
+      "entry_id": "BLURB1:BANK:1",
+      "method": "original_cached_offset"
+    },
+    "BANK2": {
+      "entry_id": "BLURB1:BANK2:1",
+      "method": "original_cached_offset"
+    },
+    "CATHEDRAL": {
+      "entry_id": "BLURB1:CATHEDRAL:1",
+      "method": "original_cached_offset"
+    },
+    "CATHEDRAL2": {
+      "entry_id": "BLURB1:CATHEDRAL2:1",
+      "method": "original_cached_offset"
+    },
+    "UNIVERSITY": {
+      "entry_id": "BLURB1:UNIVERSITY:1",
+      "method": "original_cached_offset"
+    },
+    "UNIVERSITY2": {
+      "entry_id": "BLURB1:UNIVERSITY2:1",
+      "method": "original_cached_offset"
+    },
+    "COLOSSEUM": {
+      "entry_id": "BLURB1:COLOSSEUM:1",
+      "method": "original_cached_offset"
+    },
+    "COLOSSEUM2": {
+      "entry_id": "BLURB1:COLOSSEUM2:1",
+      "method": "original_cached_offset"
+    },
+    "RECYCLING CNTR.": {
+      "entry_id": "BLURB1:RECYCLING CNTR.:1",
+      "method": "original_cached_offset"
+    },
+    "RECYCLING CNTR.2": {
+      "entry_id": "BLURB1:RECYCLING CNTR.2:1",
+      "method": "original_cached_offset"
+    },
+    "FACTORY": {
+      "entry_id": "BLURB1:FACTORY:1",
+      "method": "original_cached_offset"
+    },
+    "FACTORY2": {
+      "entry_id": "BLURB1:FACTORY2:1",
+      "method": "original_cached_offset"
+    },
+    "MFG. PLANT": {
+      "entry_id": "BLURB1:MFG. PLANT:1",
+      "method": "original_cached_offset"
+    },
+    "MFG. PLANT2": {
+      "entry_id": "BLURB1:MFG. PLANT2:1",
+      "method": "original_cached_offset"
+    },
+    "POWER PLANT": {
+      "entry_id": "BLURB1:POWER PLANT:1",
+      "method": "original_cached_offset"
+    },
+    "POWER PLANT2": {
+      "entry_id": "BLURB1:POWER PLANT2:1",
+      "method": "original_cached_offset"
+    },
+    "HYDRO PLANT": {
+      "entry_id": "BLURB1:HYDRO PLANT:1",
+      "method": "original_cached_offset"
+    },
+    "HYDRO PLANT2": {
+      "entry_id": "BLURB1:HYDRO PLANT2:1",
+      "method": "original_cached_offset"
+    },
+    "NUCLEAR PLANT": {
+      "entry_id": "BLURB1:NUCLEAR PLANT:1",
+      "method": "original_cached_offset"
+    },
+    "NUCLEAR PLANT2": {
+      "entry_id": "BLURB1:NUCLEAR PLANT2:1",
+      "method": "original_cached_offset"
+    },
+    "MASS TRANSIT": {
+      "entry_id": "BLURB1:MASS TRANSIT:1",
+      "method": "original_cached_offset"
+    },
+    "MASS TRANSIT2": {
+      "entry_id": "BLURB1:MASS TRANSIT2:1",
+      "method": "original_cached_offset"
+    },
+    "SDI DEFENSE": {
+      "entry_id": "BLURB1:SDI DEFENSE:1",
+      "method": "original_cached_offset"
+    },
+    "SDI DEFENSE2": {
+      "entry_id": "BLURB1:SDI DEFENSE2:1",
+      "method": "original_cached_offset"
+    },
+    "SS MODULE": {
+      "entry_id": "BLURB1:SS MODULE:1",
+      "method": "original_cached_offset"
+    },
+    "SS MODULE2": {
+      "entry_id": "BLURB1:SS MODULE2:1",
+      "method": "original_cached_offset"
+    },
+    "SS COMPONENT": {
+      "entry_id": "BLURB1:SS COMPONENT:1",
+      "method": "original_cached_offset"
+    },
+    "SS COMPONENT2": {
+      "entry_id": "BLURB1:SS COMPONENT2:1",
+      "method": "original_cached_offset"
+    },
+    "SS STRUCTURAL": {
+      "entry_id": "BLURB1:SS STRUCTURAL:1",
+      "method": "original_cached_offset"
+    },
+    "SS STRUCTURAL2": {
+      "entry_id": "BLURB1:SS STRUCTURAL2:1",
+      "method": "original_cached_offset"
+    },
+    "PYRAMIDS": {
+      "entry_id": "BLURB1:PYRAMIDS:1",
+      "method": "original_cached_offset"
+    },
+    "PYRAMIDS2": {
+      "entry_id": "BLURB1:PYRAMIDS2:1",
+      "method": "original_cached_offset"
+    },
+    "HANGING GARDENS": {
+      "entry_id": "BLURB1:HANGING GARDENS:1",
+      "method": "original_cached_offset"
+    },
+    "HANGING GARDENS2": {
+      "entry_id": "BLURB1:HANGING GARDENS2:1",
+      "method": "original_cached_offset"
+    },
+    "COLOSSUS": {
+      "entry_id": "BLURB1:COLOSSUS:1",
+      "method": "original_cached_offset"
+    },
+    "COLOSSUS2": {
+      "entry_id": "BLURB1:COLOSSUS2:1",
+      "method": "original_cached_offset"
+    },
+    "LIGHTHOUSE": {
+      "entry_id": "BLURB1:LIGHTHOUSE:1",
+      "method": "original_cached_offset"
+    },
+    "LIGHTHOUSE2": {
+      "entry_id": "BLURB1:LIGHTHOUSE2:1",
+      "method": "original_cached_offset"
+    },
+    "GREAT LIBRARY": {
+      "entry_id": "BLURB1:GREAT LIBRARY:1",
+      "method": "original_cached_offset"
+    },
+    "GREAT LIBRARY2": {
+      "entry_id": "BLURB1:GREAT LIBRARY2:1",
+      "method": "original_cached_offset"
+    },
+    "ORACLE": {
+      "entry_id": "BLURB1:ORACLE:1",
+      "method": "original_cached_offset"
+    },
+    "ORACLE2": {
+      "entry_id": "BLURB1:ORACLE2:1",
+      "method": "original_cached_offset"
+    },
+    "GREAT WALL": {
+      "entry_id": "BLURB1:GREAT WALL:1",
+      "method": "original_cached_offset"
+    },
+    "GREAT WALL2": {
+      "entry_id": "BLURB1:GREAT WALL2:1",
+      "method": "original_cached_offset"
+    },
+    "MAGELLAN'S EXPEDITION": {
+      "entry_id": "BLURB1:MAGELLAN'S EXPEDITION:1",
+      "method": "original_cached_offset"
+    },
+    "MAGELLAN'S EXPEDITION2": {
+      "entry_id": "BLURB1:MAGELLAN'S EXPEDITION2:1",
+      "method": "original_cached_offset"
+    },
+    "MICHELANGELO'S CHAPEL": {
+      "entry_id": "BLURB1:MICHELANGELO'S CHAPEL:1",
+      "method": "original_cached_offset"
+    },
+    "MICHELANGELO'S CHAPEL2": {
+      "entry_id": "BLURB1:MICHELANGELO'S CHAPEL2:1",
+      "method": "original_cached_offset"
+    },
+    "COPERNICUS' OBSERVATORY": {
+      "entry_id": "BLURB1:COPERNICUS' OBSERVATORY:1",
+      "method": "original_cached_offset"
+    },
+    "COPERNICUS' OBSERVATORY2": {
+      "entry_id": "BLURB1:COPERNICUS' OBSERVATORY2:1",
+      "method": "original_cached_offset"
+    },
+    "SHAKESPEARE'S THEATRE": {
+      "entry_id": "BLURB1:SHAKESPEARE'S THEATRE:1",
+      "method": "original_cached_offset"
+    },
+    "SHAKESPEARE'S THEATRE2": {
+      "entry_id": "BLURB1:SHAKESPEARE'S THEATRE2:1",
+      "method": "original_cached_offset"
+    },
+    "ISAAC NEWTON'S COLLEGE": {
+      "entry_id": "BLURB1:ISAAC NEWTON'S COLLEGE:1",
+      "method": "original_cached_offset"
+    },
+    "ISAAC NEWTON'S COLLEGE2": {
+      "entry_id": "BLURB1:ISAAC NEWTON'S COLLEGE2:1",
+      "method": "original_cached_offset"
+    },
+    "J.S.BACH'S CATHEDRAL": {
+      "entry_id": "BLURB1:J.S.BACH'S CATHEDRAL:1",
+      "method": "original_cached_offset"
+    },
+    "J.S.BACH'S CATHEDRAL2": {
+      "entry_id": "BLURB1:J.S.BACH'S CATHEDRAL2:1",
+      "method": "original_cached_offset"
+    },
+    "DARWIN'S VOYAGE": {
+      "entry_id": "BLURB1:DARWIN'S VOYAGE:1",
+      "method": "original_cached_offset"
+    },
+    "DARWIN'S VOYAGE2": {
+      "entry_id": "BLURB1:DARWIN'S VOYAGE2:1",
+      "method": "original_cached_offset"
+    },
+    "HOOVER DAM": {
+      "entry_id": "BLURB1:HOOVER DAM:1",
+      "method": "original_cached_offset"
+    },
+    "HOOVER DAM2": {
+      "entry_id": "BLURB1:HOOVER DAM2:1",
+      "method": "original_cached_offset"
+    },
+    "WOMEN'S SUFFRAGE": {
+      "entry_id": "BLURB1:WOMEN'S SUFFRAGE:1",
+      "method": "original_cached_offset"
+    },
+    "WOMEN'S SUFFRAGE2": {
+      "entry_id": "BLURB1:WOMEN'S SUFFRAGE2:1",
+      "method": "original_cached_offset"
+    },
+    "MANHATTAN PROJECT": {
+      "entry_id": "BLURB1:MANHATTAN PROJECT:1",
+      "method": "original_cached_offset"
+    },
+    "MANHATTAN PROJECT2": {
+      "entry_id": "BLURB1:MANHATTAN PROJECT2:1",
+      "method": "original_cached_offset"
+    },
+    "UNITED NATIONS": {
+      "entry_id": "BLURB1:UNITED NATIONS:1",
+      "method": "original_cached_offset"
+    },
+    "UNITED NATIONS2": {
+      "entry_id": "BLURB1:UNITED NATIONS2:1",
+      "method": "original_cached_offset"
+    },
+    "APOLLO PROGRAM": {
+      "entry_id": "BLURB1:APOLLO PROGRAM:1",
+      "method": "original_cached_offset"
+    },
+    "APOLLO PROGRAM2": {
+      "entry_id": "BLURB1:APOLLO PROGRAM2:1",
+      "method": "original_cached_offset"
+    },
+    "SETI PROGRAM": {
+      "entry_id": "BLURB1:SETI PROGRAM:1",
+      "method": "original_cached_offset"
+    },
+    "SETI PROGRAM2": {
+      "entry_id": "BLURB1:SETI PROGRAM2:1",
+      "method": "original_cached_offset"
+    },
+    "CURE FOR CANCER": {
+      "entry_id": "BLURB1:CURE FOR CANCER:1",
+      "method": "original_cached_offset"
+    },
+    "CURE FOR CANCER2": {
+      "entry_id": "BLURB1:CURE FOR CANCER2:1",
+      "method": "first_section_scan"
+    }
+  },
+  "sentinels": [
+    {
+      "id": "BLURB1:END:1",
+      "key": "END",
+      "occurrence": 1,
+      "header_offset": 30029,
+      "body_offset": 30035,
+      "body_end": 30036,
+      "raw_body": "\u001a"
+    }
+  ],
+  "format": "indexed_named_sections",
+  "excluded_binary_prefix_bytes": 530,
+  "excluded_prefix_sha256": "b025f50690b60be1b6ffbacf3ff813e1d99ac0f3b2186a5f97b30bf7d402469e"
+}

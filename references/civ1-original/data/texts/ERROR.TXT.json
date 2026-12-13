@@ -1,0 +1,216 @@
+{
+  "source_file": "ERROR.TXT",
+  "sha256": "7eca9ef6ce48f840f8108c3179cfc61e2a634d0732a85a51caef5e7d1e24fdc5",
+  "bytes": 1823,
+  "encoding": "cp437",
+  "entries": [
+    {
+      "id": "ERROR:ZOC:1",
+      "key": "ZOC",
+      "occurrence": 1,
+      "header_offset": 530,
+      "body_offset": 536,
+      "body_end": 787,
+      "raw_body": "A unit may not move from one square^\r\nadjacent to an enemy unit to another^\r\nsquare also adjacent to an enemy unit.^\r\nException: Diplomats, Caravans, Naval and^\r\nAir units; entering and exiting a city.^\r\nSee pg. 34 in the manual for more details.^\r\n\r\n",
+      "template": "A unit may not move from one square^ adjacent to an enemy unit to another^ square also adjacent to an enemy unit.^ Exception: Diplomats, Caravans, Naval and^ Air units; entering and exiting a city.^ See pg. 34 in the manual for more details.^",
+      "display_text": "A unit may not move from one square\nadjacent to an enemy unit to another\nsquare also adjacent to an enemy unit.\nException: Diplomats, Caravans, Naval and\nAir units; entering and exiting a city.\nSee pg. 34 in the manual for more details.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:TRIREME:1",
+      "key": "TRIREME",
+      "occurrence": 1,
+      "header_offset": 787,
+      "body_offset": 797,
+      "body_end": 905,
+      "raw_body": "Your trireme has been lost at sea.^\r\nA trireme may be lost if it does not^\r\nend its turn close to land.^\r\n\r\n",
+      "template": "Your trireme has been lost at sea.^ A trireme may be lost if it does not^ end its turn close to land.^",
+      "display_text": "Your trireme has been lost at sea.\nA trireme may be lost if it does not\nend its turn close to land.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:FUEL:1",
+      "key": "FUEL",
+      "occurrence": 1,
+      "header_offset": 905,
+      "body_offset": 912,
+      "body_end": 1096,
+      "raw_body": "Your air unit has run out of fuel.^\r\nFighter/Nuclear units must return^\r\nto a city or Carrier at the end of^\r\neach turn. Bomber units must return^\r\nat the end of their second turn.\r\n\r\n",
+      "template": "Your air unit has run out of fuel.^ Fighter/Nuclear units must return^ to a city or Carrier at the end of^ each turn. Bomber units must return^ at the end of their second turn.",
+      "display_text": "Your air unit has run out of fuel.\nFighter/Nuclear units must return\nto a city or Carrier at the end of\neach turn. Bomber units must return\nat the end of their second turn.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:AMPHIB:1",
+      "key": "AMPHIB",
+      "occurrence": 1,
+      "header_offset": 1096,
+      "body_offset": 1105,
+      "body_end": 1177,
+      "raw_body": "Ground units must be put ashore before^\r\nthey can engage in combat.^\r\n\r\n",
+      "template": "Ground units must be put ashore before^ they can engage in combat.^",
+      "display_text": "Ground units must be put ashore before\nthey can engage in combat.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:FIGHTER:1",
+      "key": "FIGHTER",
+      "occurrence": 1,
+      "header_offset": 1177,
+      "body_offset": 1187,
+      "body_end": 1232,
+      "raw_body": "Only FIGHTER units may attack AIR units.^\r\n\r\n",
+      "template": "Only FIGHTER units may attack AIR units.^",
+      "display_text": "Only FIGHTER units may attack AIR units.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:OCCUPY:1",
+      "key": "OCCUPY",
+      "occurrence": 1,
+      "header_offset": 1232,
+      "body_offset": 1241,
+      "body_end": 1289,
+      "raw_body": "Only GROUND units may occupy an enemy city.^\r\n\r\n",
+      "template": "Only GROUND units may occupy an enemy city.^",
+      "display_text": "Only GROUND units may occupy an enemy city.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:PILLAGE:1",
+      "key": "PILLAGE",
+      "occurrence": 1,
+      "header_offset": 1289,
+      "body_offset": 1299,
+      "body_end": 1402,
+      "raw_body": "City squares may not be pillaged.^\r\nDiplomat, Caravan, Fighter, and^\r\nNaval units may not pillage.^\r\n\r\n",
+      "template": "City squares may not be pillaged.^ Diplomat, Caravan, Fighter, and^ Naval units may not pillage.^",
+      "display_text": "City squares may not be pillaged.\nDiplomat, Caravan, Fighter, and\nNaval units may not pillage.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:SETTLERS:1",
+      "key": "SETTLERS",
+      "occurrence": 1,
+      "header_offset": 1402,
+      "body_offset": 1413,
+      "body_end": 1473,
+      "raw_body": "This function may only be performed^\r\nby Settler units.^\r\n\r\n",
+      "template": "This function may only be performed^ by Settler units.^",
+      "display_text": "This function may only be performed\nby Settler units.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:NOWATER:1",
+      "key": "NOWATER",
+      "occurrence": 1,
+      "header_offset": 1473,
+      "body_offset": 1483,
+      "body_end": 1638,
+      "raw_body": "This square has no access to water.^\r\nAn irrigated square must be adjacent^\r\nto a RIVER or OCEAN square or a pre-^\r\nviously irrigated non-city square.^\r\n\r\n",
+      "template": "This square has no access to water.^ An irrigated square must be adjacent^ to a RIVER or OCEAN square or a pre-^ viously irrigated non-city square.^",
+      "display_text": "This square has no access to water.\nAn irrigated square must be adjacent\nto a RIVER or OCEAN square or a pre-\nviously irrigated non-city square.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:NOMINE:1",
+      "key": "NOMINE",
+      "occurrence": 1,
+      "header_offset": 1638,
+      "body_offset": 1647,
+      "body_end": 1686,
+      "raw_body": "This terrain type cannot be mined.^\r\n\r\n",
+      "template": "This terrain type cannot be mined.^",
+      "display_text": "This terrain type cannot be mined.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:NOIRR:1",
+      "key": "NOIRR",
+      "occurrence": 1,
+      "header_offset": 1686,
+      "body_offset": 1694,
+      "body_end": 1737,
+      "raw_body": "This terrain type cannot be irrigated.^\r\n\r\n",
+      "template": "This terrain type cannot be irrigated.^",
+      "display_text": "This terrain type cannot be irrigated.",
+      "placeholders": []
+    },
+    {
+      "id": "ERROR:ADDCITY:1",
+      "key": "ADDCITY",
+      "occurrence": 1,
+      "header_offset": 1737,
+      "body_offset": 1747,
+      "body_end": 1816,
+      "raw_body": "Settlers may not be added to cities^\r\nwith a size of 10 or more.^\r\n\r\n",
+      "template": "Settlers may not be added to cities^ with a size of 10 or more.^",
+      "display_text": "Settlers may not be added to cities\nwith a size of 10 or more.",
+      "placeholders": []
+    }
+  ],
+  "lookup": {
+    "ZOC": {
+      "entry_id": "ERROR:ZOC:1",
+      "method": "original_cached_offset"
+    },
+    "TRIREME": {
+      "entry_id": "ERROR:TRIREME:1",
+      "method": "original_cached_offset"
+    },
+    "FUEL": {
+      "entry_id": "ERROR:FUEL:1",
+      "method": "original_cached_offset"
+    },
+    "AMPHIB": {
+      "entry_id": "ERROR:AMPHIB:1",
+      "method": "original_cached_offset"
+    },
+    "FIGHTER": {
+      "entry_id": "ERROR:FIGHTER:1",
+      "method": "original_cached_offset"
+    },
+    "OCCUPY": {
+      "entry_id": "ERROR:OCCUPY:1",
+      "method": "original_cached_offset"
+    },
+    "PILLAGE": {
+      "entry_id": "ERROR:PILLAGE:1",
+      "method": "original_cached_offset"
+    },
+    "SETTLERS": {
+      "entry_id": "ERROR:SETTLERS:1",
+      "method": "original_cached_offset"
+    },
+    "NOWATER": {
+      "entry_id": "ERROR:NOWATER:1",
+      "method": "original_cached_offset"
+    },
+    "NOMINE": {
+      "entry_id": "ERROR:NOMINE:1",
+      "method": "first_section_scan"
+    },
+    "NOIRR": {
+      "entry_id": "ERROR:NOIRR:1",
+      "method": "first_section_scan"
+    },
+    "ADDCITY": {
+      "entry_id": "ERROR:ADDCITY:1",
+      "method": "first_section_scan"
+    }
+  },
+  "sentinels": [
+    {
+      "id": "ERROR:END:1",
+      "key": "END",
+      "occurrence": 1,
+      "header_offset": 1816,
+      "body_offset": 1822,
+      "body_end": 1823,
+      "raw_body": "\u001a"
+    }
+  ],
+  "format": "indexed_named_sections",
+  "excluded_binary_prefix_bytes": 530,
+  "excluded_prefix_sha256": "1f76790f7a5b32dab1be54c7ecb80a5835db12aa5f61b2100dbf80931013ae65"
+}

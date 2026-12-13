@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "records": [
+    {
+      "id": 0,
+      "name": "Anarchy",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172636,
+        "offset_hex": "0x2a25c",
+        "length": 8,
+        "sha256": "3bc0e7ee98184b9ba2f03e9c173afee154a84a02ee748e30d22efd6d03351800"
+      },
+      "text_entry_ids": [
+        "BLURB4:ANARCHY:1",
+        "BLURB4:ANARCHY2:1"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Despotism",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172644,
+        "offset_hex": "0x2a264",
+        "length": 10,
+        "sha256": "37c2fe8674eedb877ffb5e27286848793d5d823eb157c7c69a91b3858b98f51e"
+      },
+      "text_entry_ids": [
+        "BLURB4:DESPOTISM:1",
+        "BLURB4:DESPOTISM2:1"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Monarchy",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172654,
+        "offset_hex": "0x2a26e",
+        "length": 9,
+        "sha256": "b12679b73fac05f151431a4b5ff478d53c617d8c52899ab7447d646e8289ab52"
+      },
+      "text_entry_ids": [
+        "BLURB4:MONARCHY:1",
+        "BLURB4:MONARCHY2:1"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Communist",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172663,
+        "offset_hex": "0x2a277",
+        "length": 10,
+        "sha256": "983d9f5c1f1ffb529eee05d48a5f35ffcc90a470ddd95b40d4f7b63489aea05a"
+      },
+      "text_entry_ids": [
+        "BLURB4:COMMUNISM:1",
+        "BLURB4:COMMUNISM2:1"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Republic",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172673,
+        "offset_hex": "0x2a281",
+        "length": 9,
+        "sha256": "97ca53dde90fb9169c3476ffda1523384408949b2fc9b66206dc1de1f2ca0d87"
+      },
+      "text_entry_ids": [
+        "BLURB4:REPUBLIC:1",
+        "BLURB4:REPUBLIC2:1"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Democratic",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172682,
+        "offset_hex": "0x2a28a",
+        "length": 11,
+        "sha256": "24a1e36cb095916320590fd716c11a4bd79e8b6b478dbdf89cb1227944631f4f"
+      },
+      "text_entry_ids": [
+        "BLURB4:DEMOCRACY:1",
+        "BLURB4:DEMOCRACY2:1"
+      ]
+    }
+  ]
+}

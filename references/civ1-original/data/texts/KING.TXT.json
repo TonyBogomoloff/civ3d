@@ -1,0 +1,1067 @@
+{
+  "source_file": "KING.TXT",
+  "sha256": "12f21554a87212d1e65ab1184d86b58474233f434cf91960824459b647fb1e16",
+  "bytes": 8535,
+  "encoding": "cp437",
+  "entries": [
+    {
+      "id": "KING:NEWSA:1",
+      "key": "NEWSA",
+      "occurrence": 1,
+      "header_offset": 530,
+      "body_offset": 538,
+      "body_end": 570,
+      "raw_body": "Lions Defeat Gladiators 7-0!\r\n\r\n",
+      "template": "Lions Defeat Gladiators 7-0!",
+      "display_text": "Lions Defeat Gladiators 7-0!",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSB:1",
+      "key": "NEWSB",
+      "occurrence": 1,
+      "header_offset": 570,
+      "body_offset": 578,
+      "body_end": 610,
+      "raw_body": "Mayor fiddles as city burns!\r\n\r\n",
+      "template": "Mayor fiddles as city burns!",
+      "display_text": "Mayor fiddles as city burns!",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSC:1",
+      "key": "NEWSC",
+      "occurrence": 1,
+      "header_offset": 610,
+      "body_offset": 618,
+      "body_end": 653,
+      "raw_body": "Earth is round Columbus claims!\r\n\r\n",
+      "template": "Earth is round Columbus claims!",
+      "display_text": "Earth is round Columbus claims!",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSD:1",
+      "key": "NEWSD",
+      "occurrence": 1,
+      "header_offset": 653,
+      "body_offset": 661,
+      "body_end": 694,
+      "raw_body": "Latest Olympic Games results!\r\n\r\n",
+      "template": "Latest Olympic Games results!",
+      "display_text": "Latest Olympic Games results!",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSE:1",
+      "key": "NEWSE",
+      "occurrence": 1,
+      "header_offset": 694,
+      "body_offset": 702,
+      "body_end": 740,
+      "raw_body": "Attila sorry for misunderstanding.\r\n\r\n",
+      "template": "Attila sorry for misunderstanding.",
+      "display_text": "Attila sorry for misunderstanding.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSF:1",
+      "key": "NEWSF",
+      "occurrence": 1,
+      "header_offset": 740,
+      "body_offset": 748,
+      "body_end": 790,
+      "raw_body": "Cleopatra's beauty secrets! Section B.\r\n\r\n",
+      "template": "Cleopatra's beauty secrets! Section B.",
+      "display_text": "Cleopatra's beauty secrets! Section B.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSG:1",
+      "key": "NEWSG",
+      "occurrence": 1,
+      "header_offset": 790,
+      "body_offset": 798,
+      "body_end": 840,
+      "raw_body": "Iliad tops bestseller list, see BOOKS.\r\n\r\n",
+      "template": "Iliad tops bestseller list, see BOOKS.",
+      "display_text": "Iliad tops bestseller list, see BOOKS.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSH:1",
+      "key": "NEWSH",
+      "occurrence": 1,
+      "header_offset": 840,
+      "body_offset": 848,
+      "body_end": 891,
+      "raw_body": "Crusade ends in disaster, Press blamed.\r\n\r\n",
+      "template": "Crusade ends in disaster, Press blamed.",
+      "display_text": "Crusade ends in disaster, Press blamed.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSI:1",
+      "key": "NEWSI",
+      "occurrence": 1,
+      "header_offset": 891,
+      "body_offset": 899,
+      "body_end": 940,
+      "raw_body": "Renaissance imminent, scholars claim.\r\n\r\n",
+      "template": "Renaissance imminent, scholars claim.",
+      "display_text": "Renaissance imminent, scholars claim.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSJ:1",
+      "key": "NEWSJ",
+      "occurrence": 1,
+      "header_offset": 940,
+      "body_offset": 948,
+      "body_end": 986,
+      "raw_body": "We Love King? Latest poll results.\r\n\r\n",
+      "template": "We Love King? Latest poll results.",
+      "display_text": "We Love King? Latest poll results.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSK:1",
+      "key": "NEWSK",
+      "occurrence": 1,
+      "header_offset": 986,
+      "body_offset": 994,
+      "body_end": 1035,
+      "raw_body": "Rain, Rain, more Rain! Noah predicts.\r\n\r\n",
+      "template": "Rain, Rain, more Rain! Noah predicts.",
+      "display_text": "Rain, Rain, more Rain! Noah predicts.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSL:1",
+      "key": "NEWSL",
+      "occurrence": 1,
+      "header_offset": 1035,
+      "body_offset": 1043,
+      "body_end": 1085,
+      "raw_body": "Great Wall damaged, Vandals suspected.\r\n\r\n",
+      "template": "Great Wall damaged, Vandals suspected.",
+      "display_text": "Great Wall damaged, Vandals suspected.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSM:1",
+      "key": "NEWSM",
+      "occurrence": 1,
+      "header_offset": 1085,
+      "body_offset": 1093,
+      "body_end": 1140,
+      "raw_body": "Nostradamus fortells future: Trouble ahead!\r\n\r\n",
+      "template": "Nostradamus fortells future: Trouble ahead!",
+      "display_text": "Nostradamus fortells future: Trouble ahead!",
+      "placeholders": []
+    },
+    {
+      "id": "KING:NEWSN:1",
+      "key": "NEWSN",
+      "occurrence": 1,
+      "header_offset": 1140,
+      "body_offset": 1148,
+      "body_end": 1189,
+      "raw_body": "Marie Antionette's diet secret: Cake!\r\n\r\n",
+      "template": "Marie Antionette's diet secret: Cake!",
+      "display_text": "Marie Antionette's diet secret: Cake!",
+      "placeholders": []
+    },
+    {
+      "id": "KING:EXCHANGE:1",
+      "key": "EXCHANGE",
+      "occurrence": 1,
+      "header_offset": 1189,
+      "body_offset": 1200,
+      "body_end": 1396,
+      "raw_body": "'We note that your primitive civil-^\r\nization has not even discovered^\r\n$RPLC1. Do you care^\r\nto exchange knowledge with us?'^\r\n_'No, we do not need $RPLC1.'^\r\n_'OK, let's exchange knowledge.'\r\n\r\n",
+      "template": "'We note that your primitive civil-^ ization has not even discovered^ $RPLC1. Do you care^ to exchange knowledge with us?'^ _'No, we do not need $RPLC1.'^ _'OK, let's exchange knowledge.'",
+      "display_text": "'We note that your primitive civil-\nization has not even discovered\n$RPLC1. Do you care\nto exchange knowledge with us?'\n_'No, we do not need $RPLC1.'\n_'OK, let's exchange knowledge.'",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:CANCEL:1",
+      "key": "CANCEL",
+      "occurrence": 1,
+      "header_offset": 1396,
+      "body_offset": 1405,
+      "body_end": 1584,
+      "raw_body": "You have made peace with our evil^\r\nneighbors: the $THEM.^\r\nWe $RPLC1 you cancel this treaty^\r\nat once!^\r\n_'Never, the $THEM are our friends.'^\r\n_Cancel treaty with the $THEM.\r\n\r\n",
+      "template": "You have made peace with our evil^ neighbors: the $THEM.^ We $RPLC1 you cancel this treaty^ at once!^ _'Never, the $THEM are our friends.'^ _Cancel treaty with the $THEM.",
+      "display_text": "You have made peace with our evil\nneighbors: the $THEM.\nWe $RPLC1 you cancel this treaty\nat once!\n_'Never, the $THEM are our friends.'\n_Cancel treaty with the $THEM.",
+      "placeholders": [
+        "$THEM",
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:TRIBUTE:1",
+      "key": "TRIBUTE",
+      "occurrence": 1,
+      "header_offset": 1584,
+      "body_offset": 1594,
+      "body_end": 1802,
+      "raw_body": "'You are unworthy to make peace^\r\nwith us. However, we will agree^\r\nnot to crush your puny civilization^\r\nin exchange for $BUCKS$ in tribute.'^\r\n_'We laugh at your empty threats'^\r\n_Pay $BUCKS in tribute^\r\n\r\n",
+      "template": "'You are unworthy to make peace^ with us. However, we will agree^ not to crush your puny civilization^ in exchange for $BUCKS$ in tribute.'^ _'We laugh at your empty threats'^ _Pay $BUCKS in tribute^",
+      "display_text": "'You are unworthy to make peace\nwith us. However, we will agree\nnot to crush your puny civilization\nin exchange for $BUCKS$ in tribute.'\n_'We laugh at your empty threats'\n_Pay $BUCKS in tribute",
+      "placeholders": [
+        "$BUCKS"
+      ]
+    },
+    {
+      "id": "KING:TAKECIV:1",
+      "key": "TAKECIV",
+      "occurrence": 1,
+      "header_offset": 1802,
+      "body_offset": 1812,
+      "body_end": 2010,
+      "raw_body": "'Your civilization makes us laugh.^\r\nWe will agree not to crush your^\r\nworthless civilization in exchange^\r\nfor the secret of $RPLC1.'^\r\n_'We ignore your hollow threats'^\r\n_Give secret of $RPLC1\r\n\r\n",
+      "template": "'Your civilization makes us laugh.^ We will agree not to crush your^ worthless civilization in exchange^ for the secret of $RPLC1.'^ _'We ignore your hollow threats'^ _Give secret of $RPLC1",
+      "display_text": "'Your civilization makes us laugh.\nWe will agree not to crush your\nworthless civilization in exchange\nfor the secret of $RPLC1.'\n_'We ignore your hollow threats'\n_Give secret of $RPLC1",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:PEACE:1",
+      "key": "PEACE",
+      "occurrence": 1,
+      "header_offset": 2010,
+      "body_offset": 2018,
+      "body_end": 2135,
+      "raw_body": "'You may be worthy to make peace^\r\nwith us. We have prepared a treaty^\r\nfor your signature.'^\r\n_Reject^\r\n_Accept^\r\n\r\n",
+      "template": "'You may be worthy to make peace^ with us. We have prepared a treaty^ for your signature.'^ _Reject^ _Accept^",
+      "display_text": "'You may be worthy to make peace\nwith us. We have prepared a treaty\nfor your signature.'\n_Reject\n_Accept",
+      "placeholders": []
+    },
+    {
+      "id": "KING:ATTITUDE:1",
+      "key": "ATTITUDE",
+      "occurrence": 1,
+      "header_offset": 2135,
+      "body_offset": 2146,
+      "body_end": 2250,
+      "raw_body": "In spite of your disrespectful^\r\nattitude, we will spare you from^\r\nthe wrath of our mighty armies.^\r\n\r\n",
+      "template": "In spite of your disrespectful^ attitude, we will spare you from^ the wrath of our mighty armies.^",
+      "display_text": "In spite of your disrespectful\nattitude, we will spare you from\nthe wrath of our mighty armies.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:PROVOKE:1",
+      "key": "PROVOKE",
+      "occurrence": 1,
+      "header_offset": 2250,
+      "body_offset": 2260,
+      "body_end": 2363,
+      "raw_body": "'Our patience is exhausted. We^\r\ncan no longer tolerate your vile^\r\nprovocations. Prepare for WAR!'\r\n\r\n",
+      "template": "'Our patience is exhausted. We^ can no longer tolerate your vile^ provocations. Prepare for WAR!'",
+      "display_text": "'Our patience is exhausted. We\ncan no longer tolerate your vile\nprovocations. Prepare for WAR!'",
+      "placeholders": []
+    },
+    {
+      "id": "KING:REJECT:1",
+      "key": "REJECT",
+      "occurrence": 1,
+      "header_offset": 2363,
+      "body_offset": 2372,
+      "body_end": 2462,
+      "raw_body": "'You reject our generous offer?^\r\nYour insolence must be punished.^\r\nPrepare for WAR!'\r\n\r\n",
+      "template": "'You reject our generous offer?^ Your insolence must be punished.^ Prepare for WAR!'",
+      "display_text": "'You reject our generous offer?\nYour insolence must be punished.\nPrepare for WAR!'",
+      "placeholders": []
+    },
+    {
+      "id": "KING:RID:1",
+      "key": "RID",
+      "occurrence": 1,
+      "header_offset": 2462,
+      "body_offset": 2468,
+      "body_end": 2559,
+      "raw_body": "'We have decided to rid the world^\r\nof your worthless civilization.^\r\nPrepare for WAR!'\r\n\r\n",
+      "template": "'We have decided to rid the world^ of your worthless civilization.^ Prepare for WAR!'",
+      "display_text": "'We have decided to rid the world\nof your worthless civilization.\nPrepare for WAR!'",
+      "placeholders": []
+    },
+    {
+      "id": "KING:MOBILIZE:1",
+      "key": "MOBILIZE",
+      "occurrence": 1,
+      "header_offset": 2559,
+      "body_offset": 2570,
+      "body_end": 2664,
+      "raw_body": "'Very well, we will mobilize our^\r\narmies for WAR! You will pay for^\r\nyour foolish pride!'\r\n\r\n",
+      "template": "'Very well, we will mobilize our^ armies for WAR! You will pay for^ your foolish pride!'",
+      "display_text": "'Very well, we will mobilize our\narmies for WAR! You will pay for\nyour foolish pride!'",
+      "placeholders": []
+    },
+    {
+      "id": "KING:THREAT:1",
+      "key": "THREAT",
+      "occurrence": 1,
+      "header_offset": 2664,
+      "body_offset": 2673,
+      "body_end": 2807,
+      "raw_body": "You respond: 'We...^\r\n_Welcome peace with the $RPLC1.'^\r\n_Have a military proposal for you.'^\r\n_Demand tribute for our patience.'^\r\n\r\n",
+      "template": "You respond: 'We...^ _Welcome peace with the $RPLC1.'^ _Have a military proposal for you.'^ _Demand tribute for our patience.'^",
+      "display_text": "You respond: 'We...\n_Welcome peace with the $RPLC1.'\n_Have a military proposal for you.'\n_Demand tribute for our patience.'",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:NOCONTACT:1",
+      "key": "NOCONTACT",
+      "occurrence": 1,
+      "header_offset": 2807,
+      "body_offset": 2819,
+      "body_end": 2859,
+      "raw_body": "We have no contact with the $RPLC1.^\r\n\r\n",
+      "template": "We have no contact with the $RPLC1.^",
+      "display_text": "We have no contact with the $RPLC1.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:ATWAR:1",
+      "key": "ATWAR",
+      "occurrence": 1,
+      "header_offset": 2859,
+      "body_offset": 2867,
+      "body_end": 2922,
+      "raw_body": "We are already at war with the^\r\nworthless $RPLC1.^\r\n\r\n",
+      "template": "We are already at war with the^ worthless $RPLC1.^",
+      "display_text": "We are already at war with the\nworthless $RPLC1.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:MERCENARY:1",
+      "key": "MERCENARY",
+      "occurrence": 1,
+      "header_offset": 2922,
+      "body_offset": 2934,
+      "body_end": 3072,
+      "raw_body": "We will ruthlessly smite the evil^\r\n$RPLC1 in exchange for^\r\n$BUCKS to cover our expenses.^\r\n_Never mind.^\r\n_Yes, we will gladly pay.^\r\n\r\n",
+      "template": "We will ruthlessly smite the evil^ $RPLC1 in exchange for^ $BUCKS to cover our expenses.^ _Never mind.^ _Yes, we will gladly pay.^",
+      "display_text": "We will ruthlessly smite the evil\n$RPLC1 in exchange for\n$BUCKS to cover our expenses.\n_Never mind.\n_Yes, we will gladly pay.",
+      "placeholders": [
+        "$BUCKS",
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:UNFORTUNATE:1",
+      "key": "UNFORTUNATE",
+      "occurrence": 1,
+      "header_offset": 3072,
+      "body_offset": 3086,
+      "body_end": 3195,
+      "raw_body": "Unfortunately, your treasury does^\r\nnot contain sufficient funds to^\r\nsupport your extravagant promises.^\r\n\r\n",
+      "template": "Unfortunately, your treasury does^ not contain sufficient funds to^ support your extravagant promises.^",
+      "display_text": "Unfortunately, your treasury does\nnot contain sufficient funds to\nsupport your extravagant promises.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:PALACE:1",
+      "key": "PALACE",
+      "occurrence": 1,
+      "header_offset": 3195,
+      "body_offset": 3204,
+      "body_end": 3394,
+      "raw_body": "The people spontaneously decide to recognize^\r\nyour many years of enlightened leadership.^\r\nCraftsmen, masons, laborers, and artisans turn^\r\nout to build a fine addition to your palace.^\r\n\r\n",
+      "template": "The people spontaneously decide to recognize^ your many years of enlightened leadership.^ Craftsmen, masons, laborers, and artisans turn^ out to build a fine addition to your palace.^",
+      "display_text": "The people spontaneously decide to recognize\nyour many years of enlightened leadership.\nCraftsmen, masons, laborers, and artisans turn\nout to build a fine addition to your palace.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:HELPME:1",
+      "key": "HELPME",
+      "occurrence": 1,
+      "header_offset": 3394,
+      "body_offset": 3403,
+      "body_end": 3625,
+      "raw_body": "Our civilization is threatened by the^\r\nevil $THEM. Will you help us to repel^\r\ntheir unprovoked agression? We will^\r\nsend you $BUCKS$ to cover your expenses.^\r\n_No, sorry, tough luck.^\r\n_Yes, cancel treaty with $THEM.\r\n\r\n",
+      "template": "Our civilization is threatened by the^ evil $THEM. Will you help us to repel^ their unprovoked agression? We will^ send you $BUCKS$ to cover your expenses.^ _No, sorry, tough luck.^ _Yes, cancel treaty with $THEM.",
+      "display_text": "Our civilization is threatened by the\nevil $THEM. Will you help us to repel\ntheir unprovoked agression? We will\nsend you $BUCKS$ to cover your expenses.\n_No, sorry, tough luck.\n_Yes, cancel treaty with $THEM.",
+      "placeholders": [
+        "$THEM",
+        "$BUCKS"
+      ]
+    },
+    {
+      "id": "KING:CRUSADE:1",
+      "key": "CRUSADE",
+      "occurrence": 1,
+      "header_offset": 3625,
+      "body_offset": 3635,
+      "body_end": 3836,
+      "raw_body": "We invite you to join our crusade to^\r\nrid the world of the evil $THEM.^\r\nWe will $RPLC1 peace treaty^\r\nfor the duration of the hostilities.^\r\n_No, not interested.^\r\n_Yes, cancel treaty with $THEM.\r\n\r\n",
+      "template": "We invite you to join our crusade to^ rid the world of the evil $THEM.^ We will $RPLC1 peace treaty^ for the duration of the hostilities.^ _No, not interested.^ _Yes, cancel treaty with $THEM.",
+      "display_text": "We invite you to join our crusade to\nrid the world of the evil $THEM.\nWe will $RPLC1 peace treaty\nfor the duration of the hostilities.\n_No, not interested.\n_Yes, cancel treaty with $THEM.",
+      "placeholders": [
+        "$THEM",
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:GIVECIV:1",
+      "key": "GIVECIV",
+      "occurrence": 1,
+      "header_offset": 3836,
+      "body_offset": 3846,
+      "body_end": 3949,
+      "raw_body": "In exchange for peace we will share^\r\nwith you the secret of $RPLC1.^\r\n_Reject offer^\r\n_Make Peace^\r\n\r\n",
+      "template": "In exchange for peace we will share^ with you the secret of $RPLC1.^ _Reject offer^ _Make Peace^",
+      "display_text": "In exchange for peace we will share\nwith you the secret of $RPLC1.\n_Reject offer\n_Make Peace",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:GIVECASH:1",
+      "key": "GIVECASH",
+      "occurrence": 1,
+      "header_offset": 3949,
+      "body_offset": 3960,
+      "body_end": 4083,
+      "raw_body": "In exchange for peace we offer^\r\nyou $BUCKS$ in tribute to your^\r\nmanifest magnificence.^\r\n_Reject offer^\r\n_Make Peace^\r\n\r\n",
+      "template": "In exchange for peace we offer^ you $BUCKS$ in tribute to your^ manifest magnificence.^ _Reject offer^ _Make Peace^",
+      "display_text": "In exchange for peace we offer\nyou $BUCKS$ in tribute to your\nmanifest magnificence.\n_Reject offer\n_Make Peace",
+      "placeholders": [
+        "$BUCKS"
+      ]
+    },
+    {
+      "id": "KING:GIVEMORE:1",
+      "key": "GIVEMORE",
+      "occurrence": 1,
+      "header_offset": 4083,
+      "body_offset": 4094,
+      "body_end": 4174,
+      "raw_body": "We present you with a gift of $BUCKS$^\r\nin tribute to your peaceful nature.^\r\n\r\n",
+      "template": "We present you with a gift of $BUCKS$^ in tribute to your peaceful nature.^",
+      "display_text": "We present you with a gift of $BUCKS$\nin tribute to your peaceful nature.",
+      "placeholders": [
+        "$BUCKS"
+      ]
+    },
+    {
+      "id": "KING:GROVEL:1",
+      "key": "GROVEL",
+      "occurrence": 1,
+      "header_offset": 4174,
+      "body_offset": 4183,
+      "body_end": 4366,
+      "raw_body": "Have mercy on our humble and peace-^\r\nloving civilization. We will give^\r\nyou all of our gold ($BUCKS$) and^\r\nknowledge if you let us live in peace.^\r\n_Reject offer^\r\n_Make Peace^\r\n\r\n",
+      "template": "Have mercy on our humble and peace-^ loving civilization. We will give^ you all of our gold ($BUCKS$) and^ knowledge if you let us live in peace.^ _Reject offer^ _Make Peace^",
+      "display_text": "Have mercy on our humble and peace-\nloving civilization. We will give\nyou all of our gold ($BUCKS$) and\nknowledge if you let us live in peace.\n_Reject offer\n_Make Peace",
+      "placeholders": [
+        "$BUCKS"
+      ]
+    },
+    {
+      "id": "KING:TREATY:1",
+      "key": "TREATY",
+      "occurrence": 1,
+      "header_offset": 4366,
+      "body_offset": 4375,
+      "body_end": 4497,
+      "raw_body": "We affirm this treaty of eternal^\r\nfriendship and goodwill between^\r\nthe people of the $RPLC1^\r\nand $US civilizations.\r\n\r\n",
+      "template": "We affirm this treaty of eternal^ friendship and goodwill between^ the people of the $RPLC1^ and $US civilizations.",
+      "display_text": "We affirm this treaty of eternal\nfriendship and goodwill between\nthe people of the $RPLC1\nand $US civilizations.",
+      "placeholders": [
+        "$US",
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:GAPE:1",
+      "key": "GAPE",
+      "occurrence": 1,
+      "header_offset": 4497,
+      "body_offset": 4504,
+      "body_end": 4656,
+      "raw_body": "You are invited to gape with^\r\nawe and amazement as the^\r\n$US demonstrate the wonders^\r\nof $RPLC1. WARNING: Absolutely^\r\nno scribes will be allowed.\r\n\r\n",
+      "template": "You are invited to gape with^ awe and amazement as the^ $US demonstrate the wonders^ of $RPLC1. WARNING: Absolutely^ no scribes will be allowed.",
+      "display_text": "You are invited to gape with\nawe and amazement as the\n$US demonstrate the wonders\nof $RPLC1. WARNING: Absolutely\nno scribes will be allowed.",
+      "placeholders": [
+        "$US",
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:LEADER:1",
+      "key": "LEADER",
+      "occurrence": 1,
+      "header_offset": 4656,
+      "body_offset": 4665,
+      "body_end": 4715,
+      "raw_body": "Barbarian leader captured!^\r\n100$ ransom paid.\r\n\r\n",
+      "template": "Barbarian leader captured!^ 100$ ransom paid.",
+      "display_text": "Barbarian leader captured!\n100$ ransom paid.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:ESCHISM:1",
+      "key": "ESCHISM",
+      "occurrence": 1,
+      "header_offset": 4715,
+      "body_offset": 4725,
+      "body_end": 4908,
+      "raw_body": "The $US empire is swept by^\r\nCivil War triggered by the fall^\r\nof their capital! When the dust^\r\nsettles the empire has been split^\r\ninto loyal ($US) and^\r\nrebel ($THEM) factions.\r\n\r\n",
+      "template": "The $US empire is swept by^ Civil War triggered by the fall^ of their capital! When the dust^ settles the empire has been split^ into loyal ($US) and^ rebel ($THEM) factions.",
+      "display_text": "The $US empire is swept by\nCivil War triggered by the fall\nof their capital! When the dust\nsettles the empire has been split\ninto loyal ($US) and\nrebel ($THEM) factions.",
+      "placeholders": [
+        "$US",
+        "$THEM"
+      ]
+    },
+    {
+      "id": "KING:QUIZ:1",
+      "key": "QUIZ",
+      "occurrence": 1,
+      "header_offset": 4908,
+      "body_offset": 4915,
+      "body_end": 5039,
+      "raw_body": "A usurper claims that you are not the^\r\nrightful king! To prove you are of royal^\r\nbirth you must answer this question:^\r\n\r\n",
+      "template": "A usurper claims that you are not the^ rightful king! To prove you are of royal^ birth you must answer this question:^",
+      "display_text": "A usurper claims that you are not the\nrightful king! To prove you are of royal\nbirth you must answer this question:",
+      "placeholders": []
+    },
+    {
+      "id": "KING:QUIZ2:1",
+      "key": "QUIZ2",
+      "occurrence": 1,
+      "header_offset": 5039,
+      "body_offset": 5047,
+      "body_end": 5176,
+      "raw_body": "The people laugh at your feeble answer.^\r\nYou have one last chance to prove your^\r\nroyal birth. Check your Manual carefully.^\r\n\r\n",
+      "template": "The people laugh at your feeble answer.^ You have one last chance to prove your^ royal birth. Check your Manual carefully.^",
+      "display_text": "The people laugh at your feeble answer.\nYou have one last chance to prove your\nroyal birth. Check your Manual carefully.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:CORRECT:1",
+      "key": "CORRECT",
+      "occurrence": 1,
+      "header_offset": 5176,
+      "body_offset": 5186,
+      "body_end": 5298,
+      "raw_body": "Congratulations, you have proven your^\r\nworthiness. May you enjoy a long and^\r\nglorious reign as sovereign.^\r\n\r\n",
+      "template": "Congratulations, you have proven your^ worthiness. May you enjoy a long and^ glorious reign as sovereign.^",
+      "display_text": "Congratulations, you have proven your\nworthiness. May you enjoy a long and\nglorious reign as sovereign.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:INCORRECT:1",
+      "key": "INCORRECT",
+      "occurrence": 1,
+      "header_offset": 5298,
+      "body_offset": 5310,
+      "body_end": 5429,
+      "raw_body": "Word of your lack of knowledge spreads^\r\nfrom town to town. Throughout the^\r\nrealm soldiers return to their homes.^\r\n\r\n",
+      "template": "Word of your lack of knowledge spreads^ from town to town. Throughout the^ realm soldiers return to their homes.^",
+      "display_text": "Word of your lack of knowledge spreads\nfrom town to town. Throughout the\nrealm soldiers return to their homes.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:INIT:1",
+      "key": "INIT",
+      "occurrence": 1,
+      "header_offset": 5429,
+      "body_offset": 5436,
+      "body_end": 5587,
+      "raw_body": "$RPLC1, you have risen^\r\nto become leader of the^\r\n$US. May your reign^\r\nbe long and prosperous.^\r\nThe $US have knowledge^\r\nof Irrigation, Mining,^\r\n\r\n",
+      "template": "$RPLC1, you have risen^ to become leader of the^ $US. May your reign^ be long and prosperous.^ The $US have knowledge^ of Irrigation, Mining,^",
+      "display_text": "$RPLC1, you have risen\nto become leader of the\n$US. May your reign\nbe long and prosperous.\nThe $US have knowledge\nof Irrigation, Mining,",
+      "placeholders": [
+        "$US",
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:TAXES:1",
+      "key": "TAXES",
+      "occurrence": 1,
+      "header_offset": 5587,
+      "body_offset": 5595,
+      "body_end": 5701,
+      "raw_body": "Warning: Funds are running low.^\r\nPerhaps we should raise our tax^\r\nrate or hire some tax collectors.^\r\n\r\n",
+      "template": "Warning: Funds are running low.^ Perhaps we should raise our tax^ rate or hire some tax collectors.^",
+      "display_text": "Warning: Funds are running low.\nPerhaps we should raise our tax\nrate or hire some tax collectors.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:SPACE:1",
+      "key": "SPACE",
+      "occurrence": 1,
+      "header_offset": 5701,
+      "body_offset": 5709,
+      "body_end": 6204,
+      "raw_body": "^\r\nIn the year $RPLC1^\r\nvoyagers from the planet Earth^\r\nset forth on a journey^\r\nof cosmic exploration.^\r\nA spaceship populated by^\r\n$BUCKS0,000 $THEM colonists^\r\nsuccessfully bridged the^\r\nvast distances between the stars.^\r\nArriving in $RPLC2^\r\nat the star system^\r\nAlpha Centauri,^\r\nthese intrepid pioneers^\r\nbegan the colonization^\r\nof a new world.^\r\n$US, your people^\r\nhave fulfilled the dream^\r\nof countless generations.^\r\nYour name will live forever^\r\nin the annals of CIVILIZATION!^\r\n\r\n",
+      "template": "^ In the year $RPLC1^ voyagers from the planet Earth^ set forth on a journey^ of cosmic exploration.^ A spaceship populated by^ $BUCKS0,000 $THEM colonists^ successfully bridged the^ vast distances between the stars.^ Arriving in $RPLC2^ at the star system^ Alpha Centauri,^ these intrepid pioneers^ began the colonization^ of a new world.^ $US, your people^ have fulfilled the dream^ of countless generations.^ Your name will live forever^ in the annals of CIVILIZATION!^",
+      "display_text": "In the year $RPLC1\nvoyagers from the planet Earth\nset forth on a journey\nof cosmic exploration.\nA spaceship populated by\n$BUCKS0,000 $THEM colonists\nsuccessfully bridged the\nvast distances between the stars.\nArriving in $RPLC2\nat the star system\nAlpha Centauri,\nthese intrepid pioneers\nbegan the colonization\nof a new world.\n$US, your people\nhave fulfilled the dream\nof countless generations.\nYour name will live forever\nin the annals of CIVILIZATION!",
+      "placeholders": [
+        "$US",
+        "$THEM",
+        "$BUCKS",
+        "$RPLC1",
+        "$RPLC2"
+      ]
+    },
+    {
+      "id": "KING:SPACE2:1",
+      "key": "SPACE2",
+      "occurrence": 1,
+      "header_offset": 6204,
+      "body_offset": 6213,
+      "body_end": 6711,
+      "raw_body": "^\r\nIn the year $RPLC1^\r\nvoyagers from the planet Earth^\r\nset forth on a journey^\r\nof cosmic exploration.^\r\nA spaceship populated by^\r\n$BUCKS0,000 $THEM colonists^\r\nsuccessfully bridged the^\r\nvast distances between the stars.^\r\nArriving in $RPLC2^\r\nat the star system^\r\nAlpha Centauri,^\r\nthese intrepid pioneers^\r\nbegan the colonization^\r\nof a new world.^\r\n$US, your people^\r\nhave a long and glorious history.^\r\nPerhaps one day, your name^\r\nwill also be written^\r\nin the annals of CIVILIZATION.^\r\n\r\n",
+      "template": "^ In the year $RPLC1^ voyagers from the planet Earth^ set forth on a journey^ of cosmic exploration.^ A spaceship populated by^ $BUCKS0,000 $THEM colonists^ successfully bridged the^ vast distances between the stars.^ Arriving in $RPLC2^ at the star system^ Alpha Centauri,^ these intrepid pioneers^ began the colonization^ of a new world.^ $US, your people^ have a long and glorious history.^ Perhaps one day, your name^ will also be written^ in the annals of CIVILIZATION.^",
+      "display_text": "In the year $RPLC1\nvoyagers from the planet Earth\nset forth on a journey\nof cosmic exploration.\nA spaceship populated by\n$BUCKS0,000 $THEM colonists\nsuccessfully bridged the\nvast distances between the stars.\nArriving in $RPLC2\nat the star system\nAlpha Centauri,\nthese intrepid pioneers\nbegan the colonization\nof a new world.\n$US, your people\nhave a long and glorious history.\nPerhaps one day, your name\nwill also be written\nin the annals of CIVILIZATION.",
+      "placeholders": [
+        "$US",
+        "$THEM",
+        "$BUCKS",
+        "$RPLC1",
+        "$RPLC2"
+      ]
+    },
+    {
+      "id": "KING:ARCH:1",
+      "key": "ARCH",
+      "occurrence": 1,
+      "header_offset": 6711,
+      "body_offset": 6718,
+      "body_end": 7026,
+      "raw_body": "Centuries later,^\r\narcheologists discover the remains^\r\nof your ancient civilization.^\r\nEvidence of thriving towns,^\r\n$RPLC1, roads,^\r\nand a centralized government^\r\namaze the startled scientists.^\r\nFinally, they come upon^\r\na stone tablet, which contains^\r\nbut one mysterious phrase:^\r\n$US WILL RETURN!^\r\n\r\n",
+      "template": "Centuries later,^ archeologists discover the remains^ of your ancient civilization.^ Evidence of thriving towns,^ $RPLC1, roads,^ and a centralized government^ amaze the startled scientists.^ Finally, they come upon^ a stone tablet, which contains^ but one mysterious phrase:^ $US WILL RETURN!^",
+      "display_text": "Centuries later,\narcheologists discover the remains\nof your ancient civilization.\nEvidence of thriving towns,\n$RPLC1, roads,\nand a centralized government\namaze the startled scientists.\nFinally, they come upon\na stone tablet, which contains\nbut one mysterious phrase:\n$US WILL RETURN!",
+      "placeholders": [
+        "$US",
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:FAME:1",
+      "key": "FAME",
+      "occurrence": 1,
+      "header_offset": 7026,
+      "body_offset": 7033,
+      "body_end": 7204,
+      "raw_body": "Your final score has been^\r\nentered into the Hall of Fame.^\r\nDo you want to keep playing?^\r\n(No further score will be recorded)^\r\n_No, I'm done.^\r\n_Yes, keep playing.^\r\n\r\n",
+      "template": "Your final score has been^ entered into the Hall of Fame.^ Do you want to keep playing?^ (No further score will be recorded)^ _No, I'm done.^ _Yes, keep playing.^",
+      "display_text": "Your final score has been\nentered into the Hall of Fame.\nDo you want to keep playing?\n(No further score will be recorded)\n_No, I'm done.\n_Yes, keep playing.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:LOMEM:1",
+      "key": "LOMEM",
+      "occurrence": 1,
+      "header_offset": 7204,
+      "body_offset": 7212,
+      "body_end": 7677,
+      "raw_body": "There appears to be insufficent ^\r\nmemory available in this computer^\r\nfor the options you have chosen.^\r\nThis may cause problems in display-^\r\ning animations and saving games.^\r\nTo reduce the memory required:^\r\n1) Remove any TSR or other memory-^\r\nresident programs in your computer.^\r\n2) select the IBM or No Sound^\r\ndrivers instead of Roland or AdLib,^\r\n3) select EGA instead of VGA/MCGA.^\r\n.^\r\nMEM AVAIL=$RPLC1, MEM NEEDED=8000^\r\nContinue at your own risk!^\r\n\r\n",
+      "template": "There appears to be insufficent ^ memory available in this computer^ for the options you have chosen.^ This may cause problems in display-^ ing animations and saving games.^ To reduce the memory required:^ 1) Remove any TSR or other memory-^ resident programs in your computer.^ 2) select the IBM or No Sound^ drivers instead of Roland or AdLib,^ 3) select EGA instead of VGA/MCGA.^ .^ MEM AVAIL=$RPLC1, MEM NEEDED=8000^ Continue at your own risk!^",
+      "display_text": "There appears to be insufficent \nmemory available in this computer\nfor the options you have chosen.\nThis may cause problems in display-\ning animations and saving games.\nTo reduce the memory required:\n1) Remove any TSR or other memory-\nresident programs in your computer.\n2) select the IBM or No Sound\ndrivers instead of Roland or AdLib,\n3) select EGA instead of VGA/MCGA.\n.\nMEM AVAIL=$RPLC1, MEM NEEDED=8000\nContinue at your own risk!",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:D1:1",
+      "key": "D1",
+      "occurrence": 1,
+      "header_offset": 7677,
+      "body_offset": 7682,
+      "body_end": 7749,
+      "raw_body": "Plague in $RPLC1!^\r\nScores perish!^\r\nCitizens demand AQUEDUCT.^\r\n\r\n",
+      "template": "Plague in $RPLC1!^ Scores perish!^ Citizens demand AQUEDUCT.^",
+      "display_text": "Plague in $RPLC1!\nScores perish!\nCitizens demand AQUEDUCT.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:D2:1",
+      "key": "D2",
+      "occurrence": 1,
+      "header_offset": 7749,
+      "body_offset": 7754,
+      "body_end": 7832,
+      "raw_body": "Floods strike $RPLC1!^\r\nHouses washed away.^\r\nCitizens demand CITY WALLS.^\r\n\r\n",
+      "template": "Floods strike $RPLC1!^ Houses washed away.^ Citizens demand CITY WALLS.^",
+      "display_text": "Floods strike $RPLC1!\nHouses washed away.\nCitizens demand CITY WALLS.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:D3:1",
+      "key": "D3",
+      "occurrence": 1,
+      "header_offset": 7832,
+      "body_offset": 7837,
+      "body_end": 7922,
+      "raw_body": "Volcano erupts near $RPLC1!^\r\nCitizens flee in terror.^\r\nCitizens demand TEMPLE.^\r\n\r\n",
+      "template": "Volcano erupts near $RPLC1!^ Citizens flee in terror.^ Citizens demand TEMPLE.^",
+      "display_text": "Volcano erupts near $RPLC1!\nCitizens flee in terror.\nCitizens demand TEMPLE.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:D4:1",
+      "key": "D4",
+      "occurrence": 1,
+      "header_offset": 7922,
+      "body_offset": 7927,
+      "body_end": 7971,
+      "raw_body": "Famine strikes $RPLC1!^\r\nScores perish.^\r\n\r\n",
+      "template": "Famine strikes $RPLC1!^ Scores perish.^",
+      "display_text": "Famine strikes $RPLC1!\nScores perish.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:D5:1",
+      "key": "D5",
+      "occurrence": 1,
+      "header_offset": 7971,
+      "body_offset": 7976,
+      "body_end": 8053,
+      "raw_body": "Fire sweeps through $RPLC1!^\r\n$US destroyed.^\r\nCitizens demand AQUEDUCT.^\r\n\r\n",
+      "template": "Fire sweeps through $RPLC1!^ $US destroyed.^ Citizens demand AQUEDUCT.^",
+      "display_text": "Fire sweeps through $RPLC1!\n$US destroyed.\nCitizens demand AQUEDUCT.",
+      "placeholders": [
+        "$US",
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:D6:1",
+      "key": "D6",
+      "occurrence": 1,
+      "header_offset": 8053,
+      "body_offset": 8058,
+      "body_end": 8148,
+      "raw_body": "Pirates plunder $RPLC1!^\r\nProduction halted, Food Stolen.^\r\nCitizens demand BARRACKS.^\r\n\r\n",
+      "template": "Pirates plunder $RPLC1!^ Production halted, Food Stolen.^ Citizens demand BARRACKS.^",
+      "display_text": "Pirates plunder $RPLC1!\nProduction halted, Food Stolen.\nCitizens demand BARRACKS.",
+      "placeholders": [
+        "$RPLC1"
+      ]
+    },
+    {
+      "id": "KING:REV:1",
+      "key": "REV",
+      "occurrence": 1,
+      "header_offset": 8148,
+      "body_offset": 8154,
+      "body_end": 8242,
+      "raw_body": "Are you sure you want a REVOLUTION?^\r\n_No thanks.^\r\n_Yes, we need a new government.^\r\n\r\n",
+      "template": "Are you sure you want a REVOLUTION?^ _No thanks.^ _Yes, we need a new government.^",
+      "display_text": "Are you sure you want a REVOLUTION?\n_No thanks.\n_Yes, we need a new government.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:UMAX:1",
+      "key": "UMAX",
+      "occurrence": 1,
+      "header_offset": 8242,
+      "body_offset": 8249,
+      "body_end": 8385,
+      "raw_body": "Sire, our population can not^\r\nsupport so many military units.^\r\nWe must eliminate some of our old^\r\nunits before we build new ones.\r\n\r\n",
+      "template": "Sire, our population can not^ support so many military units.^ We must eliminate some of our old^ units before we build new ones.",
+      "display_text": "Sire, our population can not\nsupport so many military units.\nWe must eliminate some of our old\nunits before we build new ones.",
+      "placeholders": []
+    },
+    {
+      "id": "KING:PMAX:1",
+      "key": "PMAX",
+      "occurrence": 1,
+      "header_offset": 8385,
+      "body_offset": 8392,
+      "body_end": 8522,
+      "raw_body": "Sire, our bureaucrats can not^\r\nadminister so many cities.^\r\nWe must remove some of our old^\r\ncities before we build new ones.\r\n\r\n",
+      "template": "Sire, our bureaucrats can not^ administer so many cities.^ We must remove some of our old^ cities before we build new ones.",
+      "display_text": "Sire, our bureaucrats can not\nadminister so many cities.\nWe must remove some of our old\ncities before we build new ones.",
+      "placeholders": []
+    }
+  ],
+  "lookup": {
+    "NEWSA": {
+      "entry_id": "KING:NEWSA:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSB": {
+      "entry_id": "KING:NEWSB:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSC": {
+      "entry_id": "KING:NEWSC:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSD": {
+      "entry_id": "KING:NEWSD:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSE": {
+      "entry_id": "KING:NEWSE:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSF": {
+      "entry_id": "KING:NEWSF:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSG": {
+      "entry_id": "KING:NEWSG:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSH": {
+      "entry_id": "KING:NEWSH:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSI": {
+      "entry_id": "KING:NEWSI:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSJ": {
+      "entry_id": "KING:NEWSJ:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSK": {
+      "entry_id": "KING:NEWSK:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSL": {
+      "entry_id": "KING:NEWSL:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSM": {
+      "entry_id": "KING:NEWSM:1",
+      "method": "original_cached_offset"
+    },
+    "NEWSN": {
+      "entry_id": "KING:NEWSN:1",
+      "method": "original_cached_offset"
+    },
+    "EXCHANGE": {
+      "entry_id": "KING:EXCHANGE:1",
+      "method": "original_cached_offset"
+    },
+    "CANCEL": {
+      "entry_id": "KING:CANCEL:1",
+      "method": "original_cached_offset"
+    },
+    "TRIBUTE": {
+      "entry_id": "KING:TRIBUTE:1",
+      "method": "original_cached_offset"
+    },
+    "TAKECIV": {
+      "entry_id": "KING:TAKECIV:1",
+      "method": "original_cached_offset"
+    },
+    "PEACE": {
+      "entry_id": "KING:PEACE:1",
+      "method": "original_cached_offset"
+    },
+    "ATTITUDE": {
+      "entry_id": "KING:ATTITUDE:1",
+      "method": "original_cached_offset"
+    },
+    "PROVOKE": {
+      "entry_id": "KING:PROVOKE:1",
+      "method": "original_cached_offset"
+    },
+    "REJECT": {
+      "entry_id": "KING:REJECT:1",
+      "method": "original_cached_offset"
+    },
+    "RID": {
+      "entry_id": "KING:RID:1",
+      "method": "original_cached_offset"
+    },
+    "MOBILIZE": {
+      "entry_id": "KING:MOBILIZE:1",
+      "method": "original_cached_offset"
+    },
+    "THREAT": {
+      "entry_id": "KING:THREAT:1",
+      "method": "original_cached_offset"
+    },
+    "NOCONTACT": {
+      "entry_id": "KING:NOCONTACT:1",
+      "method": "original_cached_offset"
+    },
+    "ATWAR": {
+      "entry_id": "KING:ATWAR:1",
+      "method": "original_cached_offset"
+    },
+    "MERCENARY": {
+      "entry_id": "KING:MERCENARY:1",
+      "method": "original_cached_offset"
+    },
+    "UNFORTUNATE": {
+      "entry_id": "KING:UNFORTUNATE:1",
+      "method": "original_cached_offset"
+    },
+    "PALACE": {
+      "entry_id": "KING:PALACE:1",
+      "method": "original_cached_offset"
+    },
+    "HELPME": {
+      "entry_id": "KING:HELPME:1",
+      "method": "original_cached_offset"
+    },
+    "CRUSADE": {
+      "entry_id": "KING:CRUSADE:1",
+      "method": "original_cached_offset"
+    },
+    "GIVECIV": {
+      "entry_id": "KING:GIVECIV:1",
+      "method": "original_cached_offset"
+    },
+    "GIVECASH": {
+      "entry_id": "KING:GIVECASH:1",
+      "method": "original_cached_offset"
+    },
+    "GIVEMORE": {
+      "entry_id": "KING:GIVEMORE:1",
+      "method": "original_cached_offset"
+    },
+    "GROVEL": {
+      "entry_id": "KING:GROVEL:1",
+      "method": "original_cached_offset"
+    },
+    "TREATY": {
+      "entry_id": "KING:TREATY:1",
+      "method": "original_cached_offset"
+    },
+    "GAPE": {
+      "entry_id": "KING:GAPE:1",
+      "method": "original_cached_offset"
+    },
+    "LEADER": {
+      "entry_id": "KING:LEADER:1",
+      "method": "original_cached_offset"
+    },
+    "ESCHISM": {
+      "entry_id": "KING:ESCHISM:1",
+      "method": "original_cached_offset"
+    },
+    "QUIZ": {
+      "entry_id": "KING:QUIZ:1",
+      "method": "original_cached_offset"
+    },
+    "QUIZ2": {
+      "entry_id": "KING:QUIZ2:1",
+      "method": "original_cached_offset"
+    },
+    "CORRECT": {
+      "entry_id": "KING:CORRECT:1",
+      "method": "original_cached_offset"
+    },
+    "INCORRECT": {
+      "entry_id": "KING:INCORRECT:1",
+      "method": "original_cached_offset"
+    },
+    "INIT": {
+      "entry_id": "KING:INIT:1",
+      "method": "original_cached_offset"
+    },
+    "TAXES": {
+      "entry_id": "KING:TAXES:1",
+      "method": "original_cached_offset"
+    },
+    "SPACE": {
+      "entry_id": "KING:SPACE:1",
+      "method": "original_cached_offset"
+    },
+    "SPACE2": {
+      "entry_id": "KING:SPACE2:1",
+      "method": "original_cached_offset"
+    },
+    "ARCH": {
+      "entry_id": "KING:ARCH:1",
+      "method": "original_cached_offset"
+    },
+    "FAME": {
+      "entry_id": "KING:FAME:1",
+      "method": "original_cached_offset"
+    },
+    "LOMEM": {
+      "entry_id": "KING:LOMEM:1",
+      "method": "original_cached_offset"
+    },
+    "D1": {
+      "entry_id": "KING:D1:1",
+      "method": "original_cached_offset"
+    },
+    "D2": {
+      "entry_id": "KING:D2:1",
+      "method": "original_cached_offset"
+    },
+    "D3": {
+      "entry_id": "KING:D3:1",
+      "method": "original_cached_offset"
+    },
+    "D4": {
+      "entry_id": "KING:D4:1",
+      "method": "original_cached_offset"
+    },
+    "D5": {
+      "entry_id": "KING:D5:1",
+      "method": "original_cached_offset"
+    },
+    "D6": {
+      "entry_id": "KING:D6:1",
+      "method": "original_cached_offset"
+    },
+    "REV": {
+      "entry_id": "KING:REV:1",
+      "method": "original_cached_offset"
+    },
+    "UMAX": {
+      "entry_id": "KING:UMAX:1",
+      "method": "first_section_scan"
+    },
+    "PMAX": {
+      "entry_id": "KING:PMAX:1",
+      "method": "first_section_scan"
+    }
+  },
+  "sentinels": [
+    {
+      "id": "KING:END:1",
+      "key": "END",
+      "occurrence": 1,
+      "header_offset": 8522,
+      "body_offset": 8528,
+      "body_end": 8528,
+      "raw_body": ""
+    },
+    {
+      "id": "KING:END:2",
+      "key": "END",
+      "occurrence": 2,
+      "header_offset": 8528,
+      "body_offset": 8534,
+      "body_end": 8535,
+      "raw_body": "\u001a"
+    }
+  ],
+  "format": "indexed_named_sections",
+  "excluded_binary_prefix_bytes": 530,
+  "excluded_prefix_sha256": "115d7f47b2e4e5f83786d8d8d2f2a5baa757dfd2342eb924c9ac11b5e010c81e"
+}

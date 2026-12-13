@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "edition": "DOS 474.01",
+  "records": [
+    {
+      "id": 0,
+      "name": "Silk",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172693,
+        "offset_hex": "0x2a295",
+        "length": 5,
+        "sha256": "7170eae757e6a474ccf4fa516f4d181f6594e7df9c5be87d34988b3075ea4608"
+      }
+    },
+    {
+      "id": 1,
+      "name": "Silver",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172698,
+        "offset_hex": "0x2a29a",
+        "length": 7,
+        "sha256": "7cf4a3957fca7860a3cb427ea86d57084423919abf008b9485762609fb1dc7de"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Wine",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172705,
+        "offset_hex": "0x2a2a1",
+        "length": 5,
+        "sha256": "3395762db62e8e9d2dd525390e6d245abae664ac194aa79608144c20c9fb75d8"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Copper",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172710,
+        "offset_hex": "0x2a2a6",
+        "length": 7,
+        "sha256": "83445d34068508f633cccb7e755519593bd92d3553a417f907c7e1f7358ffcf5"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Gems",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172717,
+        "offset_hex": "0x2a2ad",
+        "length": 5,
+        "sha256": "58a0aaf88c22b82bbe40912ef0b235b261dceae9057f198d058be3f51c9f9f95"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Dye",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172722,
+        "offset_hex": "0x2a2b2",
+        "length": 4,
+        "sha256": "26fb69a249d6e5f4a891dd435005ff7a06b5ba205159750d18ab2d3a701093e9"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Salt",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172726,
+        "offset_hex": "0x2a2b6",
+        "length": 5,
+        "sha256": "10bbab07804239128973d88ac21dc943fe435502846b46cc391fd65a9270c930"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Spice",
+      "source": {
+        "address_space": "unpacked_load_module",
+        "offset": 172731,
+        "offset_hex": "0x2a2bb",
+        "length": 6,
+        "sha256": "fecb415ff6e36b708bb2ddc2b4bdb87491e5ef59f552ae6410eafc60ed5217fb"
+      }
+    }
+  ]
+}
