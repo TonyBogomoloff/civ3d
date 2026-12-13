@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CivOne — пригодность для Civilization I в 3D</title>
+  <style>
+    :root { color-scheme: dark; --bg:#202124; --surface:#292b2f; --text:#e5e7eb; --muted:#b7bcc5; --line:#454850; --link:#a7c7ed; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,sans-serif; }
+    main { max-width:1100px; margin:auto; padding:32px 24px 56px; }
+    h1 { font-size:28px; line-height:1.25; max-width:800px; margin:12px 0 20px; }
+    h2 { font-size:20px; margin:32px 0 12px; }
+    p { margin:10px 0; }
+    a { color:var(--link); text-underline-offset:3px; overflow-wrap:anywhere; }
+    a:focus-visible,summary:focus-visible { outline:2px solid var(--link); outline-offset:4px; }
+    code { font-size:.9em; overflow-wrap:anywhere; }
+    .meta,.caption { color:var(--muted); font-size:14px; }
+    .verdict { background:var(--surface); padding:18px 22px; margin:24px 0; }
+    .columns { display:grid; grid-template-columns:1fr 1fr; gap:30px; }
+    .columns h2 { margin-top:12px; }
+    ul,ol { padding-left:22px; }
+    li { margin:8px 0; }
+    .table-wrap { overflow-x:auto; }
+    table { border-collapse:collapse; width:100%; min-width:580px; font-size:15px; }
+    th,td { text-align:left; vertical-align:top; border-bottom:1px solid var(--line); padding:13px 10px; }
+    th { background:var(--surface); font-weight:600; }
+    th:first-child,td:first-child { padding-left:0; width:23%; }
+    td:nth-child(2) { width:22%; }
+    details { border-bottom:1px solid var(--line); padding:15px 0; }
+    summary { cursor:pointer; font-weight:600; }
+    details p { margin-left:20px; }
+    .flow { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:18px 0; }
+    .flow span { padding:9px 12px; border:1px solid var(--line); }
+    .flow b { font-weight:400; color:var(--muted); }
+    footer { border-top:1px solid var(--line); margin-top:32px; padding-top:16px; }
+    @media(max-width:700px) { main { padding:22px 16px 40px; } .columns { grid-template-columns:1fr; gap:8px; } h1 { font-size:24px; } }
+  </style>
+</head>
+<body>
+<main>
+  <div class="meta">civ 3d · Исследование от 13 декабря 2026</div>
+  <h1>CivOne полезен как источник правил и алгоритмов для нашего 3D-прототипа</h1>
+  <p>В соседнем чате «Спланировать 3D-прототип Civ I» предлагалось изучить <a href="https://github.com/Solen1985/CivOne">Solen1985/CivOne</a>. Здесь проверен код проекта: экономика, основание города, движение, ИИ, сохранения и связь с интерфейсом.</p>
+  <div class="verdict">
+    <strong>Рекомендация: выборочно перенести правила ранней игры в небольшое независимое ядро C#, затем подключить Unity.</strong>
+    <p>Наиболее ценны параметры местности и юнитов, расчёты города и примеры устройства форматов игры. Полный перенос CivOne потребует отделения правил от старых экранов и исправления незавершённых механик.</p>
+  </div>
+  <p class="caption">Снимок: <a href="https://github.com/Solen1985/CivOne/commit/008c69a0fecbd31155154220aa370dbda14a02e9">master · 008c69a0</a>. Последний коммит этой ветки — 14 марта 2020. Это статический анализ исходников: сборка, запуск и совпадение поведения с оригинальной Civilization здесь не проверялись.</p>
+
+  <h2>Что пригодится</h2>
+  <div class="table-wrap">
+    <table>
+      <caption class="caption">Оценка повторного использования по проверенному коду; наличие реализации не означает, что она прошла игровые проверки.</caption>
+      <thead><tr><th scope="col">Часть</th><th scope="col">Для нашего PoC</th><th scope="col">Что делать</th></tr></thead>
+      <tbody>
+        <tr><td>Местность и параметры юнитов</td><td>Брать в первую очередь</td><td>Использовать данные и формулы из <a href="https://github.com/Solen1985/CivOne/tree/008c69a0fecbd31155154220aa370dbda14a02e9/src/Tiles">Tiles</a> и <a href="https://github.com/Solen1985/CivOne/tree/008c69a0fecbd31155154220aa370dbda14a02e9/src/Units">Units</a>, отделив иконки и меню. Сверить важные значения с оригиналом.</td></tr>
+        <tr><td>Город: пища, производство, рост</td><td>Хороший исходный материал</td><td>В <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/City.cs#L678-L875">City.NewTurn</a> есть расчёты и выпуск юнитов. Перенести только ранний цикл; уведомления сделать результатами хода.</td></tr>
+        <tr><td>Движение, улучшения, бой</td><td>Брать по мере необходимости</td><td>Изучить <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/Units/BaseUnit.cs#L401-L499">BaseUnit</a> и <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/Units/Settlers.cs#L52-L151">Settlers</a>. Для первого PoC достаточно движения и основания города; бой — следующий этап.</td></tr>
+        <tr><td>Генерация карты</td><td>Позже</td><td>Алгоритмы есть, но <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/Map.Generate.cs#L351-L366">расчёт континентов</a> помечен автором как работающий неправильно. Для PoC оставить подготовленный остров 24×24.</td></tr>
+        <tr><td>Старые сохранения</td><td>Основа будущего импортёра</td><td>Есть чтение/запись состояния и карты, однако <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/SaveDataAdapter.cs#L302">ValidMapSize</a> допускает строго 80×50. Для нашего острова сделать собственное сохранение с версией формата.</td></tr>
+        <tr><td>3D, камера и интерфейс</td><td>Создать в Unity</td><td>Текущий <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/IRuntime.cs#L18-L43">IRuntime</a> оперирует пиксельными слоями, палитрой и курсором. 3D-модели, материалы, камера и новый HUD — отдельная работа.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Что мешает просто заменить графику</h2>
+  <details open>
+    <summary>Игровое действие зависит от закрытия 2D-окон</summary>
+    <p>В <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/Tasks/Orders.cs#L47-L121">Orders</a> основание города проходит через ввод имени, показ города и его менеджер. Переселенец игрока удаляется в обработчике закрытия менеджера. В <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/Tasks/Show.cs#L21-L30">Show</a> завершение задачи тоже связано с событием закрытия экрана. Простое отключение старых окон может оставить игровое действие незавершённым.</p>
+    <p>Нужно сделать самостоятельную команду основания города, которая сразу меняет состояние партии. Интерфейс затем показывает полученный результат.</p>
+  </details>
+  <details>
+    <summary>В проекте есть неполные механики и упрощённый ИИ</summary>
+    <p>В <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/AI.cs#L91-L131">AI.Move</a> переселенцы выбирают случайные направления, а в одной из веток ИИ распускает несухопутные юниты. Исследование выбирается <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/AI.cs#L208-L215">случайно из доступных</a>. Поэтому полноценного соперника нельзя считать готовым.</p>
+    <p>В коде города остались TODO для <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/City.cs#L420">загрузки специалистов</a>, <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/City.cs#L822-L829">добавления частей космического корабля</a> и <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/City.cs#L866">обработки роскоши</a>. Это примеры ограничений, а не утверждение, что вся экономика отсутствует.</p>
+  </details>
+  <details>
+    <summary>Совместимый язык ещё не означает готовую интеграцию</summary>
+    <p><a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/CivOne.csproj#L11-L43">Основная библиотека</a> и API используют .NET Standard 2.0 и C# 8. Это подходящий исходный формат: <a href="https://docs.unity.com/en-us/engine/6000.0/manual/programming-environment/overview-of-dot-net-in-unity/dotnet-profile-support">Unity поддерживает библиотеки .NET Standard</a>. Исполняемая SDL-оболочка отдельно рассчитана на <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/runtime/sdl/CivOne.SDL.csproj#L11-L20">.NET Core 3.1</a>; её не следует подключать как Unity-плагин.</p>
+    <p>Остаются глобальные экземпляры Game/Map/Runtime, меню в интерфейсе юнита, reflection, unsafe-код и зависимость FSharp.Core 4.3.4. Их влияние надо проверить при пробной сборке. Использование System.Drawing здесь тоже требует разбора по конкретным типам; одна директива using сама по себе не доказывает несовместимость.</p>
+  </details>
+  <details>
+    <summary>Старые данные и лицензия — отдельные от 3D задачи</summary>
+    <p>В репозитории есть <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/LICENSE.md">CC0 1.0</a>. Это позволяет рассматривать его код как материал для переноса. CC0 не предоставляет чужие права и права на товарные знаки — <a href="https://creativecommons.org/publicdomain/zero/1.0/legalcode.en">текст CC0</a>.</p>
+    <p>Обычный запуск проверяет <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/IO/FileSystem.cs#L21-L34">файлы исходной игры</a>. Есть <a href="https://github.com/Solen1985/CivOne/blob/008c69a0fecbd31155154220aa370dbda14a02e9/src/RuntimeSettings.cs#L23-L36">Free-режим</a>, отключающий проверку, но его полнота здесь не проверялась. Для своего прототипа используем самостоятельные модели, материалы и интерфейс.</p>
+  </details>
+
+  <h2>Рекомендуемая граница между правилами и Unity</h2>
+  <div class="flow" role="img" aria-label="Unity отправляет команды ядру C#, ядро возвращает состояние и события, Unity показывает их в 3D">
+    <span>Unity: ввод игрока</span><b>→</b><span>C#: правила и состояние</span><b>→</b><span>Unity: 3D и HUD</span>
+  </div>
+  <p>Ядро не ждёт завершения анимации или закрытия окна. Сохранение записывает данные партии. Такой небольшой слой позволяет проверять механику без запуска сцены и менять визуальное оформление независимо от неё.</p>
+  <div class="columns">
+    <section>
+      <h2>Первый технический эксперимент</h2>
+      <ol>
+        <li>Перенести нужные типы местности, переселенца, ополчение и минимальные расчёты города.</li>
+        <li>Провести сценарий: основание города → накопление пищи и щитов → рост → новый переселенец → второй город.</li>
+        <li>Проверить сохранение и загрузку на карте 24×24, включая занятые клетки и остатки ресурсов.</li>
+        <li>После проверки ядра подключить сцену Unity с побережьем, лесом, городом и фигуркой юнита.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Как оценить пользу на практике</h2>
+      <p>Критерий успеха — этот сценарий выполняется без SDL, старых экранов и оригинальных графических файлов; состояние после загрузки совпадает с сохранённым.</p>
+      <p>Если для небольшого цикла приходится переносить большую часть старого интерфейса, проще реализовать его самостоятельно, используя CivOne для сверки формул. Процент экономии времени до такого эксперимента будет предположением.</p>
+      <p>Импорт настоящей старой партии можно исследовать отдельно как способ увидеть знакомый мир в 3D. Это не заменяет проверку игрового цикла и совместимости сохранений.</p>
+    </section>
+  </div>
+  <footer class="caption">
+    <p>Проверено: структура репозитория и выбранные реализации механик, текущая вершина master, целевые платформы .csproj и условия лицензии. В проверенном дереве нет тестового проекта; <a href="https://github.com/Solen1985/CivOne/commit/5a0a02396ee0cb0f38bd8d7626208d6a94bd92b1">предыдущий коммит удалил unit-тесты</a>. Это снижает уверенность в переносе без собственных целевых проверок.</p>
+    <p>Не проверено: сборка CivOne, запуск в Unity, полный игровой прогон, точность относительно оригинальной Civilization и загрузка реального пользовательского сохранения. Код игры в текущем проекте не создавался.</p>
+  </footer>
+</main>
+</body>
+</html>
