@@ -30,7 +30,8 @@ namespace Civ3D
             var data=JsonUtility.FromJson<ScenarioData>(Resources.Load<TextAsset>("Data/Island").text);
             if(visualProbe)data=new ScenarioData{startX=2,startY=2,rows=new[]{"~~gggg","~~ggff","~~ggff","~~gghh","~~gghh","~~gggg"}};
             Session=new GameSession(data);
-            string savePath=Argument("--save-directory")??Application.persistentDataPath;Saves=new SaveService(savePath);
+            // Keep existing campaigns accessible after the display-name change.
+            string savePath=Argument("--save-directory")??System.IO.Path.Combine(System.IO.Path.GetDirectoryName(Application.persistentDataPath),"Первые берега");Saves=new SaveService(savePath);
             SetupLighting();
             World=new GameObject("Island world").AddComponent<WorldBuilder>();World.transform.SetParent(transform,false);World.Build(Session.State);displayed=Session.State;
             var cameraObject=new GameObject("Main Camera");cameraObject.tag="MainCamera";cameraObject.transform.SetParent(transform,false);

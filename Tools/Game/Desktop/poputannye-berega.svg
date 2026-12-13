@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 32 32" shape-rendering="crispEdges">
+<title>Попутанные берега — островной тайл</title>
+<path fill="#101828" d="M0 0h32v32H0z"/><path fill="#a8b8b8" d="M1 1h30v30H1z"/><path fill="#163a84" d="M2 2h28v28H2z"/>
+<path fill="#2874ac" d="M3 5h5v1H3zm20 0h5v1h-5zM4 23h4v1H4zm19 4h5v1h-5zM2 14h4v1H2zm24 3h4v1h-4z"/>
+<path fill="#d4ba71" d="M10 5h8v2h5v4h3v10h-4v4H11v-3H7v-4H5v-6h3V8h2z"/>
+<path fill="#488337" d="M11 7h6v2h5v3h2v7h-4v4h-8v-3H9v-3H7v-4h3v-3h1z"/>
+<path fill="#77aa4b" d="M11 9h3v2h-3zm9 5h3v2h-3zM10 17h3v2h-3zm7 4h2v1h-2z"/>
+<path fill="#254c2c" d="M11 12h1v-2h1v2h1v2h-3zm9 6h1v-2h1v2h1v2h-3z"/>
+<path fill="#182033" d="M13 14h7v7h-7z"/><path fill="#b7bbaf" d="M14 15h5v5h-5z"/>
+<path fill="#992f2f" d="M12 14h9v1h-9zm1-1h7v1h-7zm2-1h3v1h-3z"/><path fill="#403c3d" d="M16 17h2v3h-2z"/>
+<path fill="#e2d393" d="M15 21h3v3h-3z"/>
+</svg>

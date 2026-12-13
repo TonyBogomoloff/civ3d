@@ -21,7 +21,7 @@ namespace Civ3D.Editor
         public static void Configure()
         {
             EditorSettings.serializationMode=SerializationMode.ForceText;
-            PlayerSettings.companyName="Civ3D";PlayerSettings.productName="Первые берега";PlayerSettings.bundleVersion="0.1.0";
+            PlayerSettings.companyName="Civ3D";PlayerSettings.productName="Попутанные берега";PlayerSettings.bundleVersion="0.1.0";
             PlayerSettings.defaultScreenWidth=1920;PlayerSettings.defaultScreenHeight=1080;PlayerSettings.fullScreenMode=FullScreenMode.Windowed;
             PlayerSettings.resizableWindow=true;PlayerSettings.runInBackground=true;PlayerSettings.colorSpace=ColorSpace.Linear;
             PlayerSettings.enableFrameTimingStats=true;
@@ -181,6 +181,7 @@ namespace Civ3D.Editor
         }
         static void Build(bool probe)
         {
+            PlayerSettings.productName="Попутанные берега";
             ConfigureRenderers();ValidateCatalog();AssetDatabase.SaveAssets();
             string repository=Path.GetFullPath(Path.Combine(Application.dataPath,"../.."));
             string directory=Path.Combine(repository,"Builds",probe?"Linux-m1":"Linux");Directory.CreateDirectory(directory);

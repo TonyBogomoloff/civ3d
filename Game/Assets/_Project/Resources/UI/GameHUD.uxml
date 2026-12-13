@@ -3,7 +3,7 @@
   <ui:VisualElement name="surface" picking-mode="Ignore" class="surface">
     <ui:VisualElement name="markers" picking-mode="Ignore" class="surface" />
     <ui:VisualElement name="bar" class="bar panel">
-      <ui:Label text="ПЕРВЫЕ БЕРЕГА" class="brand" />
+      <ui:Label text="ПОПУТАННЫЕ БЕРЕГА" class="brand" />
       <ui:Label name="resources" class="resources" />
       <ui:Label name="turn" class="turn" />
       <ui:Button name="menu-button" text="МЕНЮ  Esc" class="quiet" />

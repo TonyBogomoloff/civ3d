@@ -1,4 +1,4 @@
-# Первые берега · Civ 3D
+# Попутанные берега · Civ 3D
 
 PoC ранней Civilization I: подготовленный остров 24×24, переселенцы, два города, пища и производство, разведка и прогулка от первого лица по тому же миру. [План M0–M8](docs/poc-implementation-plan.html), [Ruleset 0.1](docs/ruleset-v0.1.md), [арт-направление](docs/art-direction.md).
 
@@ -52,3 +52,7 @@ python3 Tools/Game/package_release.py --receipts Builds/Verification/<успеш
 - `Tests` — важные правила, повреждённые сохранения и детерминированное продолжение.
 
 Управление и ограничения описаны в [инструкции Player](docs/linux-player-readme.txt). Происхождение моделей: [окружение](ArtSource/Blender/Environment/README.md) и [юниты](docs/unit-assets.md). Оригинальные DOS-изображения, музыка и игровые файлы не входят в Player; `references/` служит исследовательским справочником.
+
+## Запуск с рабочего стола
+
+`python3 Tools/Game/install_desktop.py` создаёт ярлык «Попутанные берега» с оригинальным SVG-тайлом острова. Он запускает `Builds/Linux/Civ3D.x86_64` через `Tools/Game/launch_linux.sh`. Сначала собери Linux Player. Старый каталог сохранений «Первые берега» сохранён для совместимости.

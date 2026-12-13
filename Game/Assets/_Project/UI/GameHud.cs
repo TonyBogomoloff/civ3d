@@ -180,7 +180,7 @@ namespace Civ3D.UI
         }
         void BuildMenu()
         {
-            menuCard.Clear();Label(menuCard,"CIV 3D  /  PROOF OF CONCEPT","eyebrow");Label(menuCard,"Первые\nберега","menu-title");
+            menuCard.Clear();Label(menuCard,"CIV 3D  /  PROOF OF CONCEPT","eyebrow");Label(menuCard,"Попутанные\nберега","menu-title");
             Label(menuCard,"Один остров. Первые поселения.\nТвой мир с высоты и с земли.","menu-subtitle");
             if(session.Started)Button(menuCard,"Продолжить",()=>ShowMenu(false),"primary");
             Button(menuCard,confirmNew?"Начать заново — несохранённый прогресс будет потерян":"Новая история",()=>
