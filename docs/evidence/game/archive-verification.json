@@ -1,74 +1,81 @@
 {
   "archive": "Civ3D-0.1.0-Linux-x86_64.tar.gz",
-  "archiveBytes": 41860651,
-  "sha256": "52221ad903f489ffa029d24f24f8140c446e93a8f9a0698c34490b9b137adf7b",
+  "archiveBytes": 41870128,
+  "sha256": "11b1d314e94f150899a9a82d711e7b6996784173266e47b4f237f0561d41e3f8",
   "version": {
     "version": "0.1.0",
-    "commit": "1a1e3202fd39ddc8a9dc24ad848ca1584e9c5f70",
+    "commit": "70db5d40833e12181532cd031ceb0a36a0e9cbd4",
     "editor": "6000.6.0f1",
-    "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9"
+    "runtimeSha256": "af8840714c5772a59f2e6a025867fa10d68be1dd506aceab8409d4ebc5845848"
   },
-  "checkedAt": "2026-12-13T23:11:35.604048+00:00",
-  "phases": {
-    "campaign": {
-      "passed": true,
-      "checks": 48,
-      "turn": 27,
-      "cities": 2,
-      "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9",
-      "performance": [
-        {
-          "view": "walk",
-          "frames": 240,
-          "timingSamples": 240,
-          "meanMs": 12.829782485961914,
-          "p95Ms": 18.818815231323242,
-          "fps": 77.94364166259766,
-          "meanCpuMs": 12.858618295833335,
-          "meanGpuMs": 0.0
-        }
-      ]
-    },
-    "reload": {
-      "passed": true,
-      "checks": 14,
-      "turn": 28,
-      "cities": 2,
-      "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9",
-      "performance": [
-        {
-          "view": "strategy",
-          "frames": 240,
-          "timingSamples": 240,
-          "meanMs": 16.188993453979492,
-          "p95Ms": 21.021038055419922,
-          "fps": 61.770362854003906,
-          "meanCpuMs": 16.218162879166673,
-          "meanGpuMs": 0.0
-        },
-        {
-          "view": "walk",
-          "frames": 240,
-          "timingSamples": 240,
-          "meanMs": 14.048188209533691,
-          "p95Ms": 19.909765243530273,
-          "fps": 71.18355560302734,
-          "meanCpuMs": 14.002881041666663,
-          "meanGpuMs": 0.0
-        }
-      ]
-    },
-    "growth": {
-      "passed": true,
-      "checks": 16,
-      "turn": 60,
-      "cities": 2,
-      "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9",
-      "performance": []
-    }
-  },
+  "checkedAt": "2026-12-13T23:23:11.596940+00:00",
   "passed": true,
-  "totalChecks": 78,
+  "fullPlayerChecks": 78,
+  "freshArchiveChecks": 14,
+  "scope": "The exact renamed release archive was extracted and its Player ran the separate-process reload/next-turn/walk scenario. All 78 campaign/reload/growth checks passed on the same runtime fingerprint before packaging.",
+  "archiveReloadChecks": [
+    "Separate process starts at main menu",
+    "M7 loaded both cities in strategy after process restart",
+    "Reload exactly equals saved logical state",
+    "Reload restores camera and selection",
+    "Next command after restart is deterministic",
+    "Safe walk entry: M6-city",
+    "Observer eye height is 1.7 metres: M6-city",
+    "CharacterController moves through the rendered world: M6-city",
+    "Observer remains on explored dry land: M6-city",
+    "Walk and strategy keys preserve all logical state: M6-city",
+    "Pause releases cursor: M6-city",
+    "Return releases cursor: M6-city",
+    "Camera and selection restored: M6-city",
+    "State unchanged after round trip: M6-city"
+  ],
+  "performance": [
+    {
+      "view": "strategy",
+      "frames": 240,
+      "timingSamples": 240,
+      "meanMs": 15.40268611907959,
+      "p95Ms": 21.592063903808594,
+      "fps": 64.92374420166016,
+      "meanCpuMs": 15.423162466666659,
+      "meanGpuMs": 0.0
+    },
+    {
+      "view": "walk",
+      "frames": 240,
+      "timingSamples": 240,
+      "meanMs": 13.204374313354492,
+      "p95Ms": 17.135021209716797,
+      "fps": 75.73247528076172,
+      "meanCpuMs": 13.196698587499993,
+      "meanGpuMs": 0.0
+    }
+  ],
   "screenshot": "archive-reloaded.png",
-  "scope": "Fresh local extraction of the exact release archive. Public GitHub upload/download verification is still pending."
+  "contendedMeasurement": {
+    "performance": [
+      {
+        "view": "strategy",
+        "frames": 240,
+        "timingSamples": 240,
+        "meanMs": 29.499765396118164,
+        "p95Ms": 40.082908630371094,
+        "fps": 33.89857482910156,
+        "meanCpuMs": 29.39820282083333,
+        "meanGpuMs": 0.0
+      },
+      {
+        "view": "walk",
+        "frames": 240,
+        "timingSamples": 240,
+        "meanMs": 22.28386688232422,
+        "p95Ms": 32.562599182128906,
+        "fps": 44.87551498413086,
+        "meanCpuMs": 22.234941704166665,
+        "meanGpuMs": 0.0
+      }
+    ],
+    "condition": "An additional interactive Player from the desktop-launcher test was running. Its owner confirmed an untouched start menu and closed it before the isolated measurement."
+  },
+  "publicDeliveryVerified": false
 }

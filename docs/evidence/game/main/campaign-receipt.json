@@ -1,7 +1,7 @@
 {
   "phase": "campaign",
   "build": "0.1.0",
-  "utc": "2026-12-13T23:04:21.2828680Z",
+  "utc": "2026-12-13T23:12:39.6056180Z",
   "cpu": "Intel(R) Xeon(R) W-10855M CPU @ 2.80GHz",
   "gpu": "Mesa Intel(R) UHD Graphics P630 (CML GT2)",
   "resolution": "1920×1080",
@@ -10,8 +10,8 @@
   "turn": 27,
   "cities": 2,
   "units": 1,
-  "maxCommandMs": 78.7509,
-  "turnFixtureMs": 0.3406,
+  "maxCommandMs": 55.924600000000005,
+  "turnFixtureMs": 0.5209,
   "checks": [
     "Known acceptance phase",
     "M3 new 24×24 island",
@@ -79,12 +79,12 @@
       "view": "walk",
       "frames": 240,
       "timingSamples": 240,
-      "meanMs": 9.512414932250977,
-      "p95Ms": 14.441829681396484,
-      "fps": 105.12577819824219,
-      "meanCpuMs": 9.512528766666664,
+      "meanMs": 13.506357192993164,
+      "p95Ms": 18.782751083374023,
+      "fps": 74.0392074584961,
+      "meanCpuMs": 13.451364166666659,
       "meanGpuMs": 0.0
     }
   ],
-  "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9"
+  "runtimeSha256": "af8840714c5772a59f2e6a025867fa10d68be1dd506aceab8409d4ebc5845848"
 }

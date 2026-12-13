@@ -1,7 +1,7 @@
 {
   "phase": "growth",
   "build": "0.1.0",
-  "utc": "2026-12-13T23:05:18.1939490Z",
+  "utc": "2026-12-13T23:13:42.2215130Z",
   "cpu": "Intel(R) Xeon(R) W-10855M CPU @ 2.80GHz",
   "gpu": "Mesa Intel(R) UHD Graphics P630 (CML GT2)",
   "resolution": "1920×1080",
@@ -10,7 +10,7 @@
   "turn": 60,
   "cities": 2,
   "units": 2,
-  "maxCommandMs": 51.0733,
+  "maxCommandMs": 39.9088,
   "turnFixtureMs": 0.0,
   "checks": [
     "Continue the saved two-city campaign",
@@ -35,5 +35,5 @@
     "M6-grown-settlement-walk.png"
   ],
   "performance": [],
-  "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9"
+  "runtimeSha256": "af8840714c5772a59f2e6a025867fa10d68be1dd506aceab8409d4ebc5845848"
 }
