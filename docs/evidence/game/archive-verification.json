@@ -1,0 +1,74 @@
+{
+  "archive": "Civ3D-0.1.0-Linux-x86_64.tar.gz",
+  "archiveBytes": 41860651,
+  "sha256": "52221ad903f489ffa029d24f24f8140c446e93a8f9a0698c34490b9b137adf7b",
+  "version": {
+    "version": "0.1.0",
+    "commit": "1a1e3202fd39ddc8a9dc24ad848ca1584e9c5f70",
+    "editor": "6000.6.0f1",
+    "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9"
+  },
+  "checkedAt": "2026-12-13T23:11:35.604048+00:00",
+  "phases": {
+    "campaign": {
+      "passed": true,
+      "checks": 48,
+      "turn": 27,
+      "cities": 2,
+      "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9",
+      "performance": [
+        {
+          "view": "walk",
+          "frames": 240,
+          "timingSamples": 240,
+          "meanMs": 12.829782485961914,
+          "p95Ms": 18.818815231323242,
+          "fps": 77.94364166259766,
+          "meanCpuMs": 12.858618295833335,
+          "meanGpuMs": 0.0
+        }
+      ]
+    },
+    "reload": {
+      "passed": true,
+      "checks": 14,
+      "turn": 28,
+      "cities": 2,
+      "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9",
+      "performance": [
+        {
+          "view": "strategy",
+          "frames": 240,
+          "timingSamples": 240,
+          "meanMs": 16.188993453979492,
+          "p95Ms": 21.021038055419922,
+          "fps": 61.770362854003906,
+          "meanCpuMs": 16.218162879166673,
+          "meanGpuMs": 0.0
+        },
+        {
+          "view": "walk",
+          "frames": 240,
+          "timingSamples": 240,
+          "meanMs": 14.048188209533691,
+          "p95Ms": 19.909765243530273,
+          "fps": 71.18355560302734,
+          "meanCpuMs": 14.002881041666663,
+          "meanGpuMs": 0.0
+        }
+      ]
+    },
+    "growth": {
+      "passed": true,
+      "checks": 16,
+      "turn": 60,
+      "cities": 2,
+      "runtimeSha256": "3b6056bd86fed1095b9f5fce4418b821f161988de3b472743cc805c70a58c8b9",
+      "performance": []
+    }
+  },
+  "passed": true,
+  "totalChecks": 78,
+  "screenshot": "archive-reloaded.png",
+  "scope": "Fresh local extraction of the exact release archive. Public GitHub upload/download verification is still pending."
+}

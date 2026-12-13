@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-13T23:06:39.052737+00:00",
-  "status": "player_verified_release_delivery_pending",
+  "checkedAt": "2026-12-13T23:11:35.604048+00:00",
+  "status": "baseline_verified_parallel_ui_update_in_progress",
   "editor": "6000.6.0f1",
   "cli": "1.3.0",
   "blender": "4.5.9 LTS",
@@ -140,15 +140,25 @@
         }
       ],
       "sampling": "90 warm-up frames then 240 frames with the 60 FPS gameplay cap temporarily disabled. GPU timestamps unavailable on this OpenGL driver (0 in raw receipts).",
-      "target60FpsAndP95Under20Ms": true,
-      "twoCityTenUnitTurnMs": 0.3406
+      "twoCityTenUnitTurnMs": 0.3406,
+      "targetReachedInPrimaryRun": true,
+      "targetReachedInArchiveRun": false,
+      "archiveRunNote": "61.8 FPS strategy / 71.2–77.9 FPS walk; strategy p95 21.02 ms exceeds the 20 ms design target. Both runs preserved; do not treat primary-run timing as a guarantee."
     },
     "inputVerification": "Scripted keyboard/mouse devices drive the real controller. Resize is an actual Player window resize. Focus-loss callback is injected; no claim of manual OS focus testing.",
-    "visualReview": "Actual Player screenshots reviewed for FBX orientation, ground scale, chunk seams, fog, city footprints and readable Cyrillic. Original DOS media excluded from Game."
+    "visualReview": "Actual Player screenshots reviewed for FBX orientation, ground scale, chunk seams, fog, city footprints and readable Cyrillic. Original DOS media excluded from Game.",
+    "releaseArchive": {
+      "passed": true,
+      "checks": 78,
+      "report": "archive-verification.json",
+      "sha256": "52221ad903f489ffa029d24f24f8140c446e93a8f9a0698c34490b9b137adf7b",
+      "sourceCommit": "1a1e3202fd39ddc8a9dc24ad848ca1584e9c5f70"
+    }
   },
   "pending": [
-    "Fresh release archive extraction and launch",
-    "Public GitHub Release authentication, upload and delivered-artifact launch"
+    "Integrate and verify the separately requested title/menu update from the parallel chat before publishing",
+    "Public GitHub Release authentication and upload",
+    "Download the published archive, verify SHA-256 and launch that delivered artifact"
   ],
   "milestones": {
     "M0": "PASS: pinned tools, licensed Editor import, rules/scenario, empty Linux launch",
@@ -159,6 +169,6 @@
     "M5": "PASS: militia turn 7, settler turn 22, second city turn 27 without grants",
     "M6": "PASS: own/CC0 assets, corrected import axes, static batching, visual review",
     "M7": "PASS: atomic save/backup, separate-process reload, identical next command and camera",
-    "M8": "Player/tests/performance PASS; archive extraction and public Release delivery pending"
+    "M8": "Targeted checks, Player scenario, performance measurements, archive extraction/run, commit and push PASS. Public Release and downloaded-artifact verification require GitHub login."
   }
 }
