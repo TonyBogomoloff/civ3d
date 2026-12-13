@@ -1,0 +1,14 @@
+{
+  "manifest_sha256": "7dc107e62146a44ba41857ff2d6275ac2d92c22a3bea009cbeae732bb89c7b70",
+  "checked_tracks": 91,
+  "source_banks_byte_exact": 5,
+  "all_audible_commands_present": true,
+  "all_anthem_arrangements_present": true,
+  "all_rotating_variants_present": true,
+  "vgm_headers_waits_register_counts_and_loops_valid": true,
+  "ogg_stream_metadata_matches_manifest": true,
+  "all_ogg_files_decoded_with_ffmpeg": true,
+  "all_renders_non_silent": true,
+  "duration_limited_tracks": [],
+  "tracks_with_clipped_pcm_samples": []
+}

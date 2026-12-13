@@ -1,0 +1,12 @@
+Nuked-OPL3 1.8 by Nuke.YKT / nukeykt.
+https://github.com/nukeykt/Nuked-OPL3
+Pinned upstream commit: 765ec962e473aeb767e4cba74ffdc8f588ffbfe8
+License: LGPL-2.1-or-later; see LICENSE and the source headers.
+
+Retrieved from the unchanged vendor copy in sjmelia/reciv:
+https://github.com/sjmelia/reciv/tree/c6ea308d54abcf82cafc009cdb4e0f3e867d789c/third_party/nuked-opl3
+
+opl3.c, opl3.h, LICENSE and README.reciv match that repository's Git blobs.
+The small C bridge lives separately in tools/civ1_opl.c and is compiled into
+a temporary shared library. No compiled emulator binary is stored in Git.
+This emulator's license does not license MicroProse's music or sound data.

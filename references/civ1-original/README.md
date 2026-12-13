@@ -1,4 +1,4 @@
-# Civilization 1991: оригинальная графика DOS
+# Civilization 1991: оригинальные ассеты и данные DOS
 
 Источник: [Old-Games.RU — Sid Meier's Civilization](https://www.old-games.ru/game/download/12.html),
 [оригинальные образы дискет, fileid=10752](https://www.old-games.ru/game/download/get.php?fileid=10752&modal=1).
@@ -24,6 +24,8 @@ SHA-256: `588ab2bcbf58611909237718a4a4b4f65722925b609e7bb6b4ba8990178d052c`.
 - `data/` — [правила и тексты оригинала](data/README.md): дерево технологий,
   юниты, постройки и чудеса, местность, лидеры, названия городов, 409 текстовых
   разделов и отдельные заметки о правилах, реализованных в коде.
+- `audio/` — [музыка и звуки AdLib](audio/README.md) в OGG и VGZ,
+  включая варианты аранжировок и исходные банки пяти звуковых драйверов.
 
 ## Точность
 

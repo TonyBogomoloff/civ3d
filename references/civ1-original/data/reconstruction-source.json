@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/sjmelia/civd",
+  "commit": "edb32b495af4acc47c8a9ac4e93b74871f8ab70f",
+  "branch_at_download": "release/474.01",
+  "archive_url": "https://api.github.com/repos/sjmelia/civd/tarball/edb32b495af4acc47c8a9ac4e93b74871f8ab70f",
+  "archive_sha256": "41d2a5230ac31cf285be5ec8ac6a3e12c50c101a958be2a588dd8878fc6c07aa",
+  "archive_bytes": 341571,
+  "local_directory": "../source/civd-47401",
+  "files": 208,
+  "file_bytes": 1472454,
+  "local_copy_ignored_by_git": true,
+  "compiled_here": false,
+  "description": "Third-party reconstruction of Civilization DOS 474.01; not original MicroProse source. Published executable digest matches the downloaded game. Retained locally for further mechanics analysis."
+}
