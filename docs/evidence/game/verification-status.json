@@ -12,7 +12,7 @@
       "resourceGrants": false,
       "duplicateWorkers": false
     },
-    "csharpApiCompilation": "PASS against installed 6000.6.0f1 engine and URP template assemblies; this is not Editor import",
+    "csharpApiCompilation": "PASS: Core, Game, Presentation, UI, Composition and Editor compiled separately against installed 6000.6.0f1 module and URP template assemblies; this is not Editor import",
     "sourceFormats": "Python, Bash, JSON asmdef and UXML syntax checked",
     "copiedEnvironmentFbx": [
       "bush.fbx",
@@ -34,7 +34,8 @@
       "settlers.fbx": "66c1d5c856e9da33be5e4e26298965ae5a7104b2413f8821e54710f9ff502553",
       "militia.fbx": "639f7a7860ce7999931941084cc4d95b28a1f4e96782fae354930a9ba7fc3c5c",
       "Textures/Civ1UnitPalette.png": "9df159ffb105eddee01cfdb608ae7d0e168ec3417de69991ca54cefc60da1014"
-    }
+    },
+    "runtimeFingerprint": "Verified that changing a managed assembly changes the receipt fingerprint; no actual Player available yet"
   },
   "pending": [
     "Unity project creation and package resolution",

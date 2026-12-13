@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Run acceptance in real, separate Linux Player processes, including rendered frames."""
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -11,6 +12,26 @@ from datetime import datetime, timezone
 ROOT = Path(__file__).resolve().parents[2]
 
 
+def runtime_digest(player):
+    """Bind receipts to all shipped executable/data files, excluding reports and user saves."""
+    directory = player.parent
+    data = directory / (player.stem + "_Data")
+    if not data.is_dir():
+        raise ValueError(f"Missing Player data: {data}")
+    files = {player, *directory.glob("*.so"), *directory.glob("UnityCrashHandler*")}
+    for folder in (data, directory / "MonoBleedingEdge"):
+        if folder.exists():
+            files.update(p for p in folder.rglob("*") if p.is_file())
+    digest = hashlib.sha256()
+    for path in sorted(files):
+        digest.update(str(path.relative_to(directory)).encode() + b"\0")
+        with path.open("rb") as stream:
+            while block := stream.read(1024 * 1024):
+                digest.update(block)
+        digest.update(b"\0")
+    return digest.hexdigest()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--player", type=Path, required=True)
@@ -18,6 +39,7 @@ def main():
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     player = args.player.resolve(strict=True)
+    fingerprint = runtime_digest(player)
     output = (args.output or ROOT / "Builds/Verification" / datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")).resolve()
     output.mkdir(parents=True, exist_ok=True)
     saves = output / "saves"
@@ -34,6 +56,10 @@ def main():
         receipt = json.loads(receipt_path.read_text())
         if not receipt.get("passed"):
             sys.exit(f"Player {phase}: {receipt.get('error')}")
+        if runtime_digest(player) != fingerprint:
+            sys.exit("Player files changed during verification; build and verify again")
+        receipt["runtimeSha256"] = fingerprint
+        receipt_path.write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n")
         print(f"PASS {phase}: {len(receipt['checks'])} checks, {receipt['turn']} turns, {receipt['cities']} cities; {receipt_path}", flush=True)
         for metric in receipt["performance"]:
             print(f"{metric['view']}: {metric['fps']:.1f} fps, p95 {metric['p95Ms']:.2f} ms", flush=True)

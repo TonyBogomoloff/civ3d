@@ -12,7 +12,7 @@
       <ui:Label text="ИСТОРИЯ ОСТРОВА" class="eyebrow" />
       <ui:Label name="objective" class="body" />
     </ui:VisualElement>
-    <ui:VisualElement name="inspector" class="inspector panel" />
+    <ui:ScrollView name="inspector" mode="Vertical" horizontal-scroller-visibility="Hidden" class="inspector panel" />
     <ui:VisualElement name="map-panel" class="map-panel panel">
       <ui:Label name="map-title" text="ОСТРОВ  /  24 × 24" class="eyebrow" />
       <ui:Image name="minimap" class="minimap" />

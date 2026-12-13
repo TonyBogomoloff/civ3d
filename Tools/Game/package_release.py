@@ -8,6 +8,7 @@ import shutil
 import subprocess
 import tarfile
 import tempfile
+from verify_player import runtime_digest
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -16,13 +17,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--receipts", type=Path, required=True)
     args = parser.parse_args()
+    build = ROOT / "Builds/Linux"
+    if not (build / "Civ3D.x86_64").exists():
+        parser.error("Linux Player is missing")
+    fingerprint = runtime_digest(build / "Civ3D.x86_64")
     for phase in ("campaign", "reload"):
         receipt = json.loads((args.receipts / (phase + "-receipt.json")).read_text())
         if not receipt.get("passed"):
             parser.error(f"{phase} is not verified")
-    build = ROOT / "Builds/Linux"
-    if not (build / "Civ3D.x86_64").exists():
-        parser.error("Linux Player is missing")
+        if receipt.get("runtimeSha256") != fingerprint:
+            parser.error(f"{phase} receipt belongs to a different or unidentified Player")
     dirty = subprocess.check_output(["git", "status", "--porcelain", "--", "Game", "Tools/Game"], cwd=ROOT, text=True)
     if dirty.strip():
         parser.error("Commit the tested Game and Tools/Game source before packaging")
