@@ -1,0 +1,238 @@
+{
+  "status": "passed",
+  "blender": "4.5.9 LTS",
+  "unit_count": 10,
+  "scope": "Blender reopen, FBX/glTF round trip, geometry, pivots, texture presence and file hashes; Unity validation is separate",
+  "checks": [
+    {
+      "name": "Settlers",
+      "source_bounds_error_m": 0.0,
+      "fbx": {
+        "meshes": 5,
+        "triangles": 4340,
+        "bounds_error_m": 1.1920930376163597e-07,
+        "max_pivot_error_m": 1.1920928955078125e-07,
+        "missing_textures": []
+      },
+      "glb": {
+        "meshes": 5,
+        "triangles": 4340,
+        "bounds_error_m": 0.0,
+        "max_pivot_error_m": 0.0,
+        "missing_textures": []
+      },
+      "glb_structure": {
+        "bytes": 342224,
+        "mesh_count": 5,
+        "embedded_images": 1
+      }
+    },
+    {
+      "name": "Militia",
+      "source_bounds_error_m": 0.0,
+      "fbx": {
+        "meshes": 4,
+        "triangles": 1790,
+        "bounds_error_m": 2.384185791015625e-07,
+        "max_pivot_error_m": 2.3297657492094004e-07,
+        "missing_textures": []
+      },
+      "glb": {
+        "meshes": 4,
+        "triangles": 1790,
+        "bounds_error_m": 2.384185791015625e-07,
+        "max_pivot_error_m": 1.4901161193847656e-08,
+        "missing_textures": []
+      },
+      "glb_structure": {
+        "bytes": 156224,
+        "mesh_count": 4,
+        "embedded_images": 1
+      }
+    },
+    {
+      "name": "Phalanx",
+      "source_bounds_error_m": 0.0,
+      "fbx": {
+        "meshes": 4,
+        "triangles": 2240,
+        "bounds_error_m": 1.9371509552001953e-07,
+        "max_pivot_error_m": 2.3297657492094004e-07,
+        "missing_textures": []
+      },
+      "glb": {
+        "meshes": 4,
+        "triangles": 2240,
+        "bounds_error_m": 5.960464477539063e-08,
+        "max_pivot_error_m": 1.4901161193847656e-08,
+        "missing_textures": []
+      },
+      "glb_structure": {
+        "bytes": 198112,
+        "mesh_count": 4,
+        "embedded_images": 1
+      }
+    },
+    {
+      "name": "Legion",
+      "source_bounds_error_m": 0.0,
+      "fbx": {
+        "meshes": 4,
+        "triangles": 2920,
+        "bounds_error_m": 3.129243850708008e-07,
+        "max_pivot_error_m": 2.3297657492094004e-07,
+        "missing_textures": []
+      },
+      "glb": {
+        "meshes": 4,
+        "triangles": 2920,
+        "bounds_error_m": 5.960464477539063e-08,
+        "max_pivot_error_m": 1.4901161193847656e-08,
+        "missing_textures": []
+      },
+      "glb_structure": {
+        "bytes": 260460,
+        "mesh_count": 4,
+        "embedded_images": 1
+      }
+    },
+    {
+      "name": "Trireme",
+      "source_bounds_error_m": 0.0,
+      "fbx": {
+        "meshes": 3,
+        "triangles": 4632,
+        "bounds_error_m": 5.960464477539062e-07,
+        "max_pivot_error_m": 3.1987892157303577e-07,
+        "missing_textures": []
+      },
+      "glb": {
+        "meshes": 3,
+        "triangles": 4632,
+        "bounds_error_m": 0.0,
+        "max_pivot_error_m": 1.7881393432617188e-07,
+        "missing_textures": []
+      },
+      "glb_structure": {
+        "bytes": 369112,
+        "mesh_count": 3,
+        "embedded_images": 1
+      }
+    },
+    {
+      "name": "Cavalry",
+      "source_bounds_error_m": 0.0,
+      "fbx": {
+        "meshes": 8,
+        "triangles": 4822,
+        "bounds_error_m": 2.384185791015625e-07,
+        "max_pivot_error_m": 3.501772880554199e-07,
+        "missing_textures": []
+      },
+      "glb": {
+        "meshes": 8,
+        "triangles": 4822,
+        "bounds_error_m": 2.9802322387695312e-08,
+        "max_pivot_error_m": 3.725290298461914e-08,
+        "missing_textures": []
+      },
+      "glb_structure": {
+        "bytes": 422900,
+        "mesh_count": 8,
+        "embedded_images": 1
+      }
+    },
+    {
+      "name": "Chariot",
+      "source_bounds_error_m": 0.0,
+      "fbx": {
+        "meshes": 10,
+        "triangles": 5918,
+        "bounds_error_m": 2.384185791015625e-07,
+        "max_pivot_error_m": 4.172325134277344e-07,
+        "missing_textures": []
+      },
+      "glb": {
+        "meshes": 10,
+        "triangles": 5918,
+        "bounds_error_m": 1.1920928955078125e-07,
+        "max_pivot_error_m": 1.1920928955078125e-07,
+        "missing_textures": []
+      },
+      "glb_structure": {
+        "bytes": 503828,
+        "mesh_count": 10,
+        "embedded_images": 1
+      }
+    },
+    {
+      "name": "Catapult",
+      "source_bounds_error_m": 0.0,
+      "fbx": {
+        "meshes": 5,
+        "triangles": 2736,
+        "bounds_error_m": 1.1920928955078125e-07,
+        "max_pivot_error_m": 8.940696716308594e-08,
+        "missing_textures": []
+      },
+      "glb": {
+        "meshes": 5,
+        "triangles": 2736,
+        "bounds_error_m": 5.960464477539063e-08,
+        "max_pivot_error_m": 0.0,
+        "missing_textures": []
+      },
+      "glb_structure": {
+        "bytes": 196432,
+        "mesh_count": 5,
+        "embedded_images": 1
+      }
+    },
+    {
+      "name": "Diplomat",
+      "source_bounds_error_m": 0.0,
+      "fbx": {
+        "meshes": 4,
+        "triangles": 2062,
+        "bounds_error_m": 2.8312206268310547e-07,
+        "max_pivot_error_m": 2.3297657492094004e-07,
+        "missing_textures": []
+      },
+      "glb": {
+        "meshes": 4,
+        "triangles": 2062,
+        "bounds_error_m": 5.960464477539063e-08,
+        "max_pivot_error_m": 5.960464477539063e-08,
+        "missing_textures": []
+      },
+      "glb_structure": {
+        "bytes": 184112,
+        "mesh_count": 4,
+        "embedded_images": 1
+      }
+    },
+    {
+      "name": "Caravan",
+      "source_bounds_error_m": 0.0,
+      "fbx": {
+        "meshes": 6,
+        "triangles": 3838,
+        "bounds_error_m": 3.5762786865234375e-07,
+        "max_pivot_error_m": 3.3527612686157227e-07,
+        "missing_textures": []
+      },
+      "glb": {
+        "meshes": 6,
+        "triangles": 3838,
+        "bounds_error_m": 0.0,
+        "max_pivot_error_m": 2.9802322387695312e-08,
+        "missing_textures": []
+      },
+      "glb_structure": {
+        "bytes": 339880,
+        "mesh_count": 6,
+        "embedded_images": 1
+      }
+    }
+  ]
+}

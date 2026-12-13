@@ -1,0 +1,856 @@
+{
+  "schema_version": 1,
+  "generator": "Tools/Blender/generate_early_units.py",
+  "blender_version": "4.5.9 LTS",
+  "metres_per_unit": 1,
+  "blender_forward": "-Y",
+  "fbx_axes": {
+    "forward": "-Z",
+    "up": "Y"
+  },
+  "gltf_up": "+Y",
+  "gltf_forward": "+Z",
+  "rigged": false,
+  "rigid_animation_nodes": true,
+  "animations": [],
+  "texture": "Textures/Civ1UnitPalette.png",
+  "units": [
+    {
+      "name": "Settlers",
+      "label_ru": "Поселенцы",
+      "civ1_type_id": 0,
+      "sprite": "references/civ1-original/sprites/units/settlers.png",
+      "pivot": "ground",
+      "source": "ArtSource/Blender/Units/Settlers.blend",
+      "fbx": "ArtSource/Exports/Units/Settlers.fbx",
+      "glb": "ArtSource/Exports/Units/Settlers.glb",
+      "bounds_blender_m": {
+        "min": [
+          -0.8500000238418579,
+          -1.6533474922180176,
+          0.0
+        ],
+        "max": [
+          0.8500000238418579,
+          1.059999942779541,
+          1.652866005897522
+        ]
+      },
+      "authored_parts": 138,
+      "triangles": 4340,
+      "vertices": 2438,
+      "runtime_meshes": 5,
+      "material_slots": [
+        "Civ1UnitPalette",
+        "TeamColor"
+      ],
+      "motion_nodes": [
+        {
+          "name": "Body",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 2788
+        },
+        {
+          "name": "WagonWheel-1-0.68",
+          "pivot_blender_m": [
+            -0.7200000286102295,
+            -0.6799999475479126,
+            0.3799999952316284
+          ],
+          "triangles": 388
+        },
+        {
+          "name": "WagonWheel1-0.68",
+          "pivot_blender_m": [
+            0.7200000286102295,
+            -0.6799999475479126,
+            0.3799999952316284
+          ],
+          "triangles": 388
+        },
+        {
+          "name": "WagonWheel-10.68",
+          "pivot_blender_m": [
+            -0.7200000286102295,
+            0.6799999475479126,
+            0.3799999952316284
+          ],
+          "triangles": 388
+        },
+        {
+          "name": "WagonWheel10.68",
+          "pivot_blender_m": [
+            0.7200000286102295,
+            0.6799999475479126,
+            0.3799999952316284
+          ],
+          "triangles": 388
+        }
+      ],
+      "sha256": {
+        "fbx": "66c1d5c856e9da33be5e4e26298965ae5a7104b2413f8821e54710f9ff502553",
+        "glb": "bdb4b634fd2b98d23d6cd45e7fda1c3d1860383a74782d84692b82680b5e7f58"
+      }
+    },
+    {
+      "name": "Militia",
+      "label_ru": "Ополчение",
+      "civ1_type_id": 1,
+      "sprite": "references/civ1-original/sprites/units/warrior.png",
+      "pivot": "ground",
+      "source": "ArtSource/Blender/Units/Militia.blend",
+      "fbx": "ArtSource/Exports/Units/Militia.fbx",
+      "glb": "ArtSource/Exports/Units/Militia.glb",
+      "bounds_blender_m": {
+        "min": [
+          -0.5105124711990356,
+          -0.20499999821186066,
+          0.0
+        ],
+        "max": [
+          0.5556885600090027,
+          0.14499999582767487,
+          2.0397298336029053
+        ]
+      },
+      "authored_parts": 45,
+      "triangles": 1790,
+      "vertices": 985,
+      "runtime_meshes": 4,
+      "material_slots": [
+        "Civ1UnitPalette",
+        "TeamColor"
+      ],
+      "motion_nodes": [
+        {
+          "name": "Body",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 836
+        },
+        {
+          "name": "Leg_L",
+          "pivot_blender_m": [
+            -0.11595728248357773,
+            -0.04548368975520134,
+            0.7704756855964661
+          ],
+          "triangles": 144
+        },
+        {
+          "name": "Leg_R",
+          "pivot_blender_m": [
+            0.11673534661531448,
+            0.0,
+            0.7717844247817993
+          ],
+          "triangles": 144
+        },
+        {
+          "name": "Head",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            1.4299999475479126
+          ],
+          "triangles": 666
+        }
+      ],
+      "sha256": {
+        "fbx": "639f7a7860ce7999931941084cc4d95b28a1f4e96782fae354930a9ba7fc3c5c",
+        "glb": "1b8c0b5bf604c5b77e7556e8f24dcbcd5f6547273b2d56ab2f59dde7066f0abf"
+      }
+    },
+    {
+      "name": "Phalanx",
+      "label_ru": "Фаланга",
+      "civ1_type_id": 2,
+      "sprite": "references/civ1-original/sprites/units/spearman.png",
+      "pivot": "ground",
+      "source": "ArtSource/Blender/Units/Phalanx.blend",
+      "fbx": "ArtSource/Exports/Units/Phalanx.fbx",
+      "glb": "ArtSource/Exports/Units/Phalanx.glb",
+      "bounds_blender_m": {
+        "min": [
+          -0.5,
+          -0.43700000643730164,
+          0.0
+        ],
+        "max": [
+          0.5249999761581421,
+          0.14499999582767487,
+          2.194999933242798
+        ]
+      },
+      "authored_parts": 52,
+      "triangles": 2240,
+      "vertices": 1224,
+      "runtime_meshes": 4,
+      "material_slots": [
+        "Civ1UnitPalette",
+        "TeamColor"
+      ],
+      "motion_nodes": [
+        {
+          "name": "Body",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 1314
+        },
+        {
+          "name": "Leg_L",
+          "pivot_blender_m": [
+            -0.11595728248357773,
+            -0.04548368975520134,
+            0.7704756855964661
+          ],
+          "triangles": 144
+        },
+        {
+          "name": "Leg_R",
+          "pivot_blender_m": [
+            0.11673534661531448,
+            0.0,
+            0.7717844247817993
+          ],
+          "triangles": 144
+        },
+        {
+          "name": "Head",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            1.4299999475479126
+          ],
+          "triangles": 638
+        }
+      ],
+      "sha256": {
+        "fbx": "56ec7ce8e8694d614ea69eb1bcc4af7eafdbf2a047a5b173822c06f06599bd88",
+        "glb": "5259cb0362b61795ae9aadb81ceda26beca7543fd61ac709b4cac247f08ff988"
+      }
+    },
+    {
+      "name": "Legion",
+      "label_ru": "Легион",
+      "civ1_type_id": 3,
+      "sprite": "references/civ1-original/sprites/units/swordman.png",
+      "pivot": "ground",
+      "source": "ArtSource/Blender/Units/Legion.blend",
+      "fbx": "ArtSource/Exports/Units/Legion.fbx",
+      "glb": "ArtSource/Exports/Units/Legion.glb",
+      "bounds_blender_m": {
+        "min": [
+          -0.5849999785423279,
+          -0.44699999690055847,
+          0.0
+        ],
+        "max": [
+          0.5850000381469727,
+          0.21250000596046448,
+          1.924346685409546
+        ]
+      },
+      "authored_parts": 68,
+      "triangles": 2920,
+      "vertices": 1596,
+      "runtime_meshes": 4,
+      "material_slots": [
+        "Civ1UnitPalette",
+        "TeamColor"
+      ],
+      "motion_nodes": [
+        {
+          "name": "Body",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 1598
+        },
+        {
+          "name": "Leg_L",
+          "pivot_blender_m": [
+            -0.11595728248357773,
+            -0.04548368975520134,
+            0.7704756855964661
+          ],
+          "triangles": 144
+        },
+        {
+          "name": "Leg_R",
+          "pivot_blender_m": [
+            0.11673534661531448,
+            0.0,
+            0.7717844247817993
+          ],
+          "triangles": 144
+        },
+        {
+          "name": "Head",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            1.4299999475479126
+          ],
+          "triangles": 1034
+        }
+      ],
+      "sha256": {
+        "fbx": "c02a7ea702372d3ba074da6b400b7f8ef841e1f3965068c24e44489ee438e66e",
+        "glb": "a2650c23bb001cbeed5340d2ea8eb399f5c69a29ec9e8e47ce2c34e2b3e47772"
+      }
+    },
+    {
+      "name": "Trireme",
+      "label_ru": "Трирема",
+      "civ1_type_id": 16,
+      "sprite": "references/civ1-original/sprites/units/trireme.png",
+      "pivot": "waterline",
+      "source": "ArtSource/Blender/Units/Trireme.blend",
+      "fbx": "ArtSource/Exports/Units/Trireme.fbx",
+      "glb": "ArtSource/Exports/Units/Trireme.glb",
+      "bounds_blender_m": {
+        "min": [
+          -2.8928351402282715,
+          -4.450843334197998,
+          -0.3700000047683716
+        ],
+        "max": [
+          2.8928351402282715,
+          3.692185401916504,
+          4.25
+        ]
+      },
+      "authored_parts": 152,
+      "triangles": 4632,
+      "vertices": 2626,
+      "runtime_meshes": 3,
+      "material_slots": [
+        "Civ1UnitPalette",
+        "TeamColor"
+      ],
+      "motion_nodes": [
+        {
+          "name": "Body",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 2328
+        },
+        {
+          "name": "Oars_L",
+          "pivot_blender_m": [
+            -0.9399999976158142,
+            0.0,
+            0.5
+          ],
+          "triangles": 1152
+        },
+        {
+          "name": "Oars_R",
+          "pivot_blender_m": [
+            0.9399999976158142,
+            0.0,
+            0.5
+          ],
+          "triangles": 1152
+        }
+      ],
+      "sha256": {
+        "fbx": "11966f22a6b0bb54d52a2c62d90c8440c2eec45381251648e7313aab7f0221f9",
+        "glb": "be248eef599e91e32cec777aa086d871b9bff858cd54f1dbcdc392b6cbd9a2d8"
+      }
+    },
+    {
+      "name": "Cavalry",
+      "label_ru": "Конница",
+      "civ1_type_id": 6,
+      "sprite": "references/civ1-original/sprites/units/horseman.png",
+      "pivot": "ground",
+      "source": "ArtSource/Blender/Units/Cavalry.blend",
+      "fbx": "ArtSource/Exports/Units/Cavalry.fbx",
+      "glb": "ArtSource/Exports/Units/Cavalry.glb",
+      "bounds_blender_m": {
+        "min": [
+          -0.4000000059604645,
+          -1.21999990940094,
+          0.0
+        ],
+        "max": [
+          0.5703620314598083,
+          0.9833759665489197,
+          2.968329906463623
+        ]
+      },
+      "authored_parts": 93,
+      "triangles": 4822,
+      "vertices": 2597,
+      "runtime_meshes": 8,
+      "material_slots": [
+        "Civ1UnitPalette",
+        "TeamColor"
+      ],
+      "motion_nodes": [
+        {
+          "name": "Body",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 3176
+        },
+        {
+          "name": "MountLeg_L_Front",
+          "pivot_blender_m": [
+            -0.23000000417232513,
+            -0.47763174772262573,
+            1.0172535181045532
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "MountLeg_L_Rear",
+          "pivot_blender_m": [
+            -0.23000003397464752,
+            0.48270532488822937,
+            1.01905357837677
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "MountLeg_R_Front",
+          "pivot_blender_m": [
+            0.23000000417232513,
+            -0.47763174772262573,
+            1.0172535181045532
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "MountLeg_R_Rear",
+          "pivot_blender_m": [
+            0.22999998927116394,
+            0.48270532488822937,
+            1.01905357837677
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "Leg_L",
+          "pivot_blender_m": [
+            -0.21503373980522156,
+            -0.0537128821015358,
+            1.5822854042053223
+          ],
+          "triangles": 100
+        },
+        {
+          "name": "Leg_R",
+          "pivot_blender_m": [
+            0.21503373980522156,
+            -0.0537128821015358,
+            1.5822854042053223
+          ],
+          "triangles": 100
+        },
+        {
+          "name": "Head",
+          "pivot_blender_m": [
+            0.0,
+            0.019999999552965164,
+            2.1500000953674316
+          ],
+          "triangles": 726
+        }
+      ],
+      "sha256": {
+        "fbx": "14a60acdff417bf93044e61e61c01063e2651c6bbfb3d4c8cc0e81772ba34daa",
+        "glb": "65dc6f1bd2739a257246e7ebac94e2375dace8d3259cf6d2f72323ee9a33a336"
+      }
+    },
+    {
+      "name": "Chariot",
+      "label_ru": "Колесница",
+      "civ1_type_id": 10,
+      "sprite": "references/civ1-original/sprites/units/chariot.png",
+      "pivot": "ground",
+      "source": "ArtSource/Blender/Units/Chariot.blend",
+      "fbx": "ArtSource/Exports/Units/Chariot.fbx",
+      "glb": "ArtSource/Exports/Units/Chariot.glb",
+      "bounds_blender_m": {
+        "min": [
+          -0.8500000238418579,
+          -2.7535998821258545,
+          0.0
+        ],
+        "max": [
+          0.8500000238418579,
+          0.9800000190734863,
+          2.4421229362487793
+        ]
+      },
+      "authored_parts": 128,
+      "triangles": 5918,
+      "vertices": 3211,
+      "runtime_meshes": 10,
+      "material_slots": [
+        "Civ1UnitPalette",
+        "TeamColor"
+      ],
+      "motion_nodes": [
+        {
+          "name": "Body",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 3468
+        },
+        {
+          "name": "ChariotWheel-1",
+          "pivot_blender_m": [
+            -0.7200000286102295,
+            0.5300000309944153,
+            0.44999998807907104
+          ],
+          "triangles": 388
+        },
+        {
+          "name": "ChariotWheel1",
+          "pivot_blender_m": [
+            0.7200000286102295,
+            0.5300000309944153,
+            0.44999998807907104
+          ],
+          "triangles": 388
+        },
+        {
+          "name": "Leg_L",
+          "pivot_blender_m": [
+            -0.11595728248357773,
+            0.4145163297653198,
+            1.2504756450653076
+          ],
+          "triangles": 144
+        },
+        {
+          "name": "Leg_R",
+          "pivot_blender_m": [
+            0.11673532426357269,
+            0.4599999785423279,
+            1.251784324645996
+          ],
+          "triangles": 144
+        },
+        {
+          "name": "Head",
+          "pivot_blender_m": [
+            0.0,
+            0.46000000834465027,
+            1.909999966621399
+          ],
+          "triangles": 666
+        },
+        {
+          "name": "MountLeg_L_Front",
+          "pivot_blender_m": [
+            -0.20239999890327454,
+            -2.100316047668457,
+            0.8867831826210022
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "MountLeg_L_Rear",
+          "pivot_blender_m": [
+            -0.20240002870559692,
+            -1.2552192211151123,
+            0.8883671760559082
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "MountLeg_R_Front",
+          "pivot_blender_m": [
+            0.20239999890327454,
+            -2.100316047668457,
+            0.8867831826210022
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "MountLeg_R_Rear",
+          "pivot_blender_m": [
+            0.20239996910095215,
+            -1.2552192211151123,
+            0.8883671760559082
+          ],
+          "triangles": 180
+        }
+      ],
+      "sha256": {
+        "fbx": "9afcb393a67a838586db7ce4097ce79ed3a2b34c2a0a6d314f5e8876519c2bf6",
+        "glb": "9ccaee89d06ddbe705a1b46b06c25a83d9f32a29dfa65a692f3524523004e835"
+      }
+    },
+    {
+      "name": "Catapult",
+      "label_ru": "Катапульта",
+      "civ1_type_id": 8,
+      "sprite": "references/civ1-original/sprites/units/catapult.png",
+      "pivot": "ground",
+      "source": "ArtSource/Blender/Units/Catapult.blend",
+      "fbx": "ArtSource/Exports/Units/Catapult.fbx",
+      "glb": "ArtSource/Exports/Units/Catapult.glb",
+      "bounds_blender_m": {
+        "min": [
+          -0.8199999928474426,
+          -0.9200000166893005,
+          0.0
+        ],
+        "max": [
+          0.8199999928474426,
+          0.9200000166893005,
+          1.8899999856948853
+        ]
+      },
+      "authored_parts": 75,
+      "triangles": 2736,
+      "vertices": 1510,
+      "runtime_meshes": 5,
+      "material_slots": [
+        "Civ1UnitPalette",
+        "TeamColor"
+      ],
+      "motion_nodes": [
+        {
+          "name": "Body",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 1184
+        },
+        {
+          "name": "CatapultWheel-0.69-0.63",
+          "pivot_blender_m": [
+            -0.6899999976158142,
+            -0.6299999952316284,
+            0.28999999165534973
+          ],
+          "triangles": 388
+        },
+        {
+          "name": "CatapultWheel0.69-0.63",
+          "pivot_blender_m": [
+            0.6899999976158142,
+            -0.6299999952316284,
+            0.28999999165534973
+          ],
+          "triangles": 388
+        },
+        {
+          "name": "CatapultWheel-0.690.63",
+          "pivot_blender_m": [
+            -0.6899999976158142,
+            0.6299999952316284,
+            0.28999999165534973
+          ],
+          "triangles": 388
+        },
+        {
+          "name": "CatapultWheel0.690.63",
+          "pivot_blender_m": [
+            0.6899999976158142,
+            0.6299999952316284,
+            0.28999999165534973
+          ],
+          "triangles": 388
+        }
+      ],
+      "sha256": {
+        "fbx": "5ecde943a402d96a1883b8a2b0807226e4116a40b594eaefdc1404192ca8c3f5",
+        "glb": "a5582be57b40c828d9f4b83ceab3852522242e698b21b6a3b60890b5092fd43a"
+      }
+    },
+    {
+      "name": "Diplomat",
+      "label_ru": "Дипломат",
+      "civ1_type_id": 26,
+      "sprite": "references/civ1-original/sprites/units/diplomat.png",
+      "pivot": "ground",
+      "source": "ArtSource/Blender/Units/Diplomat.blend",
+      "fbx": "ArtSource/Exports/Units/Diplomat.fbx",
+      "glb": "ArtSource/Exports/Units/Diplomat.glb",
+      "bounds_blender_m": {
+        "min": [
+          -0.305444598197937,
+          -0.2067514806985855,
+          0.0
+        ],
+        "max": [
+          0.343999981880188,
+          0.20499999821186066,
+          1.9900000095367432
+        ]
+      },
+      "authored_parts": 47,
+      "triangles": 2062,
+      "vertices": 1125,
+      "runtime_meshes": 4,
+      "material_slots": [
+        "Civ1UnitPalette",
+        "TeamColor"
+      ],
+      "motion_nodes": [
+        {
+          "name": "Body",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 1120
+        },
+        {
+          "name": "Leg_L",
+          "pivot_blender_m": [
+            -0.11545728147029877,
+            -0.04548368975520134,
+            0.7704756855964661
+          ],
+          "triangles": 100
+        },
+        {
+          "name": "Leg_R",
+          "pivot_blender_m": [
+            0.11623534560203552,
+            0.0,
+            0.7717844247817993
+          ],
+          "triangles": 100
+        },
+        {
+          "name": "Head",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            1.4299999475479126
+          ],
+          "triangles": 742
+        }
+      ],
+      "sha256": {
+        "fbx": "dbca4ce40166e0816d279db04a3a13d8fe176549537b74142d7210338f5523b5",
+        "glb": "bca8e4451a1a787bf6bfd6ac816f34d8e88746df0da4cb3428a3e770a5261c84"
+      }
+    },
+    {
+      "name": "Caravan",
+      "label_ru": "Караван",
+      "civ1_type_id": 27,
+      "sprite": "references/civ1-original/sprites/units/caravan.png",
+      "pivot": "ground",
+      "source": "ArtSource/Blender/Units/Caravan.blend",
+      "fbx": "ArtSource/Exports/Units/Caravan.fbx",
+      "glb": "ArtSource/Exports/Units/Caravan.glb",
+      "bounds_blender_m": {
+        "min": [
+          -0.5065000057220459,
+          -1.4049999713897705,
+          0.0
+        ],
+        "max": [
+          0.5270000100135803,
+          0.9833759665489197,
+          2.380000114440918
+        ]
+      },
+      "authored_parts": 66,
+      "triangles": 3838,
+      "vertices": 2051,
+      "runtime_meshes": 6,
+      "material_slots": [
+        "Civ1UnitPalette",
+        "TeamColor"
+      ],
+      "motion_nodes": [
+        {
+          "name": "Body",
+          "pivot_blender_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 2468
+        },
+        {
+          "name": "MountLeg_L_Front",
+          "pivot_blender_m": [
+            -0.23000000417232513,
+            -0.47763174772262573,
+            1.0172535181045532
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "MountLeg_L_Rear",
+          "pivot_blender_m": [
+            -0.23000003397464752,
+            0.48270532488822937,
+            1.01905357837677
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "MountLeg_R_Front",
+          "pivot_blender_m": [
+            0.23000000417232513,
+            -0.47763174772262573,
+            1.0172535181045532
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "MountLeg_R_Rear",
+          "pivot_blender_m": [
+            0.22999998927116394,
+            0.48270532488822937,
+            1.01905357837677
+          ],
+          "triangles": 180
+        },
+        {
+          "name": "Head",
+          "pivot_blender_m": [
+            0.0,
+            0.10000000149011612,
+            2.049999952316284
+          ],
+          "triangles": 650
+        }
+      ],
+      "sha256": {
+        "fbx": "a609be329d7a9a51f4561eb93db705580b076c37520a85c056b17e53d040b44b",
+        "glb": "8b2025facc4992011fd8d29df5a7229e4ceca2caafdfd1d0bff60021087b9fc3"
+      }
+    }
+  ]
+}
